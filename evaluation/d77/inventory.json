@@ -1,0 +1,1947 @@
+{
+ "case": "D77",
+ "source": "evaluation/reference-materials/D77.txt",
+ "reference": "evaluation/reference-materials/D77.ttl",
+ "_comment": "Hand-written inventory of the knowledge units of the charter (criteria.md). 'evidence' is a passage of the transcription; 'reference' lists the triples of the reference graph that state the unit, each with its category. Fixed before the evaluated project, profile or mapping were changed.",
+ "units": [
+  {
+   "id": "D77-001",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Mayor Ferrándiz, the seller, is a person",
+   "evidence": "yo Mayor Ferrándiz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P224 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-002",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Mayor Ferrándiz: given name 'Mayor'",
+   "evidence": "yo Mayor Ferrándiz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P224 ex:givenName \"Mayor\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-003",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Mayor Ferrándiz: family name 'Ferrándiz'",
+   "evidence": "yo Mayor Ferrándiz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P224 ex:familyName \"Ferrándiz\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-004",
+   "kind": "relation",
+   "model": "Person residence (E1 wdt:P55)",
+   "statement": "Mayor Ferrándiz (seller) lives in Borondes",
+   "evidence": "morador en Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P224 ex:residence ex:Borondes",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-005",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Iohan Pérez, father of the seller, is a person",
+   "evidence": "filla de Iohan Pérez",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P538 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-006",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Iohan Pérez: given name 'Iohan'",
+   "evidence": "filla de Iohan Pérez",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P538 ex:givenName \"Iohan\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-007",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Iohan Pérez: family name 'Pérez'",
+   "evidence": "filla de Iohan Pérez",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P538 ex:familyName \"Pérez\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-008",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Mayor Ferrándiz, mother of the seller, is a person",
+   "evidence": "de Iohan Pérez e de Mayor Ferrándiz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P223 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-009",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Mayor Ferrándiz: given name 'Mayor'",
+   "evidence": "de Iohan Pérez e de Mayor Ferrándiz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P223 ex:givenName \"Mayor\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-010",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Mayor Ferrándiz: family name 'Ferrándiz'",
+   "evidence": "de Iohan Pérez e de Mayor Ferrándiz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P223 ex:familyName \"Ferrándiz\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-011",
+   "kind": "relation",
+   "model": "Person father / child (E1 wdt:P57, wdt:P59)",
+   "statement": "Iohan Pérez is the father of Mayor Ferrándiz (seller)",
+   "evidence": "filla de Iohan Pérez",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P224 ex:father ex:D77P538",
+     "explicit"
+    ],
+    [
+     "ex:D77P538 ex:child ex:D77P224",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-012",
+   "kind": "relation",
+   "model": "Person mother / child (E1 wdt:P58, wdt:P59)",
+   "statement": "Mayor Ferrándiz (mother) is the mother of Mayor Ferrándiz (seller)",
+   "evidence": "filla de Iohan Pérez e de Mayor Ferrándiz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P224 ex:mother ex:D77P223",
+     "explicit"
+    ],
+    [
+     "ex:D77P223 ex:child ex:D77P224",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-013",
+   "kind": "relation",
+   "model": "Person died in (E1 wdt:P35) / Death (E2)",
+   "statement": "Iohan Pérez (father) is dead: he died in a death event",
+   "evidence": "que Dios perdone",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P538 crm:P100_died_in ex:D77Death_1",
+     "explicit"
+    ],
+    [
+     "ex:D77Death_1 a crm:E69_Death",
+     "auxiliary"
+    ]
+   ]
+  },
+  {
+   "id": "D77-014",
+   "kind": "relation",
+   "model": "Death ends before the start of (E2 wdt:P46)",
+   "statement": "The father's death precedes the sale",
+   "evidence": "que Dios perdone",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77Death_1 crm:P183_ends_before_the_start_of ex:D77",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-015",
+   "kind": "relation",
+   "model": "Death of the mother",
+   "statement": "Mayor Ferrándiz (mother) is also dead",
+   "evidence": "de Iohan Pérez e de Mayor Ferrándiz, que Dios perdone",
+   "scope": "uncertain",
+   "reason": "'que Dios perdone' follows both parents; the formula may refer to the mother too. The text does not settle it and the reference graph records only the father's death.",
+   "reference": []
+  },
+  {
+   "id": "D77-016",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Alfonso Ferrándiz, a buyer, is a person",
+   "evidence": "a vos Alfonso Ferrándiz, oriz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P154 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-017",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Alfonso Ferrándiz: given name 'Alfonso'",
+   "evidence": "a vos Alfonso Ferrándiz, oriz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P154 ex:givenName \"Alfonso\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-018",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Alfonso Ferrándiz: family name 'Ferrándiz'",
+   "evidence": "a vos Alfonso Ferrándiz, oriz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P154 ex:familyName \"Ferrándiz\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-019",
+   "kind": "entity",
+   "model": "Occupation (E3)",
+   "statement": "The occupation of Alfonso Ferrándiz ('oriz') is an occupation",
+   "evidence": "Alfonso Ferrándiz, oriz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77Oc1 a ex:Occupation",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-020",
+   "kind": "property",
+   "model": "Occupation native label (E3 wdt:P69)",
+   "statement": "The occupation is written 'oriz'",
+   "evidence": "Alfonso Ferrándiz, oriz",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-021",
+   "kind": "normalisation",
+   "model": "Occupation native label, capitalised in the reference",
+   "statement": "The occupation in regularised form: 'Oriz'",
+   "evidence": "Alfonso Ferrándiz, oriz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77Oc1 crm:P1_is_identified_by \"Oriz\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D77-022",
+   "kind": "relation",
+   "model": "Person occupation (E1 wdt:P52)",
+   "statement": "Alfonso Ferrándiz has the occupation 'oriz'",
+   "evidence": "Alfonso Ferrándiz, oriz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P154 ex:occupation ex:D77Oc1",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-023",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "María Álvariz, a buyer, is a person",
+   "evidence": "vuestra muller, María Álvariz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P103 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-024",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "María Álvariz: given name 'María'",
+   "evidence": "vuestra muller, María Álvariz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P103 ex:givenName \"María\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-025",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "María Álvariz: family name 'Álvariz'",
+   "evidence": "vuestra muller, María Álvariz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P103 ex:familyName \"Álvariz\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-026",
+   "kind": "relation",
+   "model": "Person spouse (E1 wdt:P56)",
+   "statement": "María Álvariz and Alfonso Ferrándiz are spouses",
+   "evidence": "a vuestra muller, María Álvariz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P103 ex:spouse ex:D77P154",
+     "explicit"
+    ],
+    [
+     "ex:D77P154 ex:spouse ex:D77P103",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-027",
+   "kind": "relation",
+   "model": "Person residence (E1 wdt:P55)",
+   "statement": "Alfonso Ferrándiz lives in Oviedo al Portal",
+   "evidence": "moradores en Oviedo al Portal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P154 ex:residence ex:Oviedo_Portal",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-028",
+   "kind": "relation",
+   "model": "Person residence (E1 wdt:P55)",
+   "statement": "María Álvariz lives in Oviedo al Portal",
+   "evidence": "moradores en Oviedo al Portal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P103 ex:residence ex:Oviedo_Portal",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-029",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Diego Álvariz de y de Borondes is a person",
+   "evidence": "tierra de Diego Álvariz de y de Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77PB1 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-030",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Diego Álvariz de y de Borondes: given name 'Diego'",
+   "evidence": "tierra de Diego Álvariz de y de Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77PB1 ex:givenName \"Diego\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-031",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Diego Álvariz de y de Borondes: family name 'Álvariz de y de Borondes'",
+   "evidence": "tierra de Diego Álvariz de y de Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77PB1 ex:familyName \"Álvariz de y de Borondes\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-032",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Pero Nieto de la Pobla is a person",
+   "evidence": "tierra de Pero Nieto de la Pobla",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P437 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-033",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Pero Nieto de la Pobla: given name 'Pero'",
+   "evidence": "tierra de Pero Nieto de la Pobla",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P437 ex:givenName \"Pero\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-034",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Pero Nieto de la Pobla: family name 'Nieto de la Pobla'",
+   "evidence": "tierra de Pero Nieto de la Pobla",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P437 ex:familyName \"Nieto de la Pobla\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-035",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Pero Álvariz de Vega is a person",
+   "evidence": "tierra de Pero Álvariz de Vega",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P112 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-036",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Pero Álvariz de Vega: given name 'Pero'",
+   "evidence": "tierra de Pero Álvariz de Vega",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P112 ex:givenName \"Pero\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-037",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Pero Álvariz de Vega: family name 'Álvariz de Vega'",
+   "evidence": "tierra de Pero Álvariz de Vega",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P112 ex:familyName \"Álvariz de Vega\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-038",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Pero Suáriz de y de Borondes is a person",
+   "evidence": "tierra vuestra e de Pero Suáriz de y de Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P728 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-039",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Pero Suáriz de y de Borondes: given name 'Pero'",
+   "evidence": "tierra vuestra e de Pero Suáriz de y de Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P728 ex:givenName \"Pero\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-040",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Pero Suáriz de y de Borondes: family name 'Suáriz de y de Borondes'",
+   "evidence": "tierra vuestra e de Pero Suáriz de y de Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P728 ex:familyName \"Suáriz de y de Borondes\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-041",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Garçía Pérez de y de Borondes is a person",
+   "evidence": "tierra de Garçía Pérez de y de Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P522 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-042",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Garçía Pérez de y de Borondes: given name 'Garçía'",
+   "evidence": "tierra de Garçía Pérez de y de Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P522 ex:givenName \"Garçía\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-043",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Garçía Pérez de y de Borondes: family name 'Pérez de y de Borondes'",
+   "evidence": "tierra de Garçía Pérez de y de Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P522 ex:familyName \"Pérez de y de Borondes\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-044",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Alfonso Peláiz de y de Borondes is a person",
+   "evidence": "conpanna de Alfonso Peláiz de y de Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P445 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-045",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Alfonso Peláiz de y de Borondes: given name 'Alfonso'",
+   "evidence": "conpanna de Alfonso Peláiz de y de Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P445 ex:givenName \"Alfonso\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-046",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Alfonso Peláiz de y de Borondes: family name 'Peláiz de y de Borondes'",
+   "evidence": "conpanna de Alfonso Peláiz de y de Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P445 ex:familyName \"Peláiz de y de Borondes\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-047",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Gonçalo Rodríguiz de Berzió is a person",
+   "evidence": "Gonçalo Rodríguiz de Berzió",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P635 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-048",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Gonçalo Rodríguiz de Berzió: given name 'Gonçalo'",
+   "evidence": "Gonçalo Rodríguiz de Berzió",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P635 ex:givenName \"Gonçalo\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-049",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Gonçalo Rodríguiz de Berzió: family name 'Rodríguiz de Berzió'",
+   "evidence": "Gonçalo Rodríguiz de Berzió",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P635 ex:familyName \"Rodríguiz de Berzió\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-050",
+   "kind": "entity",
+   "model": "Group (E12)",
+   "statement": "San Iohan de Lenna, an institution holding land, is a group",
+   "evidence": "tierra de San Iohan de Lenna apannada",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-051",
+   "kind": "entity",
+   "model": "Person without mention",
+   "statement": "A person Garçía Pérez distinct from the others",
+   "evidence": "Garçía Pérez de Borondes",
+   "scope": "uncertain",
+   "reason": "D77P525 has no mention of its own and no relation: both 'Garçía Pérez' passages name the person the reference calls D77P522.",
+   "reference": [
+    [
+     "ex:D77P525 a crm:E21_Person",
+     "uncertain"
+    ],
+    [
+     "ex:D77P525 ex:givenName \"Garçía\"",
+     "uncertain"
+    ],
+    [
+     "ex:D77P525 ex:familyName \"Pérez\"",
+     "uncertain"
+    ]
+   ]
+  },
+  {
+   "id": "D77-052",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "King Alfonso, who had the coins minted, is a person",
+   "evidence": "el rey don Alfonso",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P1 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-053",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Alfonso: given name 'Alfonso'",
+   "evidence": "el rey don Alfonso",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P1 ex:givenName \"Alfonso\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-054",
+   "kind": "property",
+   "model": "Person title (E1 wdt:P67)",
+   "statement": "Alfonso bears the title 'don'",
+   "evidence": "rey don Alfonso",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-055",
+   "kind": "property",
+   "model": "Person regnal ordinal (E1 wdt:P66)",
+   "statement": "Alfonso is Alfonso XI",
+   "evidence": "el rey don Alfonso",
+   "scope": "editorial",
+   "reason": "The ordinal is not in the text; it is the editor's identification of the king.",
+   "reference": [
+    [
+     "ex:D77P1 ex:regnalOrdinal \"XI\"",
+     "editorial"
+    ]
+   ]
+  },
+  {
+   "id": "D77-056",
+   "kind": "entity",
+   "model": "PublicOffice (E9)",
+   "statement": "The king's office ('rey') is a public office",
+   "evidence": "el rey don Alfonso",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77Oc1b a ex:PublicOffice",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-057",
+   "kind": "property",
+   "model": "PublicOffice native label (E9 wdt:P69)",
+   "statement": "The office is written 'rey'",
+   "evidence": "el rey don Alfonso",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-058",
+   "kind": "normalisation",
+   "model": "PublicOffice native label, capitalised in the reference",
+   "statement": "The office in regularised form: 'Rey'",
+   "evidence": "el rey don Alfonso",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77Oc1b crm:P1_is_identified_by \"Rey\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D77-059",
+   "kind": "relation",
+   "model": "Person position held (E1 wdt:P65)",
+   "statement": "Alfonso holds the office of king",
+   "evidence": "el rey don Alfonso",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P1 ex:position_held ex:D77Oc1b",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-060",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "Borondes is a place",
+   "evidence": "morador en Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Borondes a crm:E53_Place",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-061",
+   "kind": "property",
+   "model": "Place identifier (E4 wdt:P1)",
+   "statement": "The place is named 'Borondes'",
+   "evidence": "morador en Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Borondes crm:P1_is_identified_by \"Borondes\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-062",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "Grado is a place",
+   "evidence": "Borondes que ye en Grado",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-063",
+   "kind": "property",
+   "model": "Place identifier (E4 wdt:P1)",
+   "statement": "The place is named 'Grado'",
+   "evidence": "Borondes que ye en Grado",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-064",
+   "kind": "relation",
+   "model": "Place containment",
+   "statement": "Borondes lies in Grado",
+   "evidence": "Borondes que ye en Grado",
+   "scope": "outside-model",
+   "reason": "E4 Place has no property relating two places.",
+   "reference": []
+  },
+  {
+   "id": "D77-065",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "Oviedo al Portal is a place",
+   "evidence": "moradores en Oviedo al Portal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Oviedo_Portal a crm:E53_Place",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-066",
+   "kind": "property",
+   "model": "Place identifier (E4 wdt:P1)",
+   "statement": "The place is named 'Oviedo al Portal'",
+   "evidence": "moradores en Oviedo al Portal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Oviedo_Portal crm:P1_is_identified_by \"Oviedo al Portal\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-067",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "The hería of Traspinnera is a place",
+   "evidence": "enna hería de Traspinnera",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-068",
+   "kind": "property",
+   "model": "Place identifier (E4 wdt:P1)",
+   "statement": "The place is named 'Traspinnera'",
+   "evidence": "enna hería de Traspinnera",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-069",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "El Cantero is a place",
+   "evidence": "en logar que dizen el Cantero",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:El_Cantero a crm:E53_Place",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-070",
+   "kind": "property",
+   "model": "Place name as written (evidence of E4 wdt:P1)",
+   "statement": "The place is written 'el Cantero'",
+   "evidence": "en logar que dizen el Cantero",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-071",
+   "kind": "normalisation",
+   "model": "Place identifier (E4 wdt:P1), regularised",
+   "statement": "The place identifier in regularised form: 'El Cantero'",
+   "evidence": "en logar que dizen el Cantero",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:El_Cantero crm:P1_is_identified_by \"El Cantero\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D77-072",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "El Cono is a place",
+   "evidence": "en logar que dizen el Cono",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:El_Cono a crm:E53_Place",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-073",
+   "kind": "property",
+   "model": "Place name as written (evidence of E4 wdt:P1)",
+   "statement": "The place is written 'el Cono'",
+   "evidence": "en logar que dizen el Cono",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-074",
+   "kind": "normalisation",
+   "model": "Place identifier (E4 wdt:P1), regularised",
+   "statement": "The place identifier in regularised form: 'El Cono'",
+   "evidence": "en logar que dizen el Cono",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:El_Cono crm:P1_is_identified_by \"El Cono\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D77-075",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "El Nozedo is a place",
+   "evidence": "una tierra que dizen del Nozedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:El_Nozedo a crm:E53_Place",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-076",
+   "kind": "property",
+   "model": "Place name as written (evidence of E4 wdt:P1)",
+   "statement": "The place is written 'Nozedo'",
+   "evidence": "una tierra que dizen del Nozedo",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-077",
+   "kind": "normalisation",
+   "model": "Place identifier (E4 wdt:P1), regularised",
+   "statement": "The place identifier in regularised form: 'El Nozedo'",
+   "evidence": "una tierra que dizen del Nozedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:El_Nozedo crm:P1_is_identified_by \"El Nozedo\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D77-078",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "Oviedo is a place",
+   "evidence": "notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Oviedo a crm:E53_Place",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-079",
+   "kind": "property",
+   "model": "Place identifier (E4 wdt:P1)",
+   "statement": "The place is named 'Oviedo'",
+   "evidence": "notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Oviedo crm:P1_is_identified_by \"Oviedo\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-080",
+   "kind": "entity",
+   "model": "Purchase (E17)",
+   "statement": "The charter records a purchase (sale)",
+   "evidence": "vos viendo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 a crm:E96_Purchase",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-081",
+   "kind": "event-type",
+   "model": "Purchase has type (E17 wdt:P5)",
+   "statement": "The event is a sale",
+   "evidence": "viendo a vos Alfonso Ferrándiz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 crm:P2_has_type ex:Sale",
+     "explicit"
+    ],
+    [
+     "ex:Sale a crm:E55_Type",
+     "auxiliary"
+    ],
+    [
+     "ex:Sale crm:P1_is_identified_by \"Sale\"",
+     "auxiliary"
+    ]
+   ]
+  },
+  {
+   "id": "D77-082",
+   "kind": "participation",
+   "model": "Purchase transferred title from (E17 wdt:P18)",
+   "statement": "Mayor Ferrándiz sells",
+   "evidence": "yo Mayor Ferrándiz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 crm:P23_transferred_title_from ex:D77P224",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-083",
+   "kind": "participation",
+   "model": "Purchase transferred title to (E17 wdt:P17)",
+   "statement": "Alfonso Ferrándiz buys",
+   "evidence": "viendo a vos Alfonso Ferrándiz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 crm:P22_transferred_title_to ex:D77P154",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-084",
+   "kind": "participation",
+   "model": "Purchase transferred title to (E17 wdt:P17)",
+   "statement": "María Álvariz buys",
+   "evidence": "e a vuestra muller, María Álvariz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 crm:P22_transferred_title_to ex:D77P103",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-085",
+   "kind": "entity",
+   "model": "Site (E6)",
+   "statement": "The lands sold form a site",
+   "evidence": "el terçio de una tierra",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77_Properties a crm:E27_Site",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-086",
+   "kind": "relation",
+   "model": "Purchase transferred title of (E17 wdt:P19)",
+   "statement": "The sale transfers the lands",
+   "evidence": "el terçio de una tierra",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 crm:P24_transferred_title_of ex:D77_Properties",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-087",
+   "kind": "relation",
+   "model": "Site former or current location (E6 wdt:P27)",
+   "statement": "The lands lie at El Cantero",
+   "evidence": "en logar que dizen el Cantero",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77_Properties crm:P53_has_former_or_current_location ex:El_Cantero",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-088",
+   "kind": "relation",
+   "model": "Site former or current location (E6 wdt:P27)",
+   "statement": "The lands lie at El Cono",
+   "evidence": "en logar que dizen el Cono",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77_Properties crm:P53_has_former_or_current_location ex:El_Cono",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-089",
+   "kind": "relation",
+   "model": "Site former or current location (E6 wdt:P27)",
+   "statement": "The lands lie at El Nozedo",
+   "evidence": "una tierra que dizen del Nozedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77_Properties crm:P53_has_former_or_current_location ex:El_Nozedo",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-090",
+   "kind": "relation",
+   "model": "Site former or current location (E6 wdt:P27)",
+   "statement": "The lands lie in Borondes",
+   "evidence": "que yo he que iaz y en Borondes",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-091",
+   "kind": "relation",
+   "model": "Site former or current location (E6 wdt:P27)",
+   "statement": "The lands lie in the hería of Traspinnera",
+   "evidence": "enna hería de Traspinnera",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-092",
+   "kind": "relation",
+   "model": "Boundaries of the plots",
+   "statement": "Each plot is bounded by the lands of named holders",
+   "evidence": "en tales términos: de la parte de çima",
+   "scope": "outside-model",
+   "reason": "The model has no boundary or neighbour property; the holders are inventoried as persons.",
+   "reference": []
+  },
+  {
+   "id": "D77-093",
+   "kind": "quantity",
+   "model": "Shares of the plots",
+   "statement": "A third, a fourth, a twelfth of each plot are sold",
+   "evidence": "el terçio de una tierra",
+   "scope": "outside-model",
+   "reason": "The model has no share or fraction property.",
+   "reference": []
+  },
+  {
+   "id": "D77-094",
+   "kind": "relation",
+   "model": "Holders as collectives",
+   "statement": "Alfonso Peláiz has children; he holds land with a company",
+   "evidence": "tierra de fillos de Alfonso Peláiz",
+   "scope": "outside-model",
+   "reason": "Unnamed collectives (children, company) are not individual persons of the model.",
+   "reference": []
+  },
+  {
+   "id": "D77-095",
+   "kind": "entity",
+   "model": "MonetaryAmount (E7)",
+   "statement": "The price is a monetary amount",
+   "evidence": "quaraenta e tres maravedís",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77payment a crm:E97_Monetary_Amount",
+     "identification"
+    ]
+   ]
+  },
+  {
+   "id": "D77-096",
+   "kind": "relation",
+   "model": "Purchase had sales price (E17 wdt:P43)",
+   "statement": "The sale has that price",
+   "evidence": "por preçio que rescebí de vos, quaraenta e tres maravedís",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 crm:P179_had_sales_price ex:D77payment",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-097",
+   "kind": "quantity",
+   "model": "MonetaryAmount has value (E7 wdt:P33)",
+   "statement": "The price is 43",
+   "evidence": "quaraenta e tres maravedís",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77payment crm:P90_has_value 43",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D77-098",
+   "kind": "entity",
+   "model": "Currency (E10)",
+   "statement": "The maravedí is a currency",
+   "evidence": "quaraenta e tres maravedís",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Maravedi a crm:E98_Currency",
+     "explicit"
+    ],
+    [
+     "ex:Maravedi crm:P1_is_identified_by \"Maravedí\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D77-099",
+   "kind": "relation",
+   "model": "MonetaryAmount has currency (E7 wdt:P44)",
+   "statement": "The price is in maravedís",
+   "evidence": "quaraenta e tres maravedís",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77payment crm:P180_has_currency ex:Maravedi",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-100",
+   "kind": "relation",
+   "model": "Coinage of the maravedí",
+   "statement": "Maravedís of the coins King Alfonso had minted, at eleven dineros",
+   "evidence": "de los dineros quel rey don Alfonso mandó fazer",
+   "scope": "outside-model",
+   "reason": "The model has no property for a coinage standard.",
+   "reference": []
+  },
+  {
+   "id": "D77-101",
+   "kind": "relation",
+   "model": "Renunciation of the surplus",
+   "statement": "The seller gives any surplus value as a donation",
+   "evidence": "quítovos la mayoría e dóvosla en donación",
+   "scope": "outside-model",
+   "reason": "A formulaic clause of the sale, not a separate transfer of property.",
+   "reference": []
+  },
+  {
+   "id": "D77-102",
+   "kind": "relation",
+   "model": "Penalty clause",
+   "statement": "A penalty of 86 maravedís, and as much to the king",
+   "evidence": "peche en coto ochaenta e seys maravedís",
+   "scope": "outside-model",
+   "reason": "A conditional obligation, not an activity that took place; the model has no penalty.",
+   "reference": []
+  },
+  {
+   "id": "D77-103",
+   "kind": "relation",
+   "model": "Warranty clause",
+   "statement": "The seller warrants the sale",
+   "evidence": "otorgo de vos lo salvar a guarir",
+   "scope": "outside-model",
+   "reason": "A conditional obligation; the model has no warranty.",
+   "reference": []
+  },
+  {
+   "id": "D77-104",
+   "kind": "date",
+   "model": "Purchase has time span (E17 wdt:P6, E8 wdt:P32)",
+   "statement": "The sale is dated 14 December of era 1381 (1343-12-14)",
+   "evidence": "Fecha la carta cartorçe días de dezembre, era de mille e trezientos e ochaenta e hun annos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 crm:P4_has_time-span ex:Within_1343-12-14",
+     "explicit"
+    ],
+    [
+     "ex:Within_1343-12-14 a crm:E52_Time-Span",
+     "auxiliary"
+    ],
+    [
+     "ex:Within_1343-12-14 crm:P82_at_some_time_within \"1343-12-14\"^^xsd:date",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D77-105",
+   "kind": "relation",
+   "model": "Is documented in (wdt:P28) and Document (E5)",
+   "statement": "The sale is documented in AMSPO, FSV, nº 1627",
+   "evidence": "Fecha la carta",
+   "scope": "external",
+   "reason": "Neither the document nor its shelfmark is in the transcription; in MCKG they are archival metadata added at ingestion (MCKG researcher clarification).",
+   "reference": [
+    [
+     "ex:D77 crm:P70i_is_documented_in ex:AMSPO1627",
+     "external"
+    ],
+    [
+     "ex:AMSPO1627 a crm:E31_Document",
+     "external"
+    ],
+    [
+     "ex:AMSPO1627 crm:P1_is_identified_by \"AMSPO, FSV, nº 1627\"",
+     "external"
+    ]
+   ]
+  },
+  {
+   "id": "D77-106",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Roy Pérez, merchant, a witness, is a person",
+   "evidence": "Testigos: Roy Pérez, mercador",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P592 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-107",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Roy Pérez: given name 'Roy'",
+   "evidence": "Testigos: Roy Pérez, mercador",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P592 ex:givenName \"Roy\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-108",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Roy Pérez: family name 'Pérez'",
+   "evidence": "Testigos: Roy Pérez, mercador",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P592 ex:familyName \"Pérez\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-109",
+   "kind": "entity",
+   "model": "Occupation (E3)",
+   "statement": "The occupation 'mercador' is an occupation",
+   "evidence": "Roy Pérez, mercador",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77Oc3 a ex:Occupation",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-110",
+   "kind": "property",
+   "model": "Occupation native label (E3 wdt:P69)",
+   "statement": "The occupation is written 'mercador'",
+   "evidence": "Roy Pérez, mercador",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-111",
+   "kind": "normalisation",
+   "model": "Occupation native label, capitalised in the reference",
+   "statement": "The occupation in regularised form: 'Mercador'",
+   "evidence": "Roy Pérez, mercador",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77Oc3 crm:P1_is_identified_by \"Mercador\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D77-112",
+   "kind": "relation",
+   "model": "Person occupation (E1 wdt:P52)",
+   "statement": "Roy Pérez is a merchant",
+   "evidence": "Roy Pérez, mercador",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P592 ex:occupation ex:D77Oc3",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-113",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Pero Ferrándiz, a witness, is a person",
+   "evidence": "Pero Ferrándiz, dicho Pero de Vallo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P243 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-114",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Pero Ferrándiz: given name 'Pero'",
+   "evidence": "Pero Ferrándiz, dicho Pero de Vallo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P243 ex:givenName \"Pero\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-115",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Pero Ferrándiz: family name 'Ferrándiz'",
+   "evidence": "Pero Ferrándiz, dicho Pero de Vallo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P243 ex:familyName \"Ferrándiz\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-116",
+   "kind": "property",
+   "model": "Person nickname (E1 wdt:P51)",
+   "statement": "Pero Ferrándiz is called 'Pero de Vallo'",
+   "evidence": "dicho Pero de Vallo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P243 ex:nickname \"Pero de Vallo\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-117",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Roy Pérez, son of Roy Pérez del Rosal, a witness, is a person",
+   "evidence": "Roy Pérez, fillo de Roy Pérez del Rosal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77PB2 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-118",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Roy Pérez: given name 'Roy'",
+   "evidence": "Roy Pérez, fillo de Roy Pérez del Rosal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77PB2 ex:givenName \"Roy\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-119",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Roy Pérez: family name 'Pérez'",
+   "evidence": "Roy Pérez, fillo de Roy Pérez del Rosal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77PB2 ex:familyName \"Pérez\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-120",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Roy Pérez del Rosal is a person",
+   "evidence": "fillo de Roy Pérez del Rosal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P595 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-121",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Roy Pérez del Rosal: given name 'Roy'",
+   "evidence": "fillo de Roy Pérez del Rosal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P595 ex:givenName \"Roy\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-122",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Roy Pérez del Rosal: family name 'Pérez del Rosal'",
+   "evidence": "fillo de Roy Pérez del Rosal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P595 ex:familyName \"Pérez del Rosal\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-123",
+   "kind": "relation",
+   "model": "Person father / child (E1 wdt:P57, wdt:P59)",
+   "statement": "Roy Pérez del Rosal is the father of Roy Pérez",
+   "evidence": "Roy Pérez, fillo de Roy Pérez del Rosal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77PB2 ex:father ex:D77P595",
+     "explicit"
+    ],
+    [
+     "ex:D77P595 ex:child ex:D77PB2",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-124",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Gonçalo Prieto de Lena, a witness, is a person",
+   "evidence": "Gonçalo Prieto de Lena",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P609 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-125",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Gonçalo Prieto de Lena: given name 'Gonçalo'",
+   "evidence": "Gonçalo Prieto de Lena",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P609 ex:givenName \"Gonçalo\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-126",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Gonçalo Prieto de Lena: family name 'Prieto de Lena'",
+   "evidence": "Gonçalo Prieto de Lena",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P609 ex:familyName \"Prieto de Lena\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-127",
+   "kind": "participation",
+   "model": "Purchase carried out by (E17 wdt:P14), role witness",
+   "statement": "Roy Pérez, merchant, is a witness",
+   "evidence": "Testigos: Roy Pérez, mercador",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 crm:P14_carried_out_by ex:D77P592",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-128",
+   "kind": "participation",
+   "model": "Purchase carried out by (E17 wdt:P14), role witness",
+   "statement": "Pero Ferrándiz is a witness",
+   "evidence": "Pero Ferrándiz, dicho Pero de Vallo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 crm:P14_carried_out_by ex:D77P243",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-129",
+   "kind": "participation",
+   "model": "Purchase carried out by (E17 wdt:P14), role witness",
+   "statement": "Roy Pérez, son of Roy Pérez del Rosal, is a witness",
+   "evidence": "Roy Pérez, fillo de Roy Pérez del Rosal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 crm:P14_carried_out_by ex:D77PB2",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-130",
+   "kind": "participation",
+   "model": "Purchase carried out by (E17 wdt:P14), role witness",
+   "statement": "Garçía Pérez de Borondes, the neighbour Garçía Pérez de y de Borondes, is a witness",
+   "evidence": "Garçía Pérez de Borondes",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 crm:P14_carried_out_by ex:D77P522",
+     "identification"
+    ]
+   ]
+  },
+  {
+   "id": "D77-131",
+   "kind": "participation",
+   "model": "Purchase carried out by (E17 wdt:P14), role witness",
+   "statement": "Gonçalo Prieto de Lena is a witness",
+   "evidence": "Gonçalo Prieto de Lena",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 crm:P14_carried_out_by ex:D77P609",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-132",
+   "kind": "participation",
+   "model": "Carried out by, role qualifier (wdt:P13, crm:P14.1)",
+   "statement": "The persons listed act as witnesses",
+   "evidence": "Testigos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 crm:P14.1_in_the_role_of ex:Witness",
+     "explicit"
+    ],
+    [
+     "ex:Witness a crm:E55_Type",
+     "auxiliary"
+    ],
+    [
+     "ex:Witness crm:P1_is_identified_by \"Witness\"",
+     "auxiliary"
+    ]
+   ]
+  },
+  {
+   "id": "D77-133",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Iohan Pérez, the notary, is a person",
+   "evidence": "Yo Iohan Pérez, notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P544 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-134",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Iohan Pérez: given name 'Iohan'",
+   "evidence": "Yo Iohan Pérez, notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P544 ex:givenName \"Iohan\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-135",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Iohan Pérez: family name 'Pérez'",
+   "evidence": "Yo Iohan Pérez, notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P544 ex:familyName \"Pérez\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-136",
+   "kind": "entity",
+   "model": "PublicOffice (E9)",
+   "statement": "Public notary of the king in Oviedo is a public office",
+   "evidence": "notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77Oc2 a ex:PublicOffice",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-137",
+   "kind": "property",
+   "model": "PublicOffice native label (E9 wdt:P69)",
+   "statement": "The office is written 'notario público del rey en Oviedo'",
+   "evidence": "notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D77-138",
+   "kind": "normalisation",
+   "model": "PublicOffice native label, capitalised in the reference",
+   "statement": "The office in regularised form: 'Notario público del rey en Oviedo'",
+   "evidence": "notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77Oc2 crm:P1_is_identified_by \"Notario público del rey en Oviedo\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D77-139",
+   "kind": "relation",
+   "model": "PublicOffice applies to jurisdiction (E9 wdt:P64)",
+   "statement": "The office's jurisdiction is Oviedo",
+   "evidence": "notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77Oc2 ex:applies_to_jurisdiction ex:Oviedo",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-140",
+   "kind": "relation",
+   "model": "Person position held (E1 wdt:P65)",
+   "statement": "Iohan Pérez holds that office",
+   "evidence": "Iohan Pérez, notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77P544 ex:position_held ex:D77Oc2",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D77-141",
+   "kind": "participation",
+   "model": "Purchase carried out by (E17 wdt:P14), role notary",
+   "statement": "Iohan Pérez acts as notary of the sale",
+   "evidence": "Yo Iohan Pérez, notario público del rey en Oviedo, fiz escrivir esta carta",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D77 crm:P14_carried_out_byPQ14.1-Notary ex:D77P544",
+     "identification"
+    ]
+   ]
+  },
+  {
+   "id": "D77-142",
+   "kind": "entity",
+   "model": "Production (E18)",
+   "statement": "The notary had the charter written and signed it",
+   "evidence": "fiz escrivir esta carta e fiz en ella mio signno",
+   "scope": "in",
+   "reference": []
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semquill"
+dynamic = ["version"]
+description = "SemQuill, Semantic Annotation Studio: configurable semantic annotation of texts with TEI export and declarative transformation to RDF."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+    "lxml>=5.2",
+    "rdflib>=7.0",
+    "pyshacl>=0.26",
+]
+
+[project.urls]
+# Valid once the repository has been renamed to "semquill".
+Repository = "https://github.com/EnriqueJRodriguez/semquill"
+
+[project.optional-dependencies]
+gui = [
+    "PySide6>=6.6",
+]
+dev = [
+    "pytest>=8",
+]
+
+[project.gui-scripts]
+semquill = "semquill.gui.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.dynamic]
+version = {attr = "semquill.__version__"}
+
+[tool.setuptools.package-data]
+"semquill.profiles" = ["data/*/*"]
+"semquill.gui" = ["resources/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

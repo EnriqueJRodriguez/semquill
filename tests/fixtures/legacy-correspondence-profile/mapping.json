@@ -1,0 +1,28 @@
+{
+  "id": "correspondence-mentions",
+  "version": "1",
+  "base": "https://example.org/letters/",
+  "namespaces": {
+    "schema": "https://schema.org/"
+  },
+  "rules": [
+    {
+      "id": "person-mention",
+      "element": "persName",
+      "subject": { "source": "attribute", "attribute": "ref" },
+      "types": ["schema:Person"],
+      "properties": [
+        { "predicate": "schema:name", "source": "text" }
+      ]
+    },
+    {
+      "id": "place-mention",
+      "element": "placeName",
+      "subject": { "source": "attribute", "attribute": "ref" },
+      "types": ["schema:Place"],
+      "properties": [
+        { "predicate": "schema:name", "source": "text" }
+      ]
+    }
+  ]
+}

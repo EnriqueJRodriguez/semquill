@@ -1,0 +1,204 @@
+{
+  "annotations": [
+    {
+      "id": "pub-01",
+      "target": {
+        "block_id": "b1",
+        "start": 0,
+        "end": 13
+      },
+      "text": "Ada Fernández",
+      "type": "researcher",
+      "properties": {
+        "ref": "#researcher-1"
+      },
+      "profile_rule_id": "researcher"
+    },
+    {
+      "id": "pub-02",
+      "target": {
+        "block_id": "b1",
+        "start": 15,
+        "end": 57
+      },
+      "text": "researcher at the University of Valladolid",
+      "type": "affiliated-with",
+      "properties": {
+        "ref": "#researcher-1",
+        "corresp": "#pub-03"
+      },
+      "profile_rule_id": "affiliated-with"
+    },
+    {
+      "id": "pub-03",
+      "target": {
+        "block_id": "b1",
+        "start": 33,
+        "end": 57
+      },
+      "text": "University of Valladolid",
+      "type": "institution",
+      "properties": {
+        "ref": "#institution-1"
+      },
+      "profile_rule_id": "institution"
+    },
+    {
+      "id": "pub-04",
+      "target": {
+        "block_id": "b1",
+        "start": 59,
+        "end": 110
+      },
+      "text": "is the author of the article Linked charters (2021)",
+      "type": "author-of",
+      "properties": {
+        "ref": "#researcher-1",
+        "corresp": "#pub-05"
+      },
+      "profile_rule_id": "author-of"
+    },
+    {
+      "id": "pub-05",
+      "target": {
+        "block_id": "b1",
+        "start": 80,
+        "end": 110
+      },
+      "text": "article Linked charters (2021)",
+      "type": "publication",
+      "properties": {
+        "ref": "#publication-1"
+      },
+      "profile_rule_id": "publication"
+    },
+    {
+      "id": "pub-06",
+      "target": {
+        "block_id": "b1",
+        "start": 88,
+        "end": 103
+      },
+      "text": "Linked charters",
+      "type": "title",
+      "properties": {
+        "ref": "#publication-1"
+      },
+      "profile_rule_id": "title"
+    },
+    {
+      "id": "pub-07",
+      "target": {
+        "block_id": "b1",
+        "start": 105,
+        "end": 109
+      },
+      "text": "2021",
+      "type": "year",
+      "properties": {
+        "ref": "#publication-1"
+      },
+      "profile_rule_id": "year"
+    },
+    {
+      "id": "pub-08",
+      "target": {
+        "block_id": "b2",
+        "start": 0,
+        "end": 18
+      },
+      "text": "Her second article",
+      "type": "author-of",
+      "properties": {
+        "ref": "#researcher-1",
+        "corresp": "#pub-09"
+      },
+      "profile_rule_id": "author-of"
+    },
+    {
+      "id": "pub-09",
+      "target": {
+        "block_id": "b2",
+        "start": 20,
+        "end": 43
+      },
+      "text": "Charters as data (2023)",
+      "type": "publication",
+      "properties": {
+        "ref": "#publication-2"
+      },
+      "profile_rule_id": "publication"
+    },
+    {
+      "id": "pub-10",
+      "target": {
+        "block_id": "b2",
+        "start": 20,
+        "end": 36
+      },
+      "text": "Charters as data",
+      "type": "title",
+      "properties": {
+        "ref": "#publication-2"
+      },
+      "profile_rule_id": "title"
+    },
+    {
+      "id": "pub-11",
+      "target": {
+        "block_id": "b2",
+        "start": 38,
+        "end": 42
+      },
+      "text": "2023",
+      "type": "year",
+      "properties": {
+        "ref": "#publication-2"
+      },
+      "profile_rule_id": "year"
+    },
+    {
+      "id": "pub-12",
+      "target": {
+        "block_id": "b2",
+        "start": 45,
+        "end": 85
+      },
+      "text": "cites the article Linked charters (2021)",
+      "type": "cites",
+      "properties": {
+        "ref": "#publication-2",
+        "corresp": "#pub-13"
+      },
+      "profile_rule_id": "cites"
+    },
+    {
+      "id": "pub-13",
+      "target": {
+        "block_id": "b2",
+        "start": 63,
+        "end": 85
+      },
+      "text": "Linked charters (2021)",
+      "type": "publication",
+      "properties": {
+        "ref": "#publication-1"
+      },
+      "profile_rule_id": "publication"
+    },
+    {
+      "id": "pub-14",
+      "target": {
+        "block_id": "b2",
+        "start": 107,
+        "end": 118
+      },
+      "text": "12 May 2023",
+      "type": "date-expression",
+      "properties": {
+        "when": "2023-05-12"
+      },
+      "profile_rule_id": "date-expression"
+    }
+  ]
+}

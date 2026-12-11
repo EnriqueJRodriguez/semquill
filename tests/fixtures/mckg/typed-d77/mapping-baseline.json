@@ -1,0 +1,259 @@
+{
+  "id": "mckg-d77-baseline",
+  "version": "1",
+  "base": "http://example.org/",
+  "namespaces": {
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "ex": "http://example.org/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "rules": [
+    {
+      "id": "person",
+      "element": "persName",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E21_Person"
+      ],
+      "properties": []
+    },
+    {
+      "id": "given-name",
+      "element": "rs",
+      "match": {
+        "attribute": "type",
+        "equals": "given-name"
+      },
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:givenName",
+          "source": "text"
+        }
+      ]
+    },
+    {
+      "id": "family-name",
+      "element": "rs",
+      "match": {
+        "attribute": "type",
+        "equals": "family-name"
+      },
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:familyName",
+          "source": "text"
+        }
+      ]
+    },
+    {
+      "id": "nickname",
+      "element": "rs",
+      "match": {
+        "attribute": "type",
+        "equals": "nickname"
+      },
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:nickname",
+          "source": "text"
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "element": "placeName",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E53_Place"
+      ],
+      "properties": [
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "text"
+        }
+      ]
+    },
+    {
+      "id": "occupation",
+      "element": "rs",
+      "match": {
+        "attribute": "type",
+        "equals": "occupation"
+      },
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "ex:Occupation"
+      ],
+      "properties": [
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "text"
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "element": "rs",
+      "match": {
+        "attribute": "type",
+        "equals": "office"
+      },
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "ex:PublicOffice"
+      ],
+      "properties": [
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "text"
+        }
+      ]
+    },
+    {
+      "id": "sale",
+      "element": "rs",
+      "match": {
+        "attribute": "type",
+        "equals": "sale"
+      },
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E96_Purchase"
+      ],
+      "properties": []
+    },
+    {
+      "id": "transaction-type",
+      "element": "rs",
+      "match": {
+        "attribute": "type",
+        "equals": "transaction-type"
+      },
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E55_Type"
+      ],
+      "properties": []
+    },
+    {
+      "id": "participant-role",
+      "element": "rs",
+      "match": {
+        "attribute": "type",
+        "equals": "participant-role"
+      },
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E55_Type"
+      ],
+      "properties": []
+    },
+    {
+      "id": "price",
+      "element": "rs",
+      "match": {
+        "attribute": "type",
+        "equals": "price"
+      },
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E97_Monetary_Amount"
+      ],
+      "properties": []
+    },
+    {
+      "id": "currency",
+      "element": "rs",
+      "match": {
+        "attribute": "type",
+        "equals": "currency"
+      },
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E98_Currency"
+      ],
+      "properties": [
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "text"
+        }
+      ]
+    },
+    {
+      "id": "death",
+      "element": "rs",
+      "match": {
+        "attribute": "type",
+        "equals": "death"
+      },
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E69_Death"
+      ],
+      "properties": []
+    },
+    {
+      "id": "time-span",
+      "element": "date",
+      "subject": {
+        "source": "xml_id"
+      },
+      "types": [
+        "crm:E52_Time-Span"
+      ],
+      "properties": [
+        {
+          "predicate": "crm:P82_at_some_time_within",
+          "source": "attribute",
+          "attribute": "when",
+          "datatype": "xsd:date"
+        }
+      ]
+    }
+  ]
+}

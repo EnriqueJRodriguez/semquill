@@ -1,0 +1,1754 @@
+{
+ "case": "D93",
+ "source": "evaluation/reference-materials/D93.txt",
+ "reference": "evaluation/reference-materials/D93.ttl",
+ "_comment": "Hand-written inventory of the knowledge units of the charter (criteria.md). 'evidence' is a passage of the transcription; 'reference' lists the triples of the reference graph that state the unit, each with its category. Fixed before the evaluated project, profile or mapping were changed.",
+ "units": [
+  {
+   "id": "D93-001",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Alffonso Ferrándiz of Fueio, who sold and now compensates, is a person",
+   "evidence": "yo, Alffonso Ferrándiz, morador en Fueio",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P157 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-002",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Alffonso Ferrándiz: given name 'Alffonso'",
+   "evidence": "yo, Alffonso Ferrándiz, morador en Fueio",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P157 ex:givenName \"Alffonso\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-003",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Alffonso Ferrándiz: family name 'Ferrándiz'",
+   "evidence": "yo, Alffonso Ferrándiz, morador en Fueio",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P157 ex:familyName \"Ferrándiz\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-004",
+   "kind": "relation",
+   "model": "Person residence (E1 wdt:P55)",
+   "statement": "Alffonso Ferrándiz lives in Fueio",
+   "evidence": "morador en Fueio",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P157 ex:residence ex:Fuejo",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-005",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Fernán Garçía, his father, is a person",
+   "evidence": "fillo de Fernán Garçía",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P268 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-006",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Fernán Garçía: given name 'Fernán'",
+   "evidence": "fillo de Fernán Garçía",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P268 ex:givenName \"Fernán\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-007",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Fernán Garçía: family name 'Garçía'",
+   "evidence": "fillo de Fernán Garçía",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P268 ex:familyName \"Garçía\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-008",
+   "kind": "relation",
+   "model": "Person father / child (E1 wdt:P57, wdt:P59)",
+   "statement": "Fernán Garçía is the father of Alffonso Ferrándiz",
+   "evidence": "fillo de Fernán Garçía",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P157 ex:father ex:D93P268",
+     "explicit"
+    ],
+    [
+     "ex:D93P268 ex:child ex:D93P157",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-009",
+   "kind": "relation",
+   "model": "Person died in (E1 wdt:P35) / Death (E2)",
+   "statement": "Fernán Garçía is dead",
+   "evidence": "Fernán Garçía, que Dios perdone",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P268 crm:P100_died_in ex:D93Death_1",
+     "explicit"
+    ],
+    [
+     "ex:D93Death_1 a crm:E69_Death",
+     "auxiliary"
+    ]
+   ]
+  },
+  {
+   "id": "D93-010",
+   "kind": "relation",
+   "model": "Death ends before the start of (E2 wdt:P46)",
+   "statement": "His death precedes the compensation",
+   "evidence": "que Dios perdone",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93Death_1 crm:P183_ends_before_the_start_of ex:D93",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-011",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Taresa Díaz, his mother, is a person",
+   "evidence": "e de Taresa Díaz, sua muller",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P142 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-012",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Taresa Díaz: given name written 'Taresa'",
+   "evidence": "e de Taresa Díaz, sua muller",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P142 ex:givenName \"Taresa\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-013",
+   "kind": "normalisation",
+   "model": "Person given name, regularised",
+   "statement": "Her given name in regularised form: 'Teresa'",
+   "evidence": "e de Taresa Díaz, sua muller",
+   "scope": "withdrawn",
+   "reference": [],
+   "reason": "Revision of 2026-12-08: the unit came only from the reference graph, whose 'Teresa' was an error corrected by the MCKG researcher (now 'Taresa', classified under D93-012). The charter writes Taresa and states no other form."
+  },
+  {
+   "id": "D93-014",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Taresa Díaz: family name 'Díaz'",
+   "evidence": "e de Taresa Díaz, sua muller",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P142 ex:familyName \"Díaz\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-015",
+   "kind": "relation",
+   "model": "Person mother / child (E1 wdt:P58, wdt:P59)",
+   "statement": "Taresa Díaz is the mother of Alffonso Ferrándiz",
+   "evidence": "e de Taresa Díaz, sua muller",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P157 ex:mother ex:D93P142",
+     "explicit"
+    ],
+    [
+     "ex:D93P142 ex:child ex:D93P157",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-016",
+   "kind": "relation",
+   "model": "Person spouse (E1 wdt:P56)",
+   "statement": "Taresa Díaz and Fernán Garçía are spouses",
+   "evidence": "Taresa Díaz, sua muller",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P142 ex:spouse ex:D93P268",
+     "explicit"
+    ],
+    [
+     "ex:D93P268 ex:spouse ex:D93P142",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-017",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Alffonso Ferrándiz, goldsmith of Oviedo, who bought and now receives, is a person",
+   "evidence": "vendí a vos Alffonso Ferrándiz, oriz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P154 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-018",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Alffonso Ferrándiz: given name 'Alffonso'",
+   "evidence": "vendí a vos Alffonso Ferrándiz, oriz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P154 ex:givenName \"Alffonso\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-019",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Alffonso Ferrándiz: family name 'Ferrándiz'",
+   "evidence": "vendí a vos Alffonso Ferrándiz, oriz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P154 ex:familyName \"Ferrándiz\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-020",
+   "kind": "entity",
+   "model": "Occupation (E3)",
+   "statement": "'oriz' is an occupation",
+   "evidence": "Alffonso Ferrándiz, oriz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93Oc3 a ex:Occupation",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-021",
+   "kind": "property",
+   "model": "Occupation native label (E3 wdt:P69)",
+   "statement": "The occupation is written 'oriz'",
+   "evidence": "Alffonso Ferrándiz, oriz",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-022",
+   "kind": "normalisation",
+   "model": "Occupation native label, capitalised in the reference",
+   "statement": "The occupation in regularised form: 'Oriz'",
+   "evidence": "Alffonso Ferrándiz, oriz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93Oc3 crm:P1_is_identified_by \"Oriz\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D93-023",
+   "kind": "relation",
+   "model": "Person occupation (E1 wdt:P52)",
+   "statement": "Alffonso Ferrándiz of Oviedo is a goldsmith",
+   "evidence": "Alffonso Ferrándiz, oriz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P154 ex:occupation ex:D93Oc3",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-024",
+   "kind": "relation",
+   "model": "Person residence (E1 wdt:P55)",
+   "statement": "He lives in Oviedo al Portal",
+   "evidence": "oriz morador en Oviedo al Portal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P154 ex:residence ex:Oviedo_Portal",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-025",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "Fueio is a place",
+   "evidence": "morador en Fueio",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Fuejo a crm:E53_Place",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-026",
+   "kind": "property",
+   "model": "Place identifier (E4 wdt:P1)",
+   "statement": "The place is named 'Fueio'",
+   "evidence": "morador en Fueio",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Fuejo crm:P1_is_identified_by \"Fueio\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-027",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "Grado is a place",
+   "evidence": "conçello de Grado",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-028",
+   "kind": "property",
+   "model": "Place identifier (E4 wdt:P1)",
+   "statement": "The place is named 'Grado'",
+   "evidence": "conçello de Grado",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-029",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "Oviedo al Portal is a place",
+   "evidence": "morador en Oviedo al Portal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Oviedo_Portal a crm:E53_Place",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-030",
+   "kind": "property",
+   "model": "Place identifier (E4 wdt:P1)",
+   "statement": "The place is named 'Oviedo al Portal'",
+   "evidence": "morador en Oviedo al Portal",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Oviedo_Portal crm:P1_is_identified_by \"Oviedo al Portal\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-031",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "Váscones is a place",
+   "evidence": "que iaz en Váscones",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-032",
+   "kind": "property",
+   "model": "Place identifier (E4 wdt:P1)",
+   "statement": "The place is named 'Váscones'",
+   "evidence": "que iaz en Váscones",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-033",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "Traspinnera is a place",
+   "evidence": "enna ería que dizen de Traspinnera",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-034",
+   "kind": "property",
+   "model": "Place identifier (E4 wdt:P1)",
+   "statement": "The place is named 'Traspinnera'",
+   "evidence": "enna ería que dizen de Traspinnera",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-035",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "San Martino de Gurullés is a place",
+   "evidence": "felegresía de San Martino de Gurullés",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-036",
+   "kind": "property",
+   "model": "Place identifier (E4 wdt:P1)",
+   "statement": "The place is named 'San Martino de Gurullés'",
+   "evidence": "felegresía de San Martino de Gurullés",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-037",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "Sienra de Perediel is a place",
+   "evidence": "la ería que dizen la Sienra de Perediel",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Sienra_de_Perediella_ería a crm:E53_Place",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-038",
+   "kind": "property",
+   "model": "Place identifier (E4 wdt:P1)",
+   "statement": "The place is named 'Sienra de Perediel'",
+   "evidence": "la ería que dizen la Sienra de Perediel",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Sienra_de_Perediella_ería crm:P1_is_identified_by \"Sienra de Perediel\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-039",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "Tegos del Castro is a place",
+   "evidence": "tierra que dizen los Tegos del Castro",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-040",
+   "kind": "property",
+   "model": "Place identifier (E4 wdt:P1)",
+   "statement": "The place is named 'Tegos del Castro'",
+   "evidence": "tierra que dizen los Tegos del Castro",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-041",
+   "kind": "relation",
+   "model": "Place containment",
+   "statement": "Fueio lies in the concejo of Grado",
+   "evidence": "Fueio que ye en conçello de Grado",
+   "scope": "outside-model",
+   "reason": "E4 Place has no property relating two places.",
+   "reference": []
+  },
+  {
+   "id": "D93-042",
+   "kind": "entity",
+   "model": "Purchase (E17)",
+   "statement": "Alffonso Ferrándiz had earlier sold a land to Alffonso Ferrándiz of Oviedo",
+   "evidence": "yo vendí a vos Alffonso Ferrándiz",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-043",
+   "kind": "event-type",
+   "model": "Purchase has type (E17 wdt:P5)",
+   "statement": "That earlier event is a sale",
+   "evidence": "yo vendí",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-044",
+   "kind": "participation",
+   "model": "Purchase transferred title from (E17 wdt:P18)",
+   "statement": "Alffonso Ferrándiz of Fueio sold it",
+   "evidence": "yo vendí",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-045",
+   "kind": "participation",
+   "model": "Purchase transferred title to (E17 wdt:P17)",
+   "statement": "Alffonso Ferrándiz of Oviedo bought it",
+   "evidence": "vendí a vos Alffonso Ferrándiz",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-046",
+   "kind": "entity",
+   "model": "Site (E6)",
+   "statement": "The land sold earlier is a site",
+   "evidence": "[una tierra] que iaz en Váscones",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-047",
+   "kind": "relation",
+   "model": "Purchase transferred title of (E17 wdt:P19)",
+   "statement": "The earlier sale transferred that land",
+   "evidence": "[una tierra] que iaz en Váscones",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-048",
+   "kind": "relation",
+   "model": "Site former or current location (E6 wdt:P27)",
+   "statement": "That land lies in Váscones",
+   "evidence": "que iaz en Váscones",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-049",
+   "kind": "relation",
+   "model": "Site former or current location (E6 wdt:P27)",
+   "statement": "That land lies in the ería of Traspinnera",
+   "evidence": "enna ería que dizen de Traspinnera",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-050",
+   "kind": "entity",
+   "model": "MonetaryAmount (E7)",
+   "statement": "The earlier price is a monetary amount",
+   "evidence": "por diez e siete maravedís",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-051",
+   "kind": "relation",
+   "model": "Purchase had sales price (E17 wdt:P43)",
+   "statement": "The earlier sale had that price",
+   "evidence": "por diez e siete maravedís",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-052",
+   "kind": "quantity",
+   "model": "MonetaryAmount has value (E7 wdt:P33)",
+   "statement": "The earlier price is 17",
+   "evidence": "diez e siete maravedís",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-053",
+   "kind": "entity",
+   "model": "Currency (E10)",
+   "statement": "The maravedí is a currency",
+   "evidence": "diez e siete maravedís",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Maravedi a crm:E98_Currency",
+     "explicit"
+    ],
+    [
+     "ex:Maravedi crm:P1_is_identified_by \"Maravedí\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D93-054",
+   "kind": "relation",
+   "model": "MonetaryAmount has currency (E7 wdt:P44)",
+   "statement": "The earlier price is in maravedís",
+   "evidence": "diez e siete maravedís",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-055",
+   "kind": "entity",
+   "model": "MonetaryAmount without mention",
+   "statement": "A monetary amount of 8 maravedís named after charter D92",
+   "evidence": "diez e siete maravedís",
+   "scope": "uncertain",
+   "reason": "No amount of 8 occurs in D93 (its amounts are 17, the earlier price, and 40, the penalty) and the amount is linked to no event of D93.",
+   "reference": [
+    [
+     "ex:D92payment a crm:E97_MonetaryAmount",
+     "uncertain"
+    ],
+    [
+     "ex:D92payment crm:P90_has_value 8",
+     "uncertain"
+    ],
+    [
+     "ex:D92payment crm:P180_has_currency ex:Maravedi",
+     "uncertain"
+    ]
+   ]
+  },
+  {
+   "id": "D93-056",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Iohan Ferrándiz de Grado is a person",
+   "evidence": "ye enbargada per Iohan Ferrándiz de Grado",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P200 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-057",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Iohan Ferrándiz de Grado: given name 'Iohan'",
+   "evidence": "ye enbargada per Iohan Ferrándiz de Grado",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P200 ex:givenName \"Iohan\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-058",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Iohan Ferrándiz de Grado: family name 'Ferrándiz de Grado'",
+   "evidence": "ye enbargada per Iohan Ferrándiz de Grado",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P200 ex:familyName \"Ferrándiz de Grado\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-059",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Alffonso is a person",
+   "evidence": "e per Alffonso […]",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93PB2 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-060",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Alffonso: given name 'Alffonso'",
+   "evidence": "e per Alffonso […]",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93PB2 ex:givenName \"Alffonso\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-061",
+   "kind": "entity",
+   "model": "Activity (E15)",
+   "statement": "The land sold earlier was seized (enbargada)",
+   "evidence": "ye enbargada per Iohan Ferrándiz de Grado",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-062",
+   "kind": "participation",
+   "model": "Activity carried out by (E15 wdt:P14)",
+   "statement": "Iohan Ferrándiz de Grado seized it",
+   "evidence": "enbargada per Iohan Ferrándiz de Grado",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-063",
+   "kind": "participation",
+   "model": "Activity carried out by (E15 wdt:P14)",
+   "statement": "Alffonso […] seized it",
+   "evidence": "e per Alffonso […]",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-064",
+   "kind": "entity",
+   "model": "Acquisition (E16)",
+   "statement": "The charter records an acquisition by compensation",
+   "evidence": "dovos por ende",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93 a crm:E8_Acquisition",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-065",
+   "kind": "event-type",
+   "model": "Acquisition has type (E16 wdt:P5)",
+   "statement": "The acquisition is a compensation",
+   "evidence": "vos do por [cuenta] de la dicha tierra que vos avía vendida e que vos foe enbargada",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93 crm:P2_has_type ex:Compensation",
+     "explicit"
+    ],
+    [
+     "ex:Compensation a crm:E55_Type",
+     "auxiliary"
+    ],
+    [
+     "ex:Compensation crm:P1_is_identified_by \"Compensation\"",
+     "auxiliary"
+    ]
+   ]
+  },
+  {
+   "id": "D93-066",
+   "kind": "participation",
+   "model": "Acquisition transferred title from (E16 wdt:P18)",
+   "statement": "Alffonso Ferrándiz of Fueio gives",
+   "evidence": "E yo por esta razón dovos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93 crm:P23_transferred_title_from ex:D93P157",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-067",
+   "kind": "participation",
+   "model": "Acquisition transferred title to (E16 wdt:P17)",
+   "statement": "Alffonso Ferrándiz of Oviedo receives",
+   "evidence": "vos do el iur e la propriedat",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93 crm:P22_transferred_title_to ex:D93P154",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-068",
+   "kind": "entity",
+   "model": "Site (E6)",
+   "statement": "The sixth of a land given is a site",
+   "evidence": "el sesmo que yo he en una tierra",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93_Properties a crm:E27_Site",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-069",
+   "kind": "relation",
+   "model": "Acquisition transferred title of (E16 wdt:P19)",
+   "statement": "The compensation transfers that sixth",
+   "evidence": "El sesmo desta tierra sobredicha",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93 crm:P24_transferred_title_of ex:D93_Properties",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-070",
+   "kind": "relation",
+   "model": "Site former or current location (E6 wdt:P27)",
+   "statement": "It lies in the Sienra de Perediel",
+   "evidence": "en la ería que dizen la Sienra de Perediel",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93_Properties crm:P53_has_former_or_current_location ex:Sienra_de_Perediella_ería",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-071",
+   "kind": "relation",
+   "model": "Site former or current location (E6 wdt:P27)",
+   "statement": "It lies in the parish of San Martino de Gurullés",
+   "evidence": "que iaz en la felegresía de San Martino de Gurullés",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-072",
+   "kind": "relation",
+   "model": "Share and co-owners",
+   "statement": "A sixth; the other five sixths belong to Taresa Díaz and the heirs of Fernán Garçía",
+   "evidence": "son los otros çinco sesmos de la dicha Taresa Díaz",
+   "scope": "outside-model",
+   "reason": "The model has no share or ownership property.",
+   "reference": []
+  },
+  {
+   "id": "D93-073",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Diego Pérez de Perediello is a person",
+   "evidence": "tierra de herederos de Diego Pérez de Perediello",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P505 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-074",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Diego Pérez de Perediello: given name 'Diego'",
+   "evidence": "tierra de herederos de Diego Pérez de Perediello",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P505 ex:givenName \"Diego\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-075",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Diego Pérez de Perediello: family name 'Pérez de Perediello'",
+   "evidence": "tierra de herederos de Diego Pérez de Perediello",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P505 ex:familyName \"Pérez de Perediello\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-076",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Pero Díaz, holder of a neighbouring land, is a person",
+   "evidence": "conpanna de [Pero D]íaz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93PB3 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-077",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Pero Díaz: given name 'Pero'",
+   "evidence": "[Pero D]íaz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93PB3 ex:givenName \"Pero\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-078",
+   "kind": "normalisation",
+   "model": "Person family name, editorial marks removed",
+   "statement": "Pero Díaz: family name 'Díaz'",
+   "evidence": "[Pero D]íaz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93PB3 ex:familyName \"Díaz\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D93-079",
+   "kind": "relation",
+   "model": "Boundaries of the plot",
+   "statement": "The land is bounded by lands of named holders",
+   "evidence": "E esta terra iaz en tales términos",
+   "scope": "outside-model",
+   "reason": "The model has no boundary or neighbour property; the holders are inventoried as persons.",
+   "reference": []
+  },
+  {
+   "id": "D93-080",
+   "kind": "relation",
+   "model": "Holders as collectives",
+   "statement": "Heirs of Diego Pérez de Perediello; a company of Pero Díaz",
+   "evidence": "tierra de herederos de Diego Pérez de Perediello",
+   "scope": "outside-model",
+   "reason": "Unnamed collectives (heirs, company) are not individual persons of the model.",
+   "reference": []
+  },
+  {
+   "id": "D93-081",
+   "kind": "relation",
+   "model": "Penalty clause",
+   "statement": "A penalty of 40 maravedís",
+   "evidence": "peche en coto quaraenta maravedís",
+   "scope": "outside-model",
+   "reason": "A conditional obligation; the model has no penalty.",
+   "reference": []
+  },
+  {
+   "id": "D93-082",
+   "kind": "relation",
+   "model": "Warranty clause",
+   "statement": "The grantor warrants the transfer",
+   "evidence": "otorgo de vos lo salvar e guarir",
+   "scope": "outside-model",
+   "reason": "A conditional obligation; the model has no warranty.",
+   "reference": []
+  },
+  {
+   "id": "D93-083",
+   "kind": "date",
+   "model": "Acquisition has time span (E16 wdt:P6, E8 wdt:P32)",
+   "statement": "The compensation is dated 29 May of era 1386 (1348-05-29)",
+   "evidence": "veynte e nueve días de mayo, era de mille e trezientos e ochaenta e seys annos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93 crm:P4_has_time-span ex:Within_1348-05-29",
+     "explicit"
+    ],
+    [
+     "ex:Within_1348-05-29 a crm:E52_Time-Span",
+     "auxiliary"
+    ],
+    [
+     "ex:Within_1348-05-29 crm:P82_at_some_time_within \"1348-05-29\"^^xsd:date",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D93-084",
+   "kind": "relation",
+   "model": "Place of issue",
+   "statement": "The charter was made in Oviedo",
+   "evidence": "Fecha la [carta en Oviedo]",
+   "scope": "outside-model",
+   "reason": "The model gives events no place property; the passage is also an editorial restoration.",
+   "reference": []
+  },
+  {
+   "id": "D93-085",
+   "kind": "relation",
+   "model": "Is documented in (wdt:P28) and Document (E5)",
+   "statement": "The compensation is documented in AMSPO, FSV, nº 1651",
+   "evidence": "Registrada",
+   "scope": "external",
+   "reason": "Neither the document nor its shelfmark is in the transcription; archival metadata added at ingestion (MCKG researcher clarification).",
+   "reference": [
+    [
+     "ex:D93 crm:P70i_is_documented_in ex:AMSPO1651",
+     "external"
+    ],
+    [
+     "ex:AMSPO1651 a crm:E31_Document",
+     "external"
+    ],
+    [
+     "ex:AMSPO1651 crm:P1_is_identified_by \"AMSPO, FSV, nº 1651\"",
+     "external"
+    ]
+   ]
+  },
+  {
+   "id": "D93-086",
+   "kind": "relation",
+   "model": "Registration",
+   "statement": "The charter was registered",
+   "evidence": "Registrada",
+   "scope": "outside-model",
+   "reason": "The model has no registration property.",
+   "reference": []
+  },
+  {
+   "id": "D93-087",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Fernán Alffonso, a witness, is a person",
+   "evidence": "Testigos: Fernán Alffonso",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P20 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-088",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Fernán Alffonso: given name 'Fernán'",
+   "evidence": "Testigos: Fernán Alffonso",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P20 ex:givenName \"Fernán\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-089",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Fernán Alffonso: family name 'Alffonso'",
+   "evidence": "Testigos: Fernán Alffonso",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P20 ex:familyName \"Alffonso\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-090",
+   "kind": "entity",
+   "model": "Occupation (E3)",
+   "statement": "'criado' is an occupation",
+   "evidence": "[criado de …]",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93Oc1 a ex:Occupation",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-091",
+   "kind": "property",
+   "model": "Occupation native label (E3 wdt:P69)",
+   "statement": "The occupation is written 'criado'",
+   "evidence": "[criado de …]",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-092",
+   "kind": "normalisation",
+   "model": "Occupation native label, capitalised in the reference",
+   "statement": "The occupation in regularised form: 'Criado'",
+   "evidence": "[criado de …]",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93Oc1 crm:P1_is_identified_by \"Criado\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D93-093",
+   "kind": "relation",
+   "model": "Person occupation (E1 wdt:P52)",
+   "statement": "Fernán Alffonso is a servant ('criado')",
+   "evidence": "Fernán Alffonso [criado de …]",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P20 ex:occupation ex:D93Oc1",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-094",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "The master of Fernán Alffonso, '… de la Rúa', is a person",
+   "evidence": "[criado de …] de la Rúa",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93PB4 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-095",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "The master's family name is 'de la Rúa'",
+   "evidence": "[criado de …] de la Rúa",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93PB4 ex:familyName \"de la Rúa\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-096",
+   "kind": "relation",
+   "model": "Person employer (E1 wdt:P54)",
+   "statement": "Fernán Alffonso serves '… de la Rúa'",
+   "evidence": "[criado de …] de la Rúa",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P20 ex:employer ex:D93PB4",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-097",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Gutier Díaz, a witness, is a person",
+   "evidence": "Gutier Díaz, fillo de Diego Ferrándiz de Linares",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P133 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-098",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Gutier Díaz: given name 'Gutier'",
+   "evidence": "Gutier Díaz, fillo de Diego Ferrándiz de Linares",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P133 ex:givenName \"Gutier\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-099",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Gutier Díaz: family name 'Díaz'",
+   "evidence": "Gutier Díaz, fillo de Diego Ferrándiz de Linares",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P133 ex:familyName \"Díaz\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-100",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Diego Ferrándiz de Linares is a person",
+   "evidence": "fillo de Diego Ferrándiz de Linares",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93PB1 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-101",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Diego Ferrándiz de Linares: given name 'Diego'",
+   "evidence": "fillo de Diego Ferrándiz de Linares",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93PB1 ex:givenName \"Diego\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-102",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Diego Ferrándiz de Linares: family name 'Ferrándiz de Linares'",
+   "evidence": "fillo de Diego Ferrándiz de Linares",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93PB1 ex:familyName \"Ferrándiz de Linares\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-103",
+   "kind": "relation",
+   "model": "Person father / child (E1 wdt:P57, wdt:P59)",
+   "statement": "Diego Ferrándiz de Linares is the father of Gutier Díaz",
+   "evidence": "Gutier Díaz, fillo de Diego Ferrándiz de Linares",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P133 ex:father ex:D93PB1",
+     "explicit"
+    ],
+    [
+     "ex:D93PB1 ex:child ex:D93P133",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-104",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Pero Alfonso, a witness, is a person",
+   "evidence": "Pero Alfonso e Alvar Suáriz, escrivanos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P73 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-105",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Pero Alfonso: given name 'Pero'",
+   "evidence": "Pero Alfonso e Alvar Suáriz, escrivanos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P73 ex:givenName \"Pero\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-106",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Pero Alfonso: family name 'Alfonso'",
+   "evidence": "Pero Alfonso e Alvar Suáriz, escrivanos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P73 ex:familyName \"Alfonso\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-107",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Alvar Suáriz, a witness, is a person",
+   "evidence": "Pero Alfonso e Alvar Suáriz, escrivanos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P690 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-108",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Alvar Suáriz: given name 'Alvar'",
+   "evidence": "Pero Alfonso e Alvar Suáriz, escrivanos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P690 ex:givenName \"Alvar\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-109",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Alvar Suáriz: family name 'Suáriz'",
+   "evidence": "Pero Alfonso e Alvar Suáriz, escrivanos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P690 ex:familyName \"Suáriz\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-110",
+   "kind": "entity",
+   "model": "Occupation (E3)",
+   "statement": "The occupation of D93P73 ('escrivanos') is an occupation",
+   "evidence": "Alvar Suáriz, escrivanos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93Oc2 a ex:Occupation",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-111",
+   "kind": "property",
+   "model": "Occupation native label (E3 wdt:P69)",
+   "statement": "The occupation of D93P73 is written 'escrivanos'",
+   "evidence": "Alvar Suáriz, escrivanos",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-112",
+   "kind": "normalisation",
+   "model": "Occupation native label, singular and capitalised in the reference",
+   "statement": "The occupation of D93P73 in regularised form: 'Escrivano'",
+   "evidence": "Alvar Suáriz, escrivanos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93Oc2 crm:P1_is_identified_by \"Escrivano\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D93-113",
+   "kind": "relation",
+   "model": "Person occupation (E1 wdt:P52)",
+   "statement": "D93P73 is a scribe",
+   "evidence": "Pero Alfonso e Alvar Suáriz, escrivanos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P73 ex:occupation ex:D93Oc2",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-114",
+   "kind": "entity",
+   "model": "Occupation (E3)",
+   "statement": "The occupation of D93P690 ('escrivanos') is an occupation",
+   "evidence": "Alvar Suáriz, escrivanos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93Oc5 a ex:Occupation",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-115",
+   "kind": "property",
+   "model": "Occupation native label (E3 wdt:P69)",
+   "statement": "The occupation of D93P690 is written 'escrivanos'",
+   "evidence": "Alvar Suáriz, escrivanos",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-116",
+   "kind": "normalisation",
+   "model": "Occupation native label, singular and capitalised in the reference",
+   "statement": "The occupation of D93P690 in regularised form: 'Escrivano'",
+   "evidence": "Alvar Suáriz, escrivanos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93Oc5 crm:P1_is_identified_by \"Escrivano\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D93-117",
+   "kind": "relation",
+   "model": "Person occupation (E1 wdt:P52)",
+   "statement": "D93P690 is a scribe",
+   "evidence": "Pero Alfonso e Alvar Suáriz, escrivanos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P690 ex:occupation ex:D93Oc5",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-118",
+   "kind": "participation",
+   "model": "Acquisition carried out by (E16 wdt:P14), role witness",
+   "statement": "D93P20 is a witness",
+   "evidence": "Testigos: Fernán Alffonso",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93 crm:P14_carried_out_by ex:D93P20",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-119",
+   "kind": "participation",
+   "model": "Acquisition carried out by (E16 wdt:P14), role witness",
+   "statement": "D93P133 is a witness",
+   "evidence": "Gutier Díaz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93 crm:P14_carried_out_by ex:D93P133",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-120",
+   "kind": "participation",
+   "model": "Acquisition carried out by (E16 wdt:P14), role witness",
+   "statement": "D93P73 is a witness",
+   "evidence": "Pero Alfonso",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93 crm:P14_carried_out_by ex:D93P73",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-121",
+   "kind": "participation",
+   "model": "Acquisition carried out by (E16 wdt:P14), role witness",
+   "statement": "D93P690 is a witness",
+   "evidence": "Alvar Suáriz",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93 crm:P14_carried_out_by ex:D93P690",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-122",
+   "kind": "participation",
+   "model": "Carried out by, role qualifier (wdt:P13, crm:P14.1)",
+   "statement": "The persons listed act as witnesses",
+   "evidence": "Testigos",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93 crm:P14.1_in_the_role_of ex:Witness",
+     "explicit"
+    ],
+    [
+     "ex:Witness a crm:E55_Type",
+     "auxiliary"
+    ],
+    [
+     "ex:Witness crm:P1_is_identified_by \"Witness\"",
+     "auxiliary"
+    ]
+   ]
+  },
+  {
+   "id": "D93-123",
+   "kind": "entity",
+   "model": "Person (E1)",
+   "statement": "Bartolomé Pérez, the notary, is a person",
+   "evidence": "[Yo] Bartolomé Pérez, notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P500 a crm:E21_Person",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-124",
+   "kind": "property",
+   "model": "Person given name (E1 wdt:P49, native label)",
+   "statement": "Bartolomé Pérez: given name 'Bartolomé'",
+   "evidence": "[Yo] Bartolomé Pérez, notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P500 ex:givenName \"Bartolomé\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-125",
+   "kind": "property",
+   "model": "Person family name (E1 wdt:P50, native label)",
+   "statement": "Bartolomé Pérez: family name 'Pérez'",
+   "evidence": "[Yo] Bartolomé Pérez, notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P500 ex:familyName \"Pérez\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-126",
+   "kind": "entity",
+   "model": "PublicOffice (E9)",
+   "statement": "Public notary of the king in Oviedo is a public office",
+   "evidence": "notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93Oc4 a ex:PublicOffice",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-127",
+   "kind": "property",
+   "model": "PublicOffice native label (E9 wdt:P69)",
+   "statement": "The office is written 'notario público del rey en Oviedo'",
+   "evidence": "notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": []
+  },
+  {
+   "id": "D93-128",
+   "kind": "normalisation",
+   "model": "PublicOffice native label, capitalised in the reference",
+   "statement": "The office in regularised form: 'Notario público del rey en Oviedo'",
+   "evidence": "notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93Oc4 crm:P1_is_identified_by \"Notario público del rey en Oviedo\"",
+     "normalisation"
+    ]
+   ]
+  },
+  {
+   "id": "D93-129",
+   "kind": "relation",
+   "model": "PublicOffice applies to jurisdiction (E9 wdt:P64)",
+   "statement": "The office's jurisdiction is Oviedo",
+   "evidence": "notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93Oc4 ex:applies_to_jurisdiction ex:Oviedo",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-130",
+   "kind": "entity",
+   "model": "Place (E4)",
+   "statement": "Oviedo is a place",
+   "evidence": "notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Oviedo a crm:E53_Place",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-131",
+   "kind": "property",
+   "model": "Place identifier (E4 wdt:P1)",
+   "statement": "The place is named 'Oviedo'",
+   "evidence": "notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:Oviedo crm:P1_is_identified_by \"Oviedo\"",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-132",
+   "kind": "relation",
+   "model": "Person position held (E1 wdt:P65)",
+   "statement": "Bartolomé Pérez holds that office",
+   "evidence": "Bartolomé Pérez, notario público del rey en Oviedo",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93P500 ex:position_held ex:D93Oc4",
+     "explicit"
+    ]
+   ]
+  },
+  {
+   "id": "D93-133",
+   "kind": "participation",
+   "model": "Acquisition carried out by (E16 wdt:P14), role notary",
+   "statement": "Bartolomé Pérez acts as notary",
+   "evidence": "[Yo] Bartolomé Pérez, notario público del rey en Oviedo, fuy presente a esto",
+   "scope": "in",
+   "reference": [
+    [
+     "ex:D93 crm:P14_carried_out_byPQ14.1-Notary ex:D93P500",
+     "identification"
+    ]
+   ]
+  },
+  {
+   "id": "D93-134",
+   "kind": "entity",
+   "model": "Production (E18)",
+   "statement": "The notary had the charter written and signed it",
+   "evidence": "fize escrivir esta carta e fize en ella mio signo",
+   "scope": "in",
+   "reference": []
+  }
+ ]
+}

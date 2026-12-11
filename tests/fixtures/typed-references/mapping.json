@@ -1,0 +1,30 @@
+{
+  "id": "typed-references",
+  "version": "1",
+  "base": "https://example.org/typed-letters/",
+  "namespaces": {
+    "schema": "https://schema.org/"
+  },
+  "rules": [
+    {
+      "id": "person-reference",
+      "element": "rs",
+      "match": { "attribute": "type", "equals": "person" },
+      "subject": { "source": "attribute", "attribute": "ref" },
+      "types": ["schema:Person"],
+      "properties": [
+        { "predicate": "schema:name", "source": "text" }
+      ]
+    },
+    {
+      "id": "place-reference",
+      "element": "rs",
+      "match": { "attribute": "type", "equals": "place" },
+      "subject": { "source": "attribute", "attribute": "ref" },
+      "types": ["schema:Place"],
+      "properties": [
+        { "predicate": "schema:name", "source": "text" }
+      ]
+    }
+  ]
+}

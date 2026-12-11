@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>synthetic-charter.txt</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Encoded from synthetic-charter.txt (text/plain, sha256:199158cfe9d68169c8f68f903f1fc2ebc521c2e266a2f4e50b0c75f5682c1929).</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <p xml:id="b1">Ejemplo sintético: texto redactado para demostrar el perfil MCKG enriquecido; no es un documento histórico.</p>
+      <p xml:id="b2">Reinando <rs xml:id="syn-01" type="holds-office" ref="#SynP1" corresp="#syn-03">el <rs xml:id="syn-03" type="office" ref="#SynOf2">rey</rs> <persName xml:id="syn-02" ref="#SynP1"><rs xml:id="syn-04" type="title" ref="#SynP1">don</rs> <rs xml:id="syn-05" type="given-name" ref="#SynP1">Fernando</rs> el <rs xml:id="syn-06" type="regnal-ordinal" ref="#SynP1">quarto</rs></persName></rs>, yo <rs xml:id="syn-07" type="has-occupation" ref="#SynP2" corresp="#syn-12"><persName xml:id="syn-08" ref="#SynP2"><rs xml:id="syn-09" type="given-name" ref="#SynP2">Martín</rs> <rs xml:id="syn-10" type="family-name" ref="#SynP2">Pérez</rs></persName>, dicho <rs xml:id="syn-11" type="nickname" ref="#SynP2">el Royo</rs>, <rs xml:id="syn-12" type="occupation" ref="#SynOc1">ferrero</rs></rs> <rs xml:id="syn-13" type="works-in" ref="#SynP2" corresp="#syn-14">en <placeName xml:id="syn-14" ref="#Toro">Toro</placeName></rs>, <rs xml:id="syn-15" type="residence" ref="#SynP2" corresp="#syn-16">morador en <placeName xml:id="syn-16" ref="#Villanueva">Villanueva</placeName></rs>, <rs xml:id="syn-17" type="mother" ref="#SynP2" corresp="#syn-22"><rs xml:id="syn-18" type="father" ref="#SynP2" corresp="#syn-19">fijo de <persName xml:id="syn-19" ref="#SynP3"><rs xml:id="syn-20" type="given-name" ref="#SynP3">Pero</rs> <rs xml:id="syn-21" type="family-name" ref="#SynP3">Martínez</rs></persName></rs> e de <persName xml:id="syn-22" ref="#SynP4"><rs xml:id="syn-23" type="given-name" ref="#SynP4">María</rs> <rs xml:id="syn-24" type="family-name" ref="#SynP4">Gómez</rs></persName></rs>, e yo <persName xml:id="syn-25" ref="#SynP5"><rs xml:id="syn-26" type="given-name" ref="#SynP5">Sancha</rs> <rs xml:id="syn-27" type="family-name" ref="#SynP5">Pérez</rs></persName>, <rs xml:id="syn-28" type="sibling" ref="#SynP2" corresp="#syn-25">su hermana</rs>, e yo <persName xml:id="syn-29" ref="#SynP6"><rs xml:id="syn-30" type="given-name" ref="#SynP6">Elvira</rs> <rs xml:id="syn-31" type="family-name" ref="#SynP6">Fernández</rs></persName>, <rs xml:id="syn-32" type="spouse" ref="#SynP6" corresp="#syn-33">muger del dicho <persName xml:id="syn-33" ref="#SynP2">Martín Pérez</persName></rs>, fazemos saber que <persName xml:id="syn-34" ref="#SynP7"><rs xml:id="syn-35" type="given-name" ref="#SynP7">Gonçalo</rs> <rs xml:id="syn-36" type="family-name" ref="#SynP7">Pérez</rs></persName>, <rs xml:id="syn-37" type="relative" ref="#SynP2" corresp="#syn-34">nuestro sobrino</rs>, <rs xml:id="syn-38" type="child" ref="#SynP5" corresp="#syn-34">es fijo de <persName xml:id="syn-39" ref="#SynP5">Sancha Pérez</persName></rs>.</p>
+      <p xml:id="b3">Presentes: <rs xml:id="syn-40" type="holds-office" ref="#SynP8" corresp="#syn-44"><persName xml:id="syn-41" ref="#SynP8"><rs xml:id="syn-42" type="given-name" ref="#SynP8">Johan</rs> <rs xml:id="syn-43" type="family-name" ref="#SynP8">Alfonso</rs></persName>, <rs xml:id="syn-44" type="office" ref="#SynOf1">alcalde del rey <rs xml:id="syn-45" type="jurisdiction" ref="#SynOf1" corresp="#syn-46">en <placeName xml:id="syn-46" ref="#Toro">Toro</placeName></rs></rs></rs>, e <rs xml:id="syn-47" type="has-occupation" ref="#SynP9" corresp="#syn-51"><persName xml:id="syn-48" ref="#SynP9"><rs xml:id="syn-49" type="given-name" ref="#SynP9">Diego</rs> <rs xml:id="syn-50" type="family-name" ref="#SynP9">Martínez</rs></persName>, <rs xml:id="syn-51" type="occupation" ref="#SynOc2">escrivano</rs></rs>.</p>
+    </body>
+  </text>
+</TEI>

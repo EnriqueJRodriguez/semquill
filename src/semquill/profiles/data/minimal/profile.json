@@ -1,0 +1,69 @@
+{
+  "id": "tei-minimal",
+  "version": "1",
+  "label": "Minimal TEI: persons, places, organisations, dates",
+  "schema": "tei_minimal.rng",
+  "rules": [
+    {
+      "id": "person",
+      "annotation_type": "person",
+      "label": "Personal name",
+      "element": "persName",
+      "attributes": {
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "Reference identifying or linking the entity mentioned in this passage (TEI @ref, e.g. \"#lorca\" or an authority IRI)."
+        },
+        "when": {
+          "required": false,
+          "label": "Associated date",
+          "description": "A date associated with this TEI element, in ISO form (TEI @when, e.g. \"1898\" or \"1898-06-05\"). Its meaning depends on the element and on how a semantic mapping interprets it."
+        }
+      },
+      "description": "Marks a person's name occurring in the source text (TEI <persName>). It records the name in the document; whether and how it becomes an RDF resource is decided by the semantic mapping."
+    },
+    {
+      "id": "place",
+      "annotation_type": "place",
+      "label": "Place name",
+      "element": "placeName",
+      "attributes": {
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "Reference identifying or linking the entity mentioned in this passage (TEI @ref, e.g. \"#lorca\" or an authority IRI)."
+        }
+      },
+      "description": "Marks a place name occurring in the source text (TEI <placeName>)."
+    },
+    {
+      "id": "organisation",
+      "annotation_type": "organisation",
+      "label": "Organisation name",
+      "element": "orgName",
+      "attributes": {
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "Reference identifying or linking the entity mentioned in this passage (TEI @ref, e.g. \"#lorca\" or an authority IRI)."
+        }
+      },
+      "description": "Marks an organisation name occurring in the source text (TEI <orgName>)."
+    },
+    {
+      "id": "date",
+      "annotation_type": "date",
+      "label": "Date",
+      "element": "date",
+      "attributes": {
+        "when": {
+          "required": false,
+          "label": "Associated date",
+          "description": "A date associated with this TEI element, in ISO form (TEI @when, e.g. \"1898\" or \"1898-06-05\"). Its meaning depends on the element and on how a semantic mapping interprets it."
+        }
+      },
+      "description": "Marks a date or temporal expression in the source text (TEI <date>)."
+    }
+  ]
+}

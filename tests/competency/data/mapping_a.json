@@ -1,0 +1,19 @@
+{
+  "id": "lorca-mapping-a",
+  "version": "1",
+  "base": "https://example.org/id/",
+  "namespaces": {
+    "schema": "https://schema.org/"
+  },
+  "rules": [
+    {
+      "id": "person",
+      "element": "persName",
+      "subject": { "source": "attribute", "attribute": "ref" },
+      "types": ["schema:Person"],
+      "properties": [
+        { "predicate": "schema:name", "source": "text" }
+      ]
+    }
+  ]
+}

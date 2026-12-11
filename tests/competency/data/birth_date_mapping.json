@@ -1,0 +1,30 @@
+{
+  "id": "lorca-persons",
+  "version": "1",
+  "base": "https://example.org/id/",
+  "namespaces": {
+    "schema": "https://schema.org/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "rules": [
+    {
+      "id": "person",
+      "element": "persName",
+      "subject": { "source": "attribute", "attribute": "ref" },
+      "types": ["schema:Person"],
+      "properties": [
+        { "predicate": "schema:name", "source": "text" },
+        { "predicate": "schema:birthDate", "source": "attribute", "attribute": "when", "datatype": "xsd:gYear" }
+      ]
+    },
+    {
+      "id": "place",
+      "element": "placeName",
+      "subject": { "source": "xml_id" },
+      "types": ["schema:Place"],
+      "properties": [
+        { "predicate": "schema:name", "source": "text" }
+      ]
+    }
+  ]
+}

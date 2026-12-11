@@ -1,0 +1,173 @@
+{
+  "id": "scholarly-publications-schema",
+  "version": "1",
+  "base": "https://publications.example/",
+  "namespaces": {
+    "schema": "https://schema.org/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "rules": [
+    {
+      "id": "researcher",
+      "element": "persName",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "schema:Person"
+      ],
+      "properties": [
+        {
+          "predicate": "schema:name",
+          "source": "text"
+        }
+      ]
+    },
+    {
+      "id": "publication",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "schema:ScholarlyArticle"
+      ],
+      "properties": [],
+      "match": {
+        "attribute": "type",
+        "equals": "publication"
+      }
+    },
+    {
+      "id": "institution",
+      "element": "orgName",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "schema:Organization"
+      ],
+      "properties": [
+        {
+          "predicate": "schema:name",
+          "source": "text"
+        }
+      ]
+    },
+    {
+      "id": "title",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "schema:headline",
+          "source": "text"
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "title"
+      }
+    },
+    {
+      "id": "year",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "schema:datePublished",
+          "source": "text",
+          "datatype": "xsd:gYear"
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "year"
+      }
+    },
+    {
+      "id": "author-of",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "schema:author",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "inverse": true,
+          "targets": [
+            "rs"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "author-of"
+      }
+    },
+    {
+      "id": "affiliated-with",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "schema:affiliation",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "orgName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "affiliated-with"
+      }
+    },
+    {
+      "id": "cites",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "schema:citation",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "rs"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "cites"
+      }
+    }
+  ]
+}

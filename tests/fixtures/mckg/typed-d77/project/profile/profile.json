@@ -1,0 +1,260 @@
+{
+  "id": "mckg-d77-purchase",
+  "version": "1",
+  "label": "MCKG D77 purchase",
+  "description": "Annotation profile for reconstructing the MCKG source RDF of charter D77 (one Purchase). Uses only the bundled typed-reference schema (persName, placeName, date, rs with a fixed @type); no TEI element outside the verified catalogue.",
+  "schema": "tei_typed.rng",
+  "rules": [
+    {
+      "id": "person",
+      "annotation_type": "person",
+      "label": "Person",
+      "element": "persName",
+      "attributes": {
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A mention of a person (TEI <persName>). The whole name as written."
+    },
+    {
+      "id": "place",
+      "annotation_type": "place",
+      "label": "Place",
+      "element": "placeName",
+      "attributes": {
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A mention of a place (TEI <placeName>)."
+    },
+    {
+      "id": "date",
+      "annotation_type": "date",
+      "label": "Date",
+      "element": "date",
+      "attributes": {
+        "when": {
+          "required": false,
+          "label": "Normalised date",
+          "description": "ISO date of the passage (TEI @when), entered by the editor; for D77 it converts the Spanish era to the common era."
+        }
+      },
+      "description": "A dating clause (TEI <date>)."
+    },
+    {
+      "id": "given-name",
+      "annotation_type": "given-name",
+      "label": "Given name",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "label": "Kind of reference",
+          "fixed": "given-name"
+        },
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "The given name inside a person's name; @ref is the person it belongs to."
+    },
+    {
+      "id": "family-name",
+      "annotation_type": "family-name",
+      "label": "Family name",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "label": "Kind of reference",
+          "fixed": "family-name"
+        },
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "The family name (with any toponymic epithet) inside a person's name; @ref is the person it belongs to."
+    },
+    {
+      "id": "nickname",
+      "annotation_type": "nickname",
+      "label": "Nickname",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "label": "Kind of reference",
+          "fixed": "nickname"
+        },
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A by-name introduced in the text (e.g. 'dicho ...'); @ref is the person it belongs to."
+    },
+    {
+      "id": "occupation",
+      "annotation_type": "occupation",
+      "label": "Occupation",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "label": "Kind of reference",
+          "fixed": "occupation"
+        },
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A trade or occupation; @ref is the occupation entity."
+    },
+    {
+      "id": "office",
+      "annotation_type": "office",
+      "label": "Public office",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "label": "Kind of reference",
+          "fixed": "office"
+        },
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A public office or dignity; @ref is the office entity."
+    },
+    {
+      "id": "sale",
+      "annotation_type": "sale",
+      "label": "Sale (event)",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "label": "Kind of reference",
+          "fixed": "sale"
+        },
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A passage expressing the sale; @ref is the purchase event. Several passages may refer to the same event."
+    },
+    {
+      "id": "transaction-type",
+      "annotation_type": "transaction-type",
+      "label": "Transaction type",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "label": "Kind of reference",
+          "fixed": "transaction-type"
+        },
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "The passage that states the kind of transaction; @ref is the type entity."
+    },
+    {
+      "id": "participant-role",
+      "annotation_type": "participant-role",
+      "label": "Participant role",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "label": "Kind of reference",
+          "fixed": "participant-role"
+        },
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A passage that names a role of participants (e.g. 'Testigos'); @ref is the role type."
+    },
+    {
+      "id": "price",
+      "annotation_type": "price",
+      "label": "Price",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "label": "Kind of reference",
+          "fixed": "price"
+        },
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "The sales price as written; @ref is the monetary amount."
+    },
+    {
+      "id": "currency",
+      "annotation_type": "currency",
+      "label": "Currency",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "label": "Kind of reference",
+          "fixed": "currency"
+        },
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "The currency as written; @ref is the currency entity."
+    },
+    {
+      "id": "death",
+      "annotation_type": "death",
+      "label": "Death",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "label": "Kind of reference",
+          "fixed": "death"
+        },
+        "ref": {
+          "required": false,
+          "label": "Entity reference",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A passage stating or implying a death; @ref is the death event."
+    }
+  ]
+}

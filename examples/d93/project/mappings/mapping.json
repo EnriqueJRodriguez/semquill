@@ -1,0 +1,1170 @@
+{
+  "id": "mckg-charters",
+  "version": "2",
+  "base": "http://example.org/",
+  "namespaces": {
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "ex": "http://example.org/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "wdt": "http://medievalcharterskg.wikibase.cloud/prop/direct/"
+  },
+  "rules": [
+    {
+      "id": "person",
+      "element": "persName",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E21_Person"
+      ],
+      "properties": []
+    },
+    {
+      "id": "given-name",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:givenName",
+          "source": "regularised",
+          "fallback": "text"
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "given-name"
+      }
+    },
+    {
+      "id": "family-name",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:familyName",
+          "source": "regularised",
+          "fallback": "text"
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "family-name"
+      }
+    },
+    {
+      "id": "nickname",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:nickname",
+          "source": "regularised",
+          "fallback": "text"
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "nickname"
+      }
+    },
+    {
+      "id": "title",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "wdt:P67",
+          "source": "regularised",
+          "fallback": "text"
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "title"
+      }
+    },
+    {
+      "id": "regnal-ordinal",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:regnalOrdinal",
+          "source": "text"
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "regnal-ordinal"
+      }
+    },
+    {
+      "id": "place",
+      "element": "placeName",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E53_Place"
+      ],
+      "properties": [
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "text"
+        },
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "regularised"
+        }
+      ]
+    },
+    {
+      "id": "group",
+      "element": "orgName",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E74_Group"
+      ],
+      "properties": []
+    },
+    {
+      "id": "occupation",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "ex:Occupation"
+      ],
+      "properties": [
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "text"
+        },
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "regularised"
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "occupation"
+      }
+    },
+    {
+      "id": "office",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "ex:PublicOffice"
+      ],
+      "properties": [
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "text"
+        },
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "regularised"
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "office"
+      }
+    },
+    {
+      "id": "sale",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E96_Purchase"
+      ],
+      "properties": [
+        {
+          "predicate": "crm:P2_has_type",
+          "source": "constant",
+          "term": "iri",
+          "value": "#Sale"
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "sale"
+      }
+    },
+    {
+      "id": "transaction-type",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E55_Type"
+      ],
+      "properties": [],
+      "match": {
+        "attribute": "type",
+        "equals": "transaction-type"
+      }
+    },
+    {
+      "id": "participant-role",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E55_Type"
+      ],
+      "properties": [],
+      "match": {
+        "attribute": "type",
+        "equals": "participant-role"
+      }
+    },
+    {
+      "id": "price",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E97_Monetary_Amount"
+      ],
+      "properties": [
+        {
+          "predicate": "crm:P90_has_value",
+          "source": "attribute",
+          "attribute": "value",
+          "datatype": "xsd:integer",
+          "contained": "num"
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "price"
+      }
+    },
+    {
+      "id": "currency",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E98_Currency"
+      ],
+      "properties": [],
+      "match": {
+        "attribute": "type",
+        "equals": "currency"
+      }
+    },
+    {
+      "id": "death",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E69_Death"
+      ],
+      "properties": [],
+      "match": {
+        "attribute": "type",
+        "equals": "death"
+      }
+    },
+    {
+      "id": "time-span",
+      "element": "date",
+      "subject": {
+        "source": "xml_id"
+      },
+      "types": [
+        "crm:E52_Time-Span"
+      ],
+      "properties": [
+        {
+          "predicate": "crm:P82_at_some_time_within",
+          "source": "attribute",
+          "attribute": "when",
+          "datatype": "xsd:date"
+        }
+      ]
+    },
+    {
+      "id": "vocabulary-sale",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "constant",
+          "value": "Sale"
+        }
+      ],
+      "match": {
+        "attribute": "ref",
+        "equals": "#Sale"
+      }
+    },
+    {
+      "id": "vocabulary-witness",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "constant",
+          "value": "Witness"
+        }
+      ],
+      "match": {
+        "attribute": "ref",
+        "equals": "#Witness"
+      }
+    },
+    {
+      "id": "vocabulary-maravedi",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "constant",
+          "value": "Maravedí"
+        }
+      ],
+      "match": {
+        "attribute": "ref",
+        "equals": "#Maravedi"
+      }
+    },
+    {
+      "id": "relation-seller",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P23_transferred_title_from",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "persName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "seller"
+      }
+    },
+    {
+      "id": "relation-buyers",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P22_transferred_title_to",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "persName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "buyers"
+      }
+    },
+    {
+      "id": "relation-witnesses",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P14_carried_out_by",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "persName"
+          ]
+        },
+        {
+          "predicate": "crm:P14.1_in_the_role_of",
+          "source": "constant",
+          "term": "iri",
+          "value": "#Witness"
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "witnesses"
+      }
+    },
+    {
+      "id": "relation-sales-price",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P179_had_sales_price",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "rs"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "sales-price"
+      }
+    },
+    {
+      "id": "relation-dated",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P4_has_time-span",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "date"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "dated"
+      }
+    },
+    {
+      "id": "relation-transferred",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P24_transferred_title_of",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "rs"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "transferred"
+      }
+    },
+    {
+      "id": "relation-site",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E27_Site"
+      ],
+      "properties": [
+        {
+          "predicate": "crm:P53_has_former_or_current_location",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "placeName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "site"
+      }
+    },
+    {
+      "id": "relation-residence",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:residence",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "placeName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "residence"
+      }
+    },
+    {
+      "id": "relation-works-in",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "wdt:P53",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "placeName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "works-in"
+      }
+    },
+    {
+      "id": "relation-has-occupation",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:occupation",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "rs"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "has-occupation"
+      }
+    },
+    {
+      "id": "relation-holds-office",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:position_held",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "rs"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "holds-office"
+      }
+    },
+    {
+      "id": "relation-jurisdiction",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:applies_to_jurisdiction",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "placeName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "jurisdiction"
+      }
+    },
+    {
+      "id": "relation-spouse",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:spouse",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "persName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "spouse"
+      }
+    },
+    {
+      "id": "relation-father",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:father",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "persName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "father"
+      }
+    },
+    {
+      "id": "relation-mother",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:mother",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "persName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "mother"
+      }
+    },
+    {
+      "id": "relation-child",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:child",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "persName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "child"
+      }
+    },
+    {
+      "id": "relation-sibling",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "wdt:P60",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "persName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "sibling"
+      }
+    },
+    {
+      "id": "relation-relative",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "wdt:P61",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "persName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "relative"
+      }
+    },
+    {
+      "id": "relation-died",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P100_died_in",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "rs"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "died"
+      }
+    },
+    {
+      "id": "relation-death-before",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P183_ends_before_the_start_of",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "rs"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "death-before"
+      }
+    },
+    {
+      "id": "relation-has-currency",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P180_has_currency",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "rs"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "has-currency"
+      }
+    },
+    {
+      "id": "compensation",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E8_Acquisition"
+      ],
+      "properties": [
+        {
+          "predicate": "crm:P2_has_type",
+          "source": "constant",
+          "term": "iri",
+          "value": "#Compensation"
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "compensation"
+      }
+    },
+    {
+      "id": "vocabulary-compensation",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "constant",
+          "value": "Compensation"
+        }
+      ],
+      "match": {
+        "attribute": "ref",
+        "equals": "#Compensation"
+      }
+    },
+    {
+      "id": "seizure",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E8_Acquisition"
+      ],
+      "properties": [
+        {
+          "predicate": "crm:P2_has_type",
+          "source": "constant",
+          "term": "iri",
+          "value": "#Seizure"
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "seizure"
+      }
+    },
+    {
+      "id": "vocabulary-seizure",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P1_is_identified_by",
+          "source": "constant",
+          "value": "Seizure"
+        }
+      ],
+      "match": {
+        "attribute": "ref",
+        "equals": "#Seizure"
+      }
+    },
+    {
+      "id": "production",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E12_Production"
+      ],
+      "properties": [],
+      "match": {
+        "attribute": "type",
+        "equals": "production"
+      }
+    },
+    {
+      "id": "document",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [
+        "crm:E31_Document"
+      ],
+      "properties": [],
+      "match": {
+        "attribute": "type",
+        "equals": "document"
+      }
+    },
+    {
+      "id": "relation-transferor",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P23_transferred_title_from",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "persName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "transferor"
+      }
+    },
+    {
+      "id": "relation-acquirer",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P22_transferred_title_to",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "persName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "acquirer"
+      }
+    },
+    {
+      "id": "relation-carried-out-by",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P14_carried_out_by",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "persName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "carried-out-by"
+      }
+    },
+    {
+      "id": "relation-notary",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "crm:P14_carried_out_byPQ14.1-Notary",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "persName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "notary"
+      }
+    },
+    {
+      "id": "relation-produced",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "wdt:P37",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "rs"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "produced"
+      }
+    },
+    {
+      "id": "relation-employer",
+      "element": "rs",
+      "subject": {
+        "source": "attribute",
+        "attribute": "ref"
+      },
+      "types": [],
+      "properties": [
+        {
+          "predicate": "ex:employer",
+          "source": "reference",
+          "attribute": "corresp",
+          "term": "iri",
+          "targets": [
+            "persName"
+          ]
+        }
+      ],
+      "match": {
+        "attribute": "type",
+        "equals": "employer"
+      }
+    }
+  ]
+}

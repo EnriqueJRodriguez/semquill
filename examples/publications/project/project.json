@@ -1,0 +1,28 @@
+{
+  "project_format_version": 1,
+  "application_version": "0.1.0",
+  "source": {
+    "path": "source/publications.txt",
+    "media_type": "text/plain",
+    "importer_id": "txt",
+    "importer_version": "1",
+    "sha256": "63c8a61ce9ad6ba1243d6c8747279b51ce9288a247cf0c8e121d90ef64e70c12"
+  },
+  "profile": {
+    "path": "profile/profile.json",
+    "id": "scholarly-publications",
+    "version": "1",
+    "schema_sha256": "7db8c1cd2bb09d10ea27d3695bfbfa7d4d80197ced3af812a7fabf2fb0ab04c1"
+  },
+  "annotations": "annotations.json",
+  "mapping": {
+    "path": "mappings/mapping.json",
+    "id": "scholarly-publications-schema",
+    "version": "1"
+  },
+  "shapes": {
+    "path": "shapes/shapes.ttl",
+    "sha256": "726134e6404a1f6785d3f974199a727197dc047e466e369c4a76e80b9ae32527",
+    "origin": "shapes.ttl"
+  }
+}

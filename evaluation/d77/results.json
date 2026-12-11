@@ -1,0 +1,1629 @@
+{
+ "case": "D77",
+ "inventory": {
+  "units": 142,
+  "scope": {
+   "in": 130,
+   "uncertain": 2,
+   "editorial": 1,
+   "outside-model": 8,
+   "external": 1
+  },
+  "reference_triples": 133,
+  "reference_categories": {
+   "explicit": 107,
+   "auxiliary": 6,
+   "normalisation": 10,
+   "uncertain": 3,
+   "editorial": 1,
+   "identification": 3,
+   "external": 3
+  }
+ },
+ "coverage": {
+  "target": 114,
+  "in_scope": 130,
+  "annotated": 114,
+  "tei": 114,
+  "rdf": 114,
+  "represented": 114,
+  "not_represented": 0,
+  "by_kind": {
+   "entity": {
+    "units": 33,
+    "represented": 33
+   },
+   "property": {
+    "units": 41,
+    "represented": 41
+   },
+   "relation": {
+    "units": 20,
+    "represented": 20
+   },
+   "normalisation": {
+    "units": 7,
+    "represented": 7
+   },
+   "event-type": {
+    "units": 1,
+    "represented": 1
+   },
+   "participation": {
+    "units": 10,
+    "represented": 10
+   },
+   "quantity": {
+    "units": 1,
+    "represented": 1
+   },
+   "date": {
+    "units": 1,
+    "represented": 1
+   }
+  },
+  "triples_outside_expected": [],
+  "reference_triples_of_target": 126,
+  "reference_triples_generated": 126,
+  "reference_triples_missing": [],
+  "identifier_correspondences": {
+   "ex:ann-d77-084": "ex:Within_1343-12-14"
+  },
+  "beyond_reference": {
+   "units": 7,
+   "represented": 7,
+   "triples": [
+    "ex:D77Oc1 crm:P1_is_identified_by \"oriz\"",
+    "ex:D77Oc1b crm:P1_is_identified_by \"rey\"",
+    "ex:D77Oc2 crm:P1_is_identified_by \"notario público del rey en Oviedo\"",
+    "ex:D77Oc3 crm:P1_is_identified_by \"mercador\"",
+    "ex:El_Cantero crm:P1_is_identified_by \"el Cantero\"",
+    "ex:El_Cono crm:P1_is_identified_by \"el Cono\"",
+    "ex:El_Nozedo crm:P1_is_identified_by \"Nozedo\""
+   ]
+  }
+ },
+ "project": {
+  "annotations": 112,
+  "added": 2,
+  "changed": 7,
+  "integrity_issues": [],
+  "base_graph_contained": true,
+  "base_triples_not_generated": [],
+  "configuration": {
+   "profile": "mckg-categorised v5",
+   "profile_is_canonical": true,
+   "mapping_is_canonical": true,
+   "profile_sha256": "71e3a44b88ba75cb19668da80ed28b98b530afc6a28c9979bcf9d0bfafeed4cf",
+   "mapping_sha256": "d9395a6265566ad9cc01bc79e7f79ba66d3924c2f0ac671a1319b431f5222130"
+  }
+ },
+ "tei": {
+  "relax_ng_and_pointers_conform": true,
+  "errors": [],
+  "conserved": true,
+  "conservation_counts": {
+   "entities": 37,
+   "properties": 38,
+   "relations": 26,
+   "links": 1,
+   "markup": 1,
+   "attributes": 139,
+   "register": 0,
+   "regularised": 7
+  },
+  "missing": [],
+  "unexpected": []
+ },
+ "rdf": {
+  "triples": 133,
+  "base_project_triples": 124,
+  "triples_with_derivation": 133,
+  "complete": true
+ },
+ "shacl": {
+  "project_shapes": {
+   "conforms": true,
+   "results": []
+  },
+  "strict_source_shapes": {
+   "conforms": true,
+   "results": []
+  }
+ },
+ "units": [
+  {
+   "id": "D77-001",
+   "kind": "entity",
+   "statement": "Mayor Ferrándiz, the seller, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-001"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-002",
+   "kind": "property",
+   "statement": "Mayor Ferrándiz: given name 'Mayor'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-002"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-003",
+   "kind": "property",
+   "statement": "Mayor Ferrándiz: family name 'Ferrándiz'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-003"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-004",
+   "kind": "relation",
+   "statement": "Mayor Ferrándiz (seller) lives in Borondes",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r08"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-005",
+   "kind": "entity",
+   "statement": "Iohan Pérez, father of the seller, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-004"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-006",
+   "kind": "property",
+   "statement": "Iohan Pérez: given name 'Iohan'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-005"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-007",
+   "kind": "property",
+   "statement": "Iohan Pérez: family name 'Pérez'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-006"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-008",
+   "kind": "entity",
+   "statement": "Mayor Ferrándiz, mother of the seller, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-007"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-009",
+   "kind": "property",
+   "statement": "Mayor Ferrándiz: given name 'Mayor'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-008"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-010",
+   "kind": "property",
+   "statement": "Mayor Ferrándiz: family name 'Ferrándiz'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-009"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-011",
+   "kind": "relation",
+   "statement": "Iohan Pérez is the father of Mayor Ferrándiz (seller)",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r17",
+    "ann-d77-r23"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-012",
+   "kind": "relation",
+   "statement": "Mayor Ferrándiz (mother) is the mother of Mayor Ferrándiz (seller)",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r18",
+    "ann-d77-r24"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-013",
+   "kind": "relation",
+   "statement": "Iohan Pérez (father) is dead: he died in a death event",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-075",
+    "ann-d77-r20"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-014",
+   "kind": "relation",
+   "statement": "The father's death precedes the sale",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r21"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-016",
+   "kind": "entity",
+   "statement": "Alfonso Ferrándiz, a buyer, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-010"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-017",
+   "kind": "property",
+   "statement": "Alfonso Ferrándiz: given name 'Alfonso'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-011"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-018",
+   "kind": "property",
+   "statement": "Alfonso Ferrándiz: family name 'Ferrándiz'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-012"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-019",
+   "kind": "entity",
+   "statement": "The occupation of Alfonso Ferrándiz ('oriz') is an occupation",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-071"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-021",
+   "kind": "normalisation",
+   "statement": "The occupation in regularised form: 'Oriz'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-071"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-022",
+   "kind": "relation",
+   "statement": "Alfonso Ferrándiz has the occupation 'oriz'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r11"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-023",
+   "kind": "entity",
+   "statement": "María Álvariz, a buyer, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-013"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-024",
+   "kind": "property",
+   "statement": "María Álvariz: given name 'María'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-014"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-025",
+   "kind": "property",
+   "statement": "María Álvariz: family name 'Álvariz'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-015"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-026",
+   "kind": "relation",
+   "statement": "María Álvariz and Alfonso Ferrándiz are spouses",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r16",
+    "ann-d77-r26"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-027",
+   "kind": "relation",
+   "statement": "Alfonso Ferrándiz lives in Oviedo al Portal",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r09"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-028",
+   "kind": "relation",
+   "statement": "María Álvariz lives in Oviedo al Portal",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r10"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-029",
+   "kind": "entity",
+   "statement": "Diego Álvariz de y de Borondes is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-016"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-030",
+   "kind": "property",
+   "statement": "Diego Álvariz de y de Borondes: given name 'Diego'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-017"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-031",
+   "kind": "property",
+   "statement": "Diego Álvariz de y de Borondes: family name 'Álvariz de y de Borondes'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-018"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-032",
+   "kind": "entity",
+   "statement": "Pero Nieto de la Pobla is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-019"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-033",
+   "kind": "property",
+   "statement": "Pero Nieto de la Pobla: given name 'Pero'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-020"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-034",
+   "kind": "property",
+   "statement": "Pero Nieto de la Pobla: family name 'Nieto de la Pobla'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-021"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-035",
+   "kind": "entity",
+   "statement": "Pero Álvariz de Vega is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-022",
+    "ann-d77-057"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-036",
+   "kind": "property",
+   "statement": "Pero Álvariz de Vega: given name 'Pero'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-023"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-037",
+   "kind": "property",
+   "statement": "Pero Álvariz de Vega: family name 'Álvariz de Vega'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-024"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-038",
+   "kind": "entity",
+   "statement": "Pero Suáriz de y de Borondes is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-025"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-039",
+   "kind": "property",
+   "statement": "Pero Suáriz de y de Borondes: given name 'Pero'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-026"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-040",
+   "kind": "property",
+   "statement": "Pero Suáriz de y de Borondes: family name 'Suáriz de y de Borondes'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-027"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-041",
+   "kind": "entity",
+   "statement": "Garçía Pérez de y de Borondes is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-028"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-042",
+   "kind": "property",
+   "statement": "Garçía Pérez de y de Borondes: given name 'Garçía'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-029"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-043",
+   "kind": "property",
+   "statement": "Garçía Pérez de y de Borondes: family name 'Pérez de y de Borondes'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-030"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-044",
+   "kind": "entity",
+   "statement": "Alfonso Peláiz de y de Borondes is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-031"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-045",
+   "kind": "property",
+   "statement": "Alfonso Peláiz de y de Borondes: given name 'Alfonso'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-032"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-046",
+   "kind": "property",
+   "statement": "Alfonso Peláiz de y de Borondes: family name 'Peláiz de y de Borondes'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-033"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-047",
+   "kind": "entity",
+   "statement": "Gonçalo Rodríguiz de Berzió is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-034"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-048",
+   "kind": "property",
+   "statement": "Gonçalo Rodríguiz de Berzió: given name 'Gonçalo'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-035"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-049",
+   "kind": "property",
+   "statement": "Gonçalo Rodríguiz de Berzió: family name 'Rodríguiz de Berzió'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-036"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-052",
+   "kind": "entity",
+   "statement": "King Alfonso, who had the coins minted, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-037"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-053",
+   "kind": "property",
+   "statement": "Alfonso: given name 'Alfonso'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-038"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-056",
+   "kind": "entity",
+   "statement": "The king's office ('rey') is a public office",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-073"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-058",
+   "kind": "normalisation",
+   "statement": "The office in regularised form: 'Rey'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-073"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-059",
+   "kind": "relation",
+   "statement": "Alfonso holds the office of king",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r13"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-060",
+   "kind": "entity",
+   "statement": "Borondes is a place",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-061"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-061",
+   "kind": "property",
+   "statement": "The place is named 'Borondes'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-061"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-065",
+   "kind": "entity",
+   "statement": "Oviedo al Portal is a place",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-065"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-066",
+   "kind": "property",
+   "statement": "The place is named 'Oviedo al Portal'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-065"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-069",
+   "kind": "entity",
+   "statement": "El Cantero is a place",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-066"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-071",
+   "kind": "normalisation",
+   "statement": "The place identifier in regularised form: 'El Cantero'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-066"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-072",
+   "kind": "entity",
+   "statement": "El Cono is a place",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-067"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-074",
+   "kind": "normalisation",
+   "statement": "The place identifier in regularised form: 'El Cono'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-067"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-075",
+   "kind": "entity",
+   "statement": "El Nozedo is a place",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-068"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-077",
+   "kind": "normalisation",
+   "statement": "The place identifier in regularised form: 'El Nozedo'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-068"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-078",
+   "kind": "entity",
+   "statement": "Oviedo is a place",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-069"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-079",
+   "kind": "property",
+   "statement": "The place is named 'Oviedo'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-069"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-080",
+   "kind": "entity",
+   "statement": "The charter records a purchase (sale)",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-078",
+    "ann-d77-079",
+    "ann-d77-080"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-081",
+   "kind": "event-type",
+   "statement": "The event is a sale",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-076",
+    "ann-d77-077"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-082",
+   "kind": "participation",
+   "statement": "Mayor Ferrándiz sells",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r01"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-083",
+   "kind": "participation",
+   "statement": "Alfonso Ferrándiz buys",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r02"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-084",
+   "kind": "participation",
+   "statement": "María Álvariz buys",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r02"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-085",
+   "kind": "entity",
+   "statement": "The lands sold form a site",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r06"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-086",
+   "kind": "relation",
+   "statement": "The sale transfers the lands",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r07"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-087",
+   "kind": "relation",
+   "statement": "The lands lie at El Cantero",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r06"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-088",
+   "kind": "relation",
+   "statement": "The lands lie at El Cono",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r06"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-089",
+   "kind": "relation",
+   "statement": "The lands lie at El Nozedo",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r06"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-095",
+   "kind": "entity",
+   "statement": "The price is a monetary amount",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-082"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-096",
+   "kind": "relation",
+   "statement": "The sale has that price",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r04"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-097",
+   "kind": "quantity",
+   "statement": "The price is 43",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-x04"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-098",
+   "kind": "entity",
+   "statement": "The maravedí is a currency",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-081"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-099",
+   "kind": "relation",
+   "statement": "The price is in maravedís",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r22"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-104",
+   "kind": "date",
+   "statement": "The sale is dated 14 December of era 1381 (1343-12-14)",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-084",
+    "ann-d77-r05"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-106",
+   "kind": "entity",
+   "statement": "Roy Pérez, merchant, a witness, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-039"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-107",
+   "kind": "property",
+   "statement": "Roy Pérez: given name 'Roy'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-040"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-108",
+   "kind": "property",
+   "statement": "Roy Pérez: family name 'Pérez'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-041"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-109",
+   "kind": "entity",
+   "statement": "The occupation 'mercador' is an occupation",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-072"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-111",
+   "kind": "normalisation",
+   "statement": "The occupation in regularised form: 'Mercador'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-072"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-112",
+   "kind": "relation",
+   "statement": "Roy Pérez is a merchant",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r12"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-113",
+   "kind": "entity",
+   "statement": "Pero Ferrándiz, a witness, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-042"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-114",
+   "kind": "property",
+   "statement": "Pero Ferrándiz: given name 'Pero'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-043"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-115",
+   "kind": "property",
+   "statement": "Pero Ferrándiz: family name 'Ferrándiz'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-044"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-116",
+   "kind": "property",
+   "statement": "Pero Ferrándiz is called 'Pero de Vallo'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-074"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-117",
+   "kind": "entity",
+   "statement": "Roy Pérez, son of Roy Pérez del Rosal, a witness, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-045"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-118",
+   "kind": "property",
+   "statement": "Roy Pérez: given name 'Roy'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-046"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-119",
+   "kind": "property",
+   "statement": "Roy Pérez: family name 'Pérez'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-047"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-120",
+   "kind": "entity",
+   "statement": "Roy Pérez del Rosal is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-048"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-121",
+   "kind": "property",
+   "statement": "Roy Pérez del Rosal: given name 'Roy'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-049"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-122",
+   "kind": "property",
+   "statement": "Roy Pérez del Rosal: family name 'Pérez del Rosal'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-050"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-123",
+   "kind": "relation",
+   "statement": "Roy Pérez del Rosal is the father of Roy Pérez",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r19",
+    "ann-d77-r25"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-124",
+   "kind": "entity",
+   "statement": "Gonçalo Prieto de Lena, a witness, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-051"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-125",
+   "kind": "property",
+   "statement": "Gonçalo Prieto de Lena: given name 'Gonçalo'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-052"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-126",
+   "kind": "property",
+   "statement": "Gonçalo Prieto de Lena: family name 'Prieto de Lena'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-053"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-127",
+   "kind": "participation",
+   "statement": "Roy Pérez, merchant, is a witness",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r03"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-128",
+   "kind": "participation",
+   "statement": "Pero Ferrándiz is a witness",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r03"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-129",
+   "kind": "participation",
+   "statement": "Roy Pérez, son of Roy Pérez del Rosal, is a witness",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r03"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-130",
+   "kind": "participation",
+   "statement": "Garçía Pérez de Borondes, the neighbour Garçía Pérez de y de Borondes, is a witness",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r03"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-131",
+   "kind": "participation",
+   "statement": "Gonçalo Prieto de Lena is a witness",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r03"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-132",
+   "kind": "participation",
+   "statement": "The persons listed act as witnesses",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-083",
+    "ann-d77-r03"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-133",
+   "kind": "entity",
+   "statement": "Iohan Pérez, the notary, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-054"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-134",
+   "kind": "property",
+   "statement": "Iohan Pérez: given name 'Iohan'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-055"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-135",
+   "kind": "property",
+   "statement": "Iohan Pérez: family name 'Pérez'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-056"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-136",
+   "kind": "entity",
+   "statement": "Public notary of the king in Oviedo is a public office",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-070"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-138",
+   "kind": "normalisation",
+   "statement": "The office in regularised form: 'Notario público del rey en Oviedo'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-070"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-139",
+   "kind": "relation",
+   "statement": "The office's jurisdiction is Oviedo",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r15"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-140",
+   "kind": "relation",
+   "statement": "Iohan Pérez holds that office",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-r14"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D77-141",
+   "kind": "participation",
+   "statement": "Iohan Pérez acts as notary of the sale",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d77-x06"
+   ],
+   "status": "represented"
+  }
+ ]
+}

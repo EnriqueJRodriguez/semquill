@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Minimal TEI P5 subset with typed referring strings: identical to tei_minimal.rng
+     except for <rs> (TEI att.global, att.canonical/@ref, att.typed/@type). -->
+<grammar xmlns="http://relaxng.org/ns/structure/1.0"
+         datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes"
+         ns="http://www.tei-c.org/ns/1.0">
+  <start>
+    <element name="TEI">
+      <ref name="att.global"/>
+      <element name="teiHeader">
+        <element name="fileDesc">
+          <element name="titleStmt">
+            <oneOrMore><element name="title"><text/></element></oneOrMore>
+          </element>
+          <element name="publicationStmt"><oneOrMore><ref name="plainP"/></oneOrMore></element>
+          <element name="sourceDesc"><oneOrMore><ref name="plainP"/></oneOrMore></element>
+        </element>
+      </element>
+      <element name="text">
+        <element name="body">
+          <oneOrMore>
+            <choice>
+              <element name="head"><ref name="att.global"/><ref name="macro.inline"/></element>
+              <element name="p"><ref name="att.global"/><ref name="macro.inline"/></element>
+              <element name="list">
+                <ref name="att.global"/>
+                <oneOrMore>
+                  <element name="item"><ref name="att.global"/><ref name="macro.inline"/></element>
+                </oneOrMore>
+              </element>
+            </choice>
+          </oneOrMore>
+        </element>
+      </element>
+    </element>
+  </start>
+
+  <define name="att.global">
+    <optional>
+      <attribute name="xml:id" ns="http://www.w3.org/XML/1998/namespace"><data type="ID"/></attribute>
+    </optional>
+  </define>
+
+  <define name="plainP">
+    <element name="p"><text/></element>
+  </define>
+
+  <define name="att.ref">
+    <optional><attribute name="ref"><data type="anyURI"/></attribute></optional>
+  </define>
+
+  <define name="att.datable.when">
+    <optional>
+      <attribute name="when">
+        <choice>
+          <data type="date"/>
+          <data type="gYear"/>
+          <data type="gYearMonth"/>
+          <data type="dateTime"/>
+        </choice>
+      </attribute>
+    </optional>
+  </define>
+
+  <!-- TEI att.typed/@type: teidata.enumerated, restricted here to a single token
+       of letters, digits, '.', '-' and '_'. -->
+  <define name="att.typed.type">
+    <optional>
+      <attribute name="type">
+        <data type="token"><param name="pattern">[\p{L}\p{N}._\-]+</param></data>
+      </attribute>
+    </optional>
+  </define>
+
+  <define name="macro.inline">
+    <zeroOrMore>
+      <choice>
+        <text/>
+        <!-- persName is att.datable in TEI P5, so it may carry @when. -->
+        <element name="persName"><ref name="att.global"/><ref name="att.ref"/><ref name="att.datable.when"/><ref name="macro.inline"/></element>
+        <element name="placeName"><ref name="att.global"/><ref name="att.ref"/><ref name="macro.inline"/></element>
+        <element name="orgName"><ref name="att.global"/><ref name="att.ref"/><ref name="macro.inline"/></element>
+        <element name="date"><ref name="att.global"/><ref name="att.datable.when"/><ref name="macro.inline"/></element>
+        <!-- rs (referring string): a general-purpose name or reference, typed by @type. -->
+        <element name="rs"><ref name="att.global"/><ref name="att.typed.type"/><ref name="att.ref"/><ref name="macro.inline"/></element>
+      </choice>
+    </zeroOrMore>
+  </define>
+</grammar>

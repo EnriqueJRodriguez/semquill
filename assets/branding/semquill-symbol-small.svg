@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="376 22 620 620" width="630" height="630">
+  <title>SemQuill (small sizes)</title>
+  <g>
+    <path d="M537.7 281.9Q568.7 210.1 633.9 171.5" fill="none" stroke="#318D90" stroke-width="41" stroke-linecap="round"/>
+    <path d="M710.2 134.6Q795.9 95.8 877.1 80.3" fill="none" stroke="#318D90" stroke-width="41" stroke-linecap="round"/>
+    <path d="M913.8 115.2Q905.0 172.4 881.2 219.4" fill="none" stroke="#318D90" stroke-width="41" stroke-linecap="round"/>
+    <path d="M837.0 289.4Q805.0 331.3 760.6 359.2" fill="none" stroke="#318D90" stroke-width="41" stroke-linecap="round"/>
+    <path d="M696.8 404.5Q635.6 453.7 544.2 480.2" fill="none" stroke="#318D90" stroke-width="41" stroke-linecap="round"/>
+    <path d="M797.1 150.2Q837.7 122.2 882.4 95.1" fill="none" stroke="#318D90" stroke-width="32" stroke-linecap="round"/>
+    <path d="M737.7 201.4L672.0 269.9" fill="none" stroke="#318D90" stroke-width="32" stroke-linecap="round"/>
+    <path d="M621.5 332.6L582.9 390.3" fill="none" stroke="#318D90" stroke-width="32" stroke-linecap="round"/>
+    <path d="M536.0 453.5L531.0 459.5" fill="none" stroke="#318D90" stroke-width="32" stroke-linecap="round"/>
+    <path d="M483 504C458 550 424 602 400 652C446 604 488 554 520 508Z" fill="#BC924C"/>
+    <circle cx="918" cy="74" r="46" fill="#BC924C"/>
+    <circle cx="672" cy="153" r="47" fill="#BC924C"/>
+    <circle cx="860" cy="255" r="46" fill="#BC924C"/>
+    <circle cx="524" cy="321" r="46" fill="#BC924C"/>
+    <circle cx="506" cy="490" r="42" fill="#BC924C"/>
+    <circle cx="765" cy="173" r="42" fill="#318D90"/>
+    <circle cx="644" cy="299" r="44" fill="#318D90"/>
+    <circle cx="726" cy="378" r="42" fill="#318D90"/>
+    <circle cx="561" cy="423" r="42" fill="#318D90"/>
+  </g>
+</svg>

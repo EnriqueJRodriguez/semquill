@@ -1,0 +1,44 @@
+{
+  "upload_type": "software",
+  "title": "SemQuill: Semantic Annotation Studio",
+  "description": "SemQuill is a local-first desktop application for the semantic annotation of texts. Researchers record entities, properties and relations with the passages that are their evidence; the annotations are exported as TEI, validated with Relax NG, transformed into RDF by a declarative mapping, validated with SHACL, and every generated statement remains traceable to its source passage. The deposit includes the source code, tests, documentation, reusable configurations, example projects and the material that reproduces the reference-guided evaluation on two medieval charters with the reference graphs of the Medieval Charters Knowledge Graph (MCKG).",
+  "creators": [
+    {
+      "name": "Rodriguez-Martin, Enrique"
+    },
+    {
+      "name": "Álvarez-Fidalgo, Jorge"
+    },
+    {
+      "name": "Lebredo, Hugo"
+    },
+    {
+      "name": "Labra-Gayo, Jose Emilio"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "semantic annotation",
+    "TEI",
+    "RDF",
+    "SHACL",
+    "provenance",
+    "digital humanities",
+    "linked data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1177/22104968261499445",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.5281/zenodo.24079712",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "The third-party materials included for the evaluation (documentary transcriptions reproduced from Felpeto Cueva (2023); reference RDF graphs and ShEx schemas of the MCKG) are not covered by the MIT licence; see NOTICE.md."
+}

@@ -1,0 +1,28 @@
+{
+  "project_format_version": 1,
+  "application_version": "0.1.0",
+  "source": {
+    "path": "source/synthetic-charter.txt",
+    "media_type": "text/plain",
+    "importer_id": "txt",
+    "importer_version": "1",
+    "sha256": "199158cfe9d68169c8f68f903f1fc2ebc521c2e266a2f4e50b0c75f5682c1929"
+  },
+  "profile": {
+    "path": "profile/profile.json",
+    "id": "mckg-categorised",
+    "version": "5",
+    "schema_sha256": "d99000786b5b2dceac65f818efee490deb92b87e3a26e30ebb01346e51bf0c10"
+  },
+  "annotations": "annotations.json",
+  "mapping": {
+    "path": "mappings/mapping.json",
+    "id": "mckg-charters",
+    "version": "2"
+  },
+  "shapes": {
+    "path": "shapes/shapes.ttl",
+    "sha256": "9632c8d841a0992fddee73551509f354834270aa654a65ff928059ac0331ba9e",
+    "origin": "mckg-extended.shacl.ttl"
+  }
+}

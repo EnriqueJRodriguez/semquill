@@ -1,0 +1,20 @@
+{
+  "id": "lorca-mapping-b",
+  "version": "1",
+  "base": "https://example.org/id/",
+  "namespaces": {
+    "schema": "https://schema.org/",
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/"
+  },
+  "rules": [
+    {
+      "id": "person",
+      "element": "persName",
+      "subject": { "source": "attribute", "attribute": "ref" },
+      "types": ["crm:E21_Person"],
+      "properties": [
+        { "predicate": "schema:name", "source": "text" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+ "case": "D93",
+ "_comment": "How the evaluated project represents each target unit of inventory.json (the in-scope units the reference graph states): the triples a correct representation generates with the canonical MCKG profile and mapping. Other in-scope units are listed only when the configuration also states them. 'additions' and 'changes' are the annotations added to, or completed in, the distributed ready project (examples/<case>/project) for target units it left out; nothing else differs. Resource IRIs reuse the reference IRIs. The time-span node keeps the generated IRI (criteria.md, equivalences).",
+ "aligned": {
+  "ex:ann-d93-056": "ex:Within_1348-05-29"
+ },
+ "additions": [
+  {
+   "id": "ann-d93-x15",
+   "type": "family-name",
+   "context": "[Pero D]íaz",
+   "passage": "D]íaz",
+   "properties": {
+    "ref": "#D93PB3"
+   },
+   "regularised": "Díaz"
+  },
+  {
+   "id": "ann-d93-x17",
+   "type": "notary",
+   "context": "Bartolomé Pérez, notario público del rey en Oviedo",
+   "passage": "Bartolomé Pérez, notario público del rey en Oviedo",
+   "properties": {
+    "ref": "#D93",
+    "corresp": "#ann-d93-038"
+   }
+  }
+ ],
+ "changes": [
+  {
+   "id": "ann-d93-046",
+   "regularised": "Oriz",
+   "reason": "Regularised form of the passage, as stated by the reference graph (L1, regularised forms)."
+  },
+  {
+   "id": "ann-d93-047",
+   "regularised": "Escrivano",
+   "reason": "Regularised form of the passage, as stated by the reference graph (L1, regularised forms)."
+  },
+  {
+   "id": "ann-d93-057",
+   "regularised": "Escrivano",
+   "reason": "Regularised form of the passage, as stated by the reference graph (L1, regularised forms)."
+  },
+  {
+   "id": "ann-d93-058",
+   "regularised": "Criado",
+   "reason": "Regularised form of the passage, as stated by the reference graph (L1, regularised forms)."
+  },
+  {
+   "id": "ann-d93-048",
+   "regularised": "Notario público del rey en Oviedo",
+   "reason": "Regularised form of the passage, as stated by the reference graph (L1, regularised forms)."
+  }
+ ],
+ "units": {
+  "D93-001": {
+   "expected": [
+    "ex:D93P157 a crm:E21_Person"
+   ]
+  },
+  "D93-002": {
+   "expected": [
+    "ex:D93P157 ex:givenName \"Alffonso\""
+   ]
+  },
+  "D93-003": {
+   "expected": [
+    "ex:D93P157 ex:familyName \"Ferrándiz\""
+   ]
+  },
+  "D93-004": {
+   "expected": [
+    "ex:D93P157 ex:residence ex:Fuejo"
+   ]
+  },
+  "D93-005": {
+   "expected": [
+    "ex:D93P268 a crm:E21_Person"
+   ]
+  },
+  "D93-006": {
+   "expected": [
+    "ex:D93P268 ex:givenName \"Fernán\""
+   ]
+  },
+  "D93-007": {
+   "expected": [
+    "ex:D93P268 ex:familyName \"Garçía\""
+   ]
+  },
+  "D93-008": {
+   "expected": [
+    "ex:D93P157 ex:father ex:D93P268",
+    "ex:D93P268 ex:child ex:D93P157"
+   ]
+  },
+  "D93-009": {
+   "expected": [
+    "ex:D93P268 crm:P100_died_in ex:D93Death_1",
+    "ex:D93Death_1 a crm:E69_Death"
+   ]
+  },
+  "D93-010": {
+   "expected": [
+    "ex:D93Death_1 crm:P183_ends_before_the_start_of ex:D93"
+   ]
+  },
+  "D93-011": {
+   "expected": [
+    "ex:D93P142 a crm:E21_Person"
+   ]
+  },
+  "D93-012": {
+   "expected": [
+    "ex:D93P142 ex:givenName \"Taresa\""
+   ]
+  },
+  "D93-014": {
+   "expected": [
+    "ex:D93P142 ex:familyName \"Díaz\""
+   ]
+  },
+  "D93-015": {
+   "expected": [
+    "ex:D93P157 ex:mother ex:D93P142",
+    "ex:D93P142 ex:child ex:D93P157"
+   ]
+  },
+  "D93-016": {
+   "expected": [
+    "ex:D93P142 ex:spouse ex:D93P268",
+    "ex:D93P268 ex:spouse ex:D93P142"
+   ]
+  },
+  "D93-017": {
+   "expected": [
+    "ex:D93P154 a crm:E21_Person"
+   ]
+  },
+  "D93-018": {
+   "expected": [
+    "ex:D93P154 ex:givenName \"Alffonso\""
+   ]
+  },
+  "D93-019": {
+   "expected": [
+    "ex:D93P154 ex:familyName \"Ferrándiz\""
+   ]
+  },
+  "D93-020": {
+   "expected": [
+    "ex:D93Oc3 a ex:Occupation"
+   ]
+  },
+  "D93-021": {
+   "expected": [
+    "ex:D93Oc3 crm:P1_is_identified_by \"oriz\""
+   ]
+  },
+  "D93-022": {
+   "expected": [
+    "ex:D93Oc3 crm:P1_is_identified_by \"Oriz\""
+   ]
+  },
+  "D93-023": {
+   "expected": [
+    "ex:D93P154 ex:occupation ex:D93Oc3"
+   ]
+  },
+  "D93-024": {
+   "expected": [
+    "ex:D93P154 ex:residence ex:Oviedo_Portal"
+   ]
+  },
+  "D93-025": {
+   "expected": [
+    "ex:Fuejo a crm:E53_Place"
+   ]
+  },
+  "D93-026": {
+   "expected": [
+    "ex:Fuejo crm:P1_is_identified_by \"Fueio\""
+   ]
+  },
+  "D93-029": {
+   "expected": [
+    "ex:Oviedo_Portal a crm:E53_Place"
+   ]
+  },
+  "D93-030": {
+   "expected": [
+    "ex:Oviedo_Portal crm:P1_is_identified_by \"Oviedo al Portal\""
+   ]
+  },
+  "D93-037": {
+   "expected": [
+    "ex:Sienra_de_Perediella_ería a crm:E53_Place"
+   ]
+  },
+  "D93-038": {
+   "expected": [
+    "ex:Sienra_de_Perediella_ería crm:P1_is_identified_by \"Sienra de Perediel\""
+   ]
+  },
+  "D93-053": {
+   "expected": [
+    "ex:Maravedi a crm:E98_Currency",
+    "ex:Maravedi crm:P1_is_identified_by \"Maravedí\""
+   ]
+  },
+  "D93-056": {
+   "expected": [
+    "ex:D93P200 a crm:E21_Person"
+   ]
+  },
+  "D93-057": {
+   "expected": [
+    "ex:D93P200 ex:givenName \"Iohan\""
+   ]
+  },
+  "D93-058": {
+   "expected": [
+    "ex:D93P200 ex:familyName \"Ferrándiz de Grado\""
+   ]
+  },
+  "D93-059": {
+   "expected": [
+    "ex:D93PB2 a crm:E21_Person"
+   ]
+  },
+  "D93-060": {
+   "expected": [
+    "ex:D93PB2 ex:givenName \"Alffonso\""
+   ]
+  },
+  "D93-064": {
+   "expected": [
+    "ex:D93 a crm:E8_Acquisition"
+   ]
+  },
+  "D93-065": {
+   "expected": [
+    "ex:D93 crm:P2_has_type ex:Compensation",
+    "ex:Compensation a crm:E55_Type",
+    "ex:Compensation crm:P1_is_identified_by \"Compensation\""
+   ]
+  },
+  "D93-066": {
+   "expected": [
+    "ex:D93 crm:P23_transferred_title_from ex:D93P157"
+   ]
+  },
+  "D93-067": {
+   "expected": [
+    "ex:D93 crm:P22_transferred_title_to ex:D93P154"
+   ]
+  },
+  "D93-068": {
+   "expected": [
+    "ex:D93_Properties a crm:E27_Site"
+   ]
+  },
+  "D93-069": {
+   "expected": [
+    "ex:D93 crm:P24_transferred_title_of ex:D93_Properties"
+   ]
+  },
+  "D93-070": {
+   "expected": [
+    "ex:D93_Properties crm:P53_has_former_or_current_location ex:Sienra_de_Perediella_ería"
+   ]
+  },
+  "D93-073": {
+   "expected": [
+    "ex:D93P505 a crm:E21_Person"
+   ]
+  },
+  "D93-074": {
+   "expected": [
+    "ex:D93P505 ex:givenName \"Diego\""
+   ]
+  },
+  "D93-075": {
+   "expected": [
+    "ex:D93P505 ex:familyName \"Pérez de Perediello\""
+   ]
+  },
+  "D93-076": {
+   "expected": [
+    "ex:D93PB3 a crm:E21_Person"
+   ]
+  },
+  "D93-077": {
+   "expected": [
+    "ex:D93PB3 ex:givenName \"Pero\""
+   ]
+  },
+  "D93-078": {
+   "expected": [
+    "ex:D93PB3 ex:familyName \"Díaz\""
+   ]
+  },
+  "D93-083": {
+   "expected": [
+    "ex:D93 crm:P4_has_time-span ex:ann-d93-056",
+    "ex:ann-d93-056 a crm:E52_Time-Span",
+    "ex:ann-d93-056 crm:P82_at_some_time_within \"1348-05-29\"^^xsd:date"
+   ]
+  },
+  "D93-087": {
+   "expected": [
+    "ex:D93P20 a crm:E21_Person"
+   ]
+  },
+  "D93-088": {
+   "expected": [
+    "ex:D93P20 ex:givenName \"Fernán\""
+   ]
+  },
+  "D93-089": {
+   "expected": [
+    "ex:D93P20 ex:familyName \"Alffonso\""
+   ]
+  },
+  "D93-090": {
+   "expected": [
+    "ex:D93Oc1 a ex:Occupation"
+   ]
+  },
+  "D93-091": {
+   "expected": [
+    "ex:D93Oc1 crm:P1_is_identified_by \"criado\""
+   ]
+  },
+  "D93-092": {
+   "expected": [
+    "ex:D93Oc1 crm:P1_is_identified_by \"Criado\""
+   ]
+  },
+  "D93-093": {
+   "expected": [
+    "ex:D93P20 ex:occupation ex:D93Oc1"
+   ]
+  },
+  "D93-094": {
+   "expected": [
+    "ex:D93PB4 a crm:E21_Person"
+   ]
+  },
+  "D93-095": {
+   "expected": [
+    "ex:D93PB4 ex:familyName \"de la Rúa\""
+   ]
+  },
+  "D93-096": {
+   "expected": [
+    "ex:D93P20 ex:employer ex:D93PB4"
+   ]
+  },
+  "D93-097": {
+   "expected": [
+    "ex:D93P133 a crm:E21_Person"
+   ]
+  },
+  "D93-098": {
+   "expected": [
+    "ex:D93P133 ex:givenName \"Gutier\""
+   ]
+  },
+  "D93-099": {
+   "expected": [
+    "ex:D93P133 ex:familyName \"Díaz\""
+   ]
+  },
+  "D93-100": {
+   "expected": [
+    "ex:D93PB1 a crm:E21_Person"
+   ]
+  },
+  "D93-101": {
+   "expected": [
+    "ex:D93PB1 ex:givenName \"Diego\""
+   ]
+  },
+  "D93-102": {
+   "expected": [
+    "ex:D93PB1 ex:familyName \"Ferrándiz de Linares\""
+   ]
+  },
+  "D93-103": {
+   "expected": [
+    "ex:D93P133 ex:father ex:D93PB1",
+    "ex:D93PB1 ex:child ex:D93P133"
+   ]
+  },
+  "D93-104": {
+   "expected": [
+    "ex:D93P73 a crm:E21_Person"
+   ]
+  },
+  "D93-105": {
+   "expected": [
+    "ex:D93P73 ex:givenName \"Pero\""
+   ]
+  },
+  "D93-106": {
+   "expected": [
+    "ex:D93P73 ex:familyName \"Alfonso\""
+   ]
+  },
+  "D93-107": {
+   "expected": [
+    "ex:D93P690 a crm:E21_Person"
+   ]
+  },
+  "D93-108": {
+   "expected": [
+    "ex:D93P690 ex:givenName \"Alvar\""
+   ]
+  },
+  "D93-109": {
+   "expected": [
+    "ex:D93P690 ex:familyName \"Suáriz\""
+   ]
+  },
+  "D93-110": {
+   "expected": [
+    "ex:D93Oc2 a ex:Occupation"
+   ]
+  },
+  "D93-111": {
+   "expected": [
+    "ex:D93Oc2 crm:P1_is_identified_by \"escrivanos\""
+   ]
+  },
+  "D93-112": {
+   "expected": [
+    "ex:D93Oc2 crm:P1_is_identified_by \"Escrivano\""
+   ]
+  },
+  "D93-113": {
+   "expected": [
+    "ex:D93P73 ex:occupation ex:D93Oc2"
+   ]
+  },
+  "D93-114": {
+   "expected": [
+    "ex:D93Oc5 a ex:Occupation"
+   ]
+  },
+  "D93-115": {
+   "expected": [
+    "ex:D93Oc5 crm:P1_is_identified_by \"escrivanos\""
+   ]
+  },
+  "D93-116": {
+   "expected": [
+    "ex:D93Oc5 crm:P1_is_identified_by \"Escrivano\""
+   ]
+  },
+  "D93-117": {
+   "expected": [
+    "ex:D93P690 ex:occupation ex:D93Oc5"
+   ]
+  },
+  "D93-118": {
+   "expected": [
+    "ex:D93 crm:P14_carried_out_by ex:D93P20"
+   ]
+  },
+  "D93-119": {
+   "expected": [
+    "ex:D93 crm:P14_carried_out_by ex:D93P133"
+   ]
+  },
+  "D93-120": {
+   "expected": [
+    "ex:D93 crm:P14_carried_out_by ex:D93P73"
+   ]
+  },
+  "D93-121": {
+   "expected": [
+    "ex:D93 crm:P14_carried_out_by ex:D93P690"
+   ]
+  },
+  "D93-122": {
+   "expected": [
+    "ex:D93 crm:P14.1_in_the_role_of ex:Witness",
+    "ex:Witness a crm:E55_Type",
+    "ex:Witness crm:P1_is_identified_by \"Witness\""
+   ]
+  },
+  "D93-123": {
+   "expected": [
+    "ex:D93P500 a crm:E21_Person"
+   ]
+  },
+  "D93-124": {
+   "expected": [
+    "ex:D93P500 ex:givenName \"Bartolomé\""
+   ]
+  },
+  "D93-125": {
+   "expected": [
+    "ex:D93P500 ex:familyName \"Pérez\""
+   ]
+  },
+  "D93-126": {
+   "expected": [
+    "ex:D93Oc4 a ex:PublicOffice"
+   ]
+  },
+  "D93-127": {
+   "expected": [
+    "ex:D93Oc4 crm:P1_is_identified_by \"notario público del rey en Oviedo\""
+   ]
+  },
+  "D93-128": {
+   "expected": [
+    "ex:D93Oc4 crm:P1_is_identified_by \"Notario público del rey en Oviedo\""
+   ]
+  },
+  "D93-129": {
+   "expected": [
+    "ex:D93Oc4 ex:applies_to_jurisdiction ex:Oviedo"
+   ]
+  },
+  "D93-130": {
+   "expected": [
+    "ex:Oviedo a crm:E53_Place"
+   ]
+  },
+  "D93-131": {
+   "expected": [
+    "ex:Oviedo crm:P1_is_identified_by \"Oviedo\""
+   ]
+  },
+  "D93-132": {
+   "expected": [
+    "ex:D93P500 ex:position_held ex:D93Oc4"
+   ]
+  },
+  "D93-133": {
+   "expected": [
+    "ex:D93 crm:P14_carried_out_byPQ14.1-Notary ex:D93P500"
+   ]
+  }
+ }
+}

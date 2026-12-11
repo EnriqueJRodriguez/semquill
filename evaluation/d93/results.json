@@ -1,0 +1,1320 @@
+{
+ "case": "D93",
+ "inventory": {
+  "units": 134,
+  "scope": {
+   "in": 123,
+   "withdrawn": 1,
+   "outside-model": 8,
+   "uncertain": 1,
+   "external": 1
+  },
+  "reference_triples": 109,
+  "reference_categories": {
+   "explicit": 88,
+   "auxiliary": 6,
+   "normalisation": 8,
+   "uncertain": 3,
+   "external": 3,
+   "identification": 1
+  }
+ },
+ "coverage": {
+  "target": 91,
+  "in_scope": 123,
+  "annotated": 91,
+  "tei": 91,
+  "rdf": 91,
+  "represented": 91,
+  "not_represented": 0,
+  "by_kind": {
+   "entity": {
+    "units": 27,
+    "represented": 27
+   },
+   "property": {
+    "units": 31,
+    "represented": 31
+   },
+   "relation": {
+    "units": 17,
+    "represented": 17
+   },
+   "normalisation": {
+    "units": 6,
+    "represented": 6
+   },
+   "event-type": {
+    "units": 1,
+    "represented": 1
+   },
+   "participation": {
+    "units": 8,
+    "represented": 8
+   },
+   "date": {
+    "units": 1,
+    "represented": 1
+   }
+  },
+  "triples_outside_expected": [],
+  "reference_triples_of_target": 103,
+  "reference_triples_generated": 103,
+  "reference_triples_missing": [],
+  "identifier_correspondences": {
+   "ex:ann-d93-056": "ex:Within_1348-05-29"
+  },
+  "beyond_reference": {
+   "units": 5,
+   "represented": 5,
+   "triples": [
+    "ex:D93Oc1 crm:P1_is_identified_by \"criado\"",
+    "ex:D93Oc2 crm:P1_is_identified_by \"escrivanos\"",
+    "ex:D93Oc3 crm:P1_is_identified_by \"oriz\"",
+    "ex:D93Oc4 crm:P1_is_identified_by \"notario público del rey en Oviedo\"",
+    "ex:D93Oc5 crm:P1_is_identified_by \"escrivanos\""
+   ]
+  }
+ },
+ "project": {
+  "annotations": 89,
+  "added": 2,
+  "changed": 5,
+  "integrity_issues": [],
+  "base_graph_contained": true,
+  "base_triples_not_generated": [],
+  "configuration": {
+   "profile": "mckg-categorised v5",
+   "profile_is_canonical": true,
+   "mapping_is_canonical": true,
+   "profile_sha256": "71e3a44b88ba75cb19668da80ed28b98b530afc6a28c9979bcf9d0bfafeed4cf",
+   "mapping_sha256": "d9395a6265566ad9cc01bc79e7f79ba66d3924c2f0ac671a1319b431f5222130"
+  }
+ },
+ "tei": {
+  "relax_ng_and_pointers_conform": true,
+  "errors": [],
+  "conserved": true,
+  "conservation_counts": {
+   "entities": 31,
+   "properties": 28,
+   "relations": 25,
+   "links": 1,
+   "markup": 0,
+   "attributes": 115,
+   "register": 0,
+   "regularised": 6
+  },
+  "missing": [],
+  "unexpected": []
+ },
+ "rdf": {
+  "triples": 108,
+  "base_project_triples": 101,
+  "triples_with_derivation": 108,
+  "complete": true
+ },
+ "shacl": {
+  "project_shapes": {
+   "conforms": true,
+   "results": []
+  },
+  "strict_source_shapes": {
+   "conforms": true,
+   "results": []
+  }
+ },
+ "units": [
+  {
+   "id": "D93-001",
+   "kind": "entity",
+   "statement": "Alffonso Ferrándiz of Fueio, who sold and now compensates, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-001"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-002",
+   "kind": "property",
+   "statement": "Alffonso Ferrándiz: given name 'Alffonso'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-002"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-003",
+   "kind": "property",
+   "statement": "Alffonso Ferrándiz: family name 'Ferrándiz'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-003"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-004",
+   "kind": "relation",
+   "statement": "Alffonso Ferrándiz lives in Fueio",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r07"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-005",
+   "kind": "entity",
+   "statement": "Fernán Garçía, his father, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-004"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-006",
+   "kind": "property",
+   "statement": "Fernán Garçía: given name 'Fernán'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-005"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-007",
+   "kind": "property",
+   "statement": "Fernán Garçía: family name 'Garçía'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-006"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-008",
+   "kind": "relation",
+   "statement": "Fernán Garçía is the father of Alffonso Ferrándiz",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r12",
+    "ann-d93-r22"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-009",
+   "kind": "relation",
+   "statement": "Fernán Garçía is dead",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-050",
+    "ann-d93-r15"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-010",
+   "kind": "relation",
+   "statement": "His death precedes the compensation",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r16"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-011",
+   "kind": "entity",
+   "statement": "Taresa Díaz, his mother, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-007"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-012",
+   "kind": "property",
+   "statement": "Taresa Díaz: given name written 'Taresa'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-008"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-014",
+   "kind": "property",
+   "statement": "Taresa Díaz: family name 'Díaz'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-009"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-015",
+   "kind": "relation",
+   "statement": "Taresa Díaz is the mother of Alffonso Ferrándiz",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r13",
+    "ann-d93-r23"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-016",
+   "kind": "relation",
+   "statement": "Taresa Díaz and Fernán Garçía are spouses",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r14",
+    "ann-d93-r24"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-017",
+   "kind": "entity",
+   "statement": "Alffonso Ferrándiz, goldsmith of Oviedo, who bought and now receives, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-010"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-018",
+   "kind": "property",
+   "statement": "Alffonso Ferrándiz: given name 'Alffonso'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-011"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-019",
+   "kind": "property",
+   "statement": "Alffonso Ferrándiz: family name 'Ferrándiz'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-012"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-020",
+   "kind": "entity",
+   "statement": "'oriz' is an occupation",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-046"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-022",
+   "kind": "normalisation",
+   "statement": "The occupation in regularised form: 'Oriz'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-046"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-023",
+   "kind": "relation",
+   "statement": "Alffonso Ferrándiz of Oviedo is a goldsmith",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r09"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-024",
+   "kind": "relation",
+   "statement": "He lives in Oviedo al Portal",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r08"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-025",
+   "kind": "entity",
+   "statement": "Fueio is a place",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-043"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-026",
+   "kind": "property",
+   "statement": "The place is named 'Fueio'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-043"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-029",
+   "kind": "entity",
+   "statement": "Oviedo al Portal is a place",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-044"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-030",
+   "kind": "property",
+   "statement": "The place is named 'Oviedo al Portal'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-044"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-037",
+   "kind": "entity",
+   "statement": "Sienra de Perediel is a place",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-045"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-038",
+   "kind": "property",
+   "statement": "The place is named 'Sienra de Perediel'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-045"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-053",
+   "kind": "entity",
+   "statement": "The maravedí is a currency",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-062"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-056",
+   "kind": "entity",
+   "statement": "Iohan Ferrándiz de Grado is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-013"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-057",
+   "kind": "property",
+   "statement": "Iohan Ferrándiz de Grado: given name 'Iohan'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-014"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-058",
+   "kind": "property",
+   "statement": "Iohan Ferrándiz de Grado: family name 'Ferrándiz de Grado'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-015"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-059",
+   "kind": "entity",
+   "statement": "Alffonso is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-016"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-060",
+   "kind": "property",
+   "statement": "Alffonso: given name 'Alffonso'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-017"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-064",
+   "kind": "entity",
+   "statement": "The charter records an acquisition by compensation",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-051"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-065",
+   "kind": "event-type",
+   "statement": "The acquisition is a compensation",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-052",
+    "ann-d93-054"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-066",
+   "kind": "participation",
+   "statement": "Alffonso Ferrándiz of Fueio gives",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r01"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-067",
+   "kind": "participation",
+   "statement": "Alffonso Ferrándiz of Oviedo receives",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r02"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-068",
+   "kind": "entity",
+   "statement": "The sixth of a land given is a site",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r05"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-069",
+   "kind": "relation",
+   "statement": "The compensation transfers that sixth",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r06"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-070",
+   "kind": "relation",
+   "statement": "It lies in the Sienra de Perediel",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r05"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-073",
+   "kind": "entity",
+   "statement": "Diego Pérez de Perediello is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-018"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-074",
+   "kind": "property",
+   "statement": "Diego Pérez de Perediello: given name 'Diego'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-019"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-075",
+   "kind": "property",
+   "statement": "Diego Pérez de Perediello: family name 'Pérez de Perediello'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-020"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-076",
+   "kind": "entity",
+   "statement": "Pero Díaz, holder of a neighbouring land, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-022"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-077",
+   "kind": "property",
+   "statement": "Pero Díaz: given name 'Pero'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-061"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-078",
+   "kind": "normalisation",
+   "statement": "Pero Díaz: family name 'Díaz'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-x15"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-083",
+   "kind": "date",
+   "statement": "The compensation is dated 29 May of era 1386 (1348-05-29)",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-056",
+    "ann-d93-r04"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-087",
+   "kind": "entity",
+   "statement": "Fernán Alffonso, a witness, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-023"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-088",
+   "kind": "property",
+   "statement": "Fernán Alffonso: given name 'Fernán'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-024"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-089",
+   "kind": "property",
+   "statement": "Fernán Alffonso: family name 'Alffonso'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-025"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-090",
+   "kind": "entity",
+   "statement": "'criado' is an occupation",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-058"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-092",
+   "kind": "normalisation",
+   "statement": "The occupation in regularised form: 'Criado'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-058"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-093",
+   "kind": "relation",
+   "statement": "Fernán Alffonso is a servant ('criado')",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r20"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-094",
+   "kind": "entity",
+   "statement": "The master of Fernán Alffonso, '… de la Rúa', is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-059"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-095",
+   "kind": "property",
+   "statement": "The master's family name is 'de la Rúa'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-060"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-096",
+   "kind": "relation",
+   "statement": "Fernán Alffonso serves '… de la Rúa'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r21"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-097",
+   "kind": "entity",
+   "statement": "Gutier Díaz, a witness, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-026"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-098",
+   "kind": "property",
+   "statement": "Gutier Díaz: given name 'Gutier'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-027"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-099",
+   "kind": "property",
+   "statement": "Gutier Díaz: family name 'Díaz'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-028"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-100",
+   "kind": "entity",
+   "statement": "Diego Ferrándiz de Linares is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-029"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-101",
+   "kind": "property",
+   "statement": "Diego Ferrándiz de Linares: given name 'Diego'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-030"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-102",
+   "kind": "property",
+   "statement": "Diego Ferrándiz de Linares: family name 'Ferrándiz de Linares'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-031"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-103",
+   "kind": "relation",
+   "statement": "Diego Ferrándiz de Linares is the father of Gutier Díaz",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r17",
+    "ann-d93-r25"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-104",
+   "kind": "entity",
+   "statement": "Pero Alfonso, a witness, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-032"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-105",
+   "kind": "property",
+   "statement": "Pero Alfonso: given name 'Pero'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-033"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-106",
+   "kind": "property",
+   "statement": "Pero Alfonso: family name 'Alfonso'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-034"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-107",
+   "kind": "entity",
+   "statement": "Alvar Suáriz, a witness, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-035"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-108",
+   "kind": "property",
+   "statement": "Alvar Suáriz: given name 'Alvar'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-036"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-109",
+   "kind": "property",
+   "statement": "Alvar Suáriz: family name 'Suáriz'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-037"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-110",
+   "kind": "entity",
+   "statement": "The occupation of D93P73 ('escrivanos') is an occupation",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-047"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-112",
+   "kind": "normalisation",
+   "statement": "The occupation of D93P73 in regularised form: 'Escrivano'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-047"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-113",
+   "kind": "relation",
+   "statement": "D93P73 is a scribe",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r10"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-114",
+   "kind": "entity",
+   "statement": "The occupation of D93P690 ('escrivanos') is an occupation",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-057"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-116",
+   "kind": "normalisation",
+   "statement": "The occupation of D93P690 in regularised form: 'Escrivano'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-057"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-117",
+   "kind": "relation",
+   "statement": "D93P690 is a scribe",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r11"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-118",
+   "kind": "participation",
+   "statement": "D93P20 is a witness",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r03"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-119",
+   "kind": "participation",
+   "statement": "D93P133 is a witness",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r03"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-120",
+   "kind": "participation",
+   "statement": "D93P73 is a witness",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r03"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-121",
+   "kind": "participation",
+   "statement": "D93P690 is a witness",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r03"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-122",
+   "kind": "participation",
+   "statement": "The persons listed act as witnesses",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-055",
+    "ann-d93-r03"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-123",
+   "kind": "entity",
+   "statement": "Bartolomé Pérez, the notary, is a person",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-038"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-124",
+   "kind": "property",
+   "statement": "Bartolomé Pérez: given name 'Bartolomé'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-039"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-125",
+   "kind": "property",
+   "statement": "Bartolomé Pérez: family name 'Pérez'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-040"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-126",
+   "kind": "entity",
+   "statement": "Public notary of the king in Oviedo is a public office",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-048"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-128",
+   "kind": "normalisation",
+   "statement": "The office in regularised form: 'Notario público del rey en Oviedo'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-048"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-129",
+   "kind": "relation",
+   "statement": "The office's jurisdiction is Oviedo",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r19"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-130",
+   "kind": "entity",
+   "statement": "Oviedo is a place",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-049"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-131",
+   "kind": "property",
+   "statement": "The place is named 'Oviedo'",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-049"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-132",
+   "kind": "relation",
+   "statement": "Bartolomé Pérez holds that office",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-r18"
+   ],
+   "status": "represented"
+  },
+  {
+   "id": "D93-133",
+   "kind": "participation",
+   "statement": "Bartolomé Pérez acts as notary",
+   "target": true,
+   "annotated": true,
+   "tei": true,
+   "rdf": true,
+   "annotations": [
+    "ann-d93-x17"
+   ],
+   "status": "represented"
+  }
+ ]
+}

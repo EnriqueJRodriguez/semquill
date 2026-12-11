@@ -1,0 +1,78 @@
+{
+  "id": "scholarly-publications-schema",
+  "version": "1",
+  "base": "https://publications.example/",
+  "namespaces": {
+    "schema": "https://schema.org/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "rules": [
+    {
+      "id": "researcher",
+      "element": "persName",
+      "subject": {"source": "attribute", "attribute": "ref"},
+      "types": ["schema:Person"],
+      "properties": [{"predicate": "schema:name", "source": "text"}]
+    },
+    {
+      "id": "publication",
+      "element": "rs",
+      "match": {"attribute": "type", "equals": "publication"},
+      "subject": {"source": "attribute", "attribute": "ref"},
+      "types": ["schema:ScholarlyArticle"],
+      "properties": []
+    },
+    {
+      "id": "institution",
+      "element": "orgName",
+      "subject": {"source": "attribute", "attribute": "ref"},
+      "types": ["schema:Organization"],
+      "properties": [{"predicate": "schema:name", "source": "text"}]
+    },
+    {
+      "id": "title",
+      "element": "rs",
+      "match": {"attribute": "type", "equals": "title"},
+      "subject": {"source": "attribute", "attribute": "ref"},
+      "types": [],
+      "properties": [{"predicate": "schema:headline", "source": "text"}]
+    },
+    {
+      "id": "year",
+      "element": "rs",
+      "match": {"attribute": "type", "equals": "year"},
+      "subject": {"source": "attribute", "attribute": "ref"},
+      "types": [],
+      "properties": [{"predicate": "schema:datePublished", "source": "text",
+                      "datatype": "xsd:gYear"}]
+    },
+    {
+      "id": "author-of",
+      "element": "rs",
+      "match": {"attribute": "type", "equals": "author-of"},
+      "subject": {"source": "attribute", "attribute": "ref"},
+      "types": [],
+      "properties": [{"predicate": "schema:author", "source": "reference",
+                      "attribute": "corresp", "term": "iri", "inverse": true,
+                      "targets": ["rs"]}]
+    },
+    {
+      "id": "affiliated-with",
+      "element": "rs",
+      "match": {"attribute": "type", "equals": "affiliated-with"},
+      "subject": {"source": "attribute", "attribute": "ref"},
+      "types": [],
+      "properties": [{"predicate": "schema:affiliation", "source": "reference",
+                      "attribute": "corresp", "term": "iri", "targets": ["orgName"]}]
+    },
+    {
+      "id": "cites",
+      "element": "rs",
+      "match": {"attribute": "type", "equals": "cites"},
+      "subject": {"source": "attribute", "attribute": "ref"},
+      "types": [],
+      "properties": [{"predicate": "schema:citation", "source": "reference",
+                      "attribute": "corresp", "term": "iri", "targets": ["rs"]}]
+    }
+  ]
+}

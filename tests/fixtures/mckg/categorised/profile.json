@@ -1,0 +1,1046 @@
+{
+  "annotation_contract": 1,
+  "id": "mckg-categorised",
+  "version": "1",
+  "label": "MCKG charters (categorised, linked schema)",
+  "description": "MCKG profile for medieval charters with 35 annotation types and the category of every type declared: entities, properties of persons, relations between entities. Uses the bundled linked schema (tei_linked.rng).",
+  "schema": "tei_linked.rng",
+  "rules": [
+    {
+      "id": "person",
+      "annotation_type": "person",
+      "label": "Person",
+      "element": "persName",
+      "construction": "inline-span",
+      "attributes": {
+        "ref": {
+          "label": "Entity identifier",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A mention of a person (TEI <persName>). The whole name as written.",
+      "semantics": {
+        "category": "entity",
+        "identity": "ref",
+        "order": 1
+      }
+    },
+    {
+      "id": "place",
+      "annotation_type": "place",
+      "label": "Place",
+      "element": "placeName",
+      "construction": "inline-span",
+      "attributes": {
+        "ref": {
+          "label": "Entity identifier",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A mention of a place (TEI <placeName>).",
+      "semantics": {
+        "category": "entity",
+        "identity": "ref",
+        "order": 2
+      }
+    },
+    {
+      "id": "date",
+      "annotation_type": "date",
+      "label": "Date",
+      "element": "date",
+      "construction": "inline-span",
+      "attributes": {
+        "when": {
+          "label": "Normalised date",
+          "description": "ISO date of the passage (TEI @when), entered by the editor; for D77 it converts the Spanish era to the common era.",
+          "datatype": "date"
+        }
+      },
+      "description": "A dating clause (TEI <date>).",
+      "semantics": {
+        "category": "entity",
+        "identity": null,
+        "order": 3
+      }
+    },
+    {
+      "id": "given-name",
+      "annotation_type": "given-name",
+      "label": "Given name",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "given-name",
+          "label": "Kind of reference"
+        },
+        "ref": {
+          "label": "Belongs to (entity)",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "The given name inside a person's name; @ref is the person it belongs to.",
+      "semantics": {
+        "category": "property",
+        "owner": "ref",
+        "owners": [
+          "person"
+        ],
+        "value": {
+          "source": "text"
+        },
+        "order": 1
+      }
+    },
+    {
+      "id": "family-name",
+      "annotation_type": "family-name",
+      "label": "Family name",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "family-name",
+          "label": "Kind of reference"
+        },
+        "ref": {
+          "label": "Belongs to (entity)",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "The family name (with any toponymic epithet) inside a person's name; @ref is the person it belongs to.",
+      "semantics": {
+        "category": "property",
+        "owner": "ref",
+        "owners": [
+          "person"
+        ],
+        "value": {
+          "source": "text"
+        },
+        "order": 2
+      }
+    },
+    {
+      "id": "nickname",
+      "annotation_type": "nickname",
+      "label": "Nickname",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "nickname",
+          "label": "Kind of reference"
+        },
+        "ref": {
+          "label": "Belongs to (entity)",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A by-name introduced in the text (e.g. 'dicho ...'); @ref is the person it belongs to.",
+      "semantics": {
+        "category": "property",
+        "owner": "ref",
+        "owners": [
+          "person"
+        ],
+        "value": {
+          "source": "text"
+        },
+        "order": 3
+      }
+    },
+    {
+      "id": "occupation",
+      "annotation_type": "occupation",
+      "label": "Occupation",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "occupation",
+          "label": "Kind of reference"
+        },
+        "ref": {
+          "label": "Entity identifier",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A trade or occupation; @ref is the occupation entity.",
+      "semantics": {
+        "category": "entity",
+        "identity": "ref",
+        "order": 4
+      }
+    },
+    {
+      "id": "office",
+      "annotation_type": "office",
+      "label": "Public office",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "office",
+          "label": "Kind of reference"
+        },
+        "ref": {
+          "label": "Entity identifier",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A public office or dignity; @ref is the office entity.",
+      "semantics": {
+        "category": "entity",
+        "identity": "ref",
+        "order": 5
+      }
+    },
+    {
+      "id": "sale",
+      "annotation_type": "sale",
+      "label": "Sale (event)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "sale",
+          "label": "Kind of reference"
+        },
+        "ref": {
+          "label": "Entity identifier",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A passage expressing the sale; @ref is the purchase event. Several passages may refer to the same event.",
+      "semantics": {
+        "category": "entity",
+        "identity": "ref",
+        "order": 6
+      }
+    },
+    {
+      "id": "transaction-type",
+      "annotation_type": "transaction-type",
+      "label": "Transaction type",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "transaction-type",
+          "label": "Kind of reference"
+        },
+        "ref": {
+          "label": "Entity identifier",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "The passage that states the kind of transaction; @ref is the type entity.",
+      "semantics": {
+        "category": "entity",
+        "identity": "ref",
+        "order": 12
+      }
+    },
+    {
+      "id": "participant-role",
+      "annotation_type": "participant-role",
+      "label": "Participant role",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "participant-role",
+          "label": "Kind of reference"
+        },
+        "ref": {
+          "label": "Entity identifier",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A passage that names a role of participants (e.g. 'Testigos'); @ref is the role type.",
+      "semantics": {
+        "category": "entity",
+        "identity": "ref",
+        "order": 13
+      }
+    },
+    {
+      "id": "price",
+      "annotation_type": "price",
+      "label": "Price",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "price",
+          "label": "Kind of reference"
+        },
+        "ref": {
+          "label": "Entity identifier",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "The sales price as written; @ref is the monetary amount.",
+      "semantics": {
+        "category": "entity",
+        "identity": "ref",
+        "order": 9
+      }
+    },
+    {
+      "id": "currency",
+      "annotation_type": "currency",
+      "label": "Currency",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "currency",
+          "label": "Kind of reference"
+        },
+        "ref": {
+          "label": "Entity identifier",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "The currency as written; @ref is the currency entity.",
+      "semantics": {
+        "category": "entity",
+        "identity": "ref",
+        "order": 10
+      }
+    },
+    {
+      "id": "death",
+      "annotation_type": "death",
+      "label": "Death",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "death",
+          "label": "Kind of reference"
+        },
+        "ref": {
+          "label": "Entity identifier",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A passage stating or implying a death; @ref is the death event.",
+      "semantics": {
+        "category": "entity",
+        "identity": "ref",
+        "order": 11
+      }
+    },
+    {
+      "id": "seller",
+      "annotation_type": "seller",
+      "label": "Seller (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "seller",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links the sale (@ref) to the person who sells (the linked name).",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "sale"
+        ],
+        "objects": [
+          "person"
+        ],
+        "order": 11
+      }
+    },
+    {
+      "id": "buyers",
+      "annotation_type": "buyers",
+      "label": "Buyers (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "buyers",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links the sale (@ref) to the persons who buy.",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "sale"
+        ],
+        "objects": [
+          "person"
+        ],
+        "order": 12
+      }
+    },
+    {
+      "id": "witnesses",
+      "annotation_type": "witnesses",
+      "label": "Witnesses (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "witnesses",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links the sale (@ref) to the persons named as witnesses, who take part in it.",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "sale",
+          "compensation"
+        ],
+        "objects": [
+          "person"
+        ],
+        "order": 13
+      }
+    },
+    {
+      "id": "sales-price",
+      "annotation_type": "sales-price",
+      "label": "Sales price (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "sales-price",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links the sale (@ref) to its price (the linked price annotation).",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "sale"
+        ],
+        "objects": [
+          "price"
+        ],
+        "order": 14
+      }
+    },
+    {
+      "id": "dated",
+      "annotation_type": "dated",
+      "label": "Dated (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "dated",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links the sale (@ref) to the time-span of its dating clause (the linked date).",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "sale",
+          "compensation"
+        ],
+        "objects": [
+          "date"
+        ],
+        "order": 15
+      }
+    },
+    {
+      "id": "transferred",
+      "annotation_type": "transferred",
+      "label": "Transferred object (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "transferred",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links the sale (@ref) to what it transfers (the linked site annotation).",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "sale",
+          "compensation"
+        ],
+        "objects": [
+          "site"
+        ],
+        "order": 16
+      }
+    },
+    {
+      "id": "site",
+      "annotation_type": "site",
+      "label": "Transferred property (site)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "site",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Entity identifier",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Located at (places)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "The property transferred by the sale (@ref), described in this passage; links to the places where it lies.",
+      "semantics": {
+        "category": "entity",
+        "identity": "ref",
+        "order": 8,
+        "link": {
+          "attribute": "corresp",
+          "label": "Located at",
+          "objects": [
+            "place"
+          ]
+        }
+      }
+    },
+    {
+      "id": "residence",
+      "annotation_type": "residence",
+      "label": "Residence (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "residence",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links a person (@ref) to the place where they live.",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "person"
+        ],
+        "objects": [
+          "place"
+        ],
+        "order": 1
+      }
+    },
+    {
+      "id": "has-occupation",
+      "annotation_type": "has-occupation",
+      "label": "Has occupation (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "has-occupation",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links a person (@ref) to their occupation.",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "person"
+        ],
+        "objects": [
+          "occupation"
+        ],
+        "order": 2
+      }
+    },
+    {
+      "id": "holds-office",
+      "annotation_type": "holds-office",
+      "label": "Holds office (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "holds-office",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links a person (@ref) to the office or dignity they hold.",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "person"
+        ],
+        "objects": [
+          "office"
+        ],
+        "order": 3
+      }
+    },
+    {
+      "id": "jurisdiction",
+      "annotation_type": "jurisdiction",
+      "label": "Jurisdiction (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "jurisdiction",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links an office (@ref) to the place where it applies.",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "office"
+        ],
+        "objects": [
+          "place"
+        ],
+        "order": 4
+      }
+    },
+    {
+      "id": "spouse",
+      "annotation_type": "spouse",
+      "label": "Spouse (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "spouse",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links a person (@ref) to their spouse; the mapping states it in both directions.",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "person"
+        ],
+        "objects": [
+          "person"
+        ],
+        "order": 5
+      }
+    },
+    {
+      "id": "father",
+      "annotation_type": "father",
+      "label": "Father (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "father",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links a person (@ref) to their father; the mapping also states the father's child.",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "person"
+        ],
+        "objects": [
+          "person"
+        ],
+        "order": 6
+      }
+    },
+    {
+      "id": "mother",
+      "annotation_type": "mother",
+      "label": "Mother (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "mother",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links a person (@ref) to their mother; the mapping also states the mother's child.",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "person"
+        ],
+        "objects": [
+          "person"
+        ],
+        "order": 7
+      }
+    },
+    {
+      "id": "died",
+      "annotation_type": "died",
+      "label": "Died (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "died",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links a person (@ref) to their death event.",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "person"
+        ],
+        "objects": [
+          "death"
+        ],
+        "order": 9
+      }
+    },
+    {
+      "id": "death-before",
+      "annotation_type": "death-before",
+      "label": "Death before (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "death-before",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links a death (@ref) to an event that started after it.",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "death"
+        ],
+        "objects": [
+          "sale",
+          "compensation"
+        ],
+        "order": 10
+      }
+    },
+    {
+      "id": "has-currency",
+      "annotation_type": "has-currency",
+      "label": "Has currency (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "has-currency",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links a monetary amount (@ref) to its currency.",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "price"
+        ],
+        "objects": [
+          "currency"
+        ],
+        "order": 17
+      }
+    },
+    {
+      "id": "compensation",
+      "annotation_type": "compensation",
+      "label": "Compensation (event)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "compensation",
+          "label": "Kind of reference"
+        },
+        "ref": {
+          "label": "Entity identifier",
+          "description": "IRI of the entity this passage refers to (TEI @ref, e.g. \"#D77P224\"). Mentions with the same @ref denote the same RDF resource."
+        }
+      },
+      "description": "A passage expressing the compensatory acquisition; @ref is the acquisition event. Several passages may refer to the same event.",
+      "semantics": {
+        "category": "entity",
+        "identity": "ref",
+        "order": 7
+      }
+    },
+    {
+      "id": "transferor",
+      "annotation_type": "transferor",
+      "label": "Transferor (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "transferor",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links the acquisition (@ref) to the person who transfers title (the linked name).",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "compensation"
+        ],
+        "objects": [
+          "person"
+        ],
+        "order": 18
+      }
+    },
+    {
+      "id": "acquirer",
+      "annotation_type": "acquirer",
+      "label": "Acquirer (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "acquirer",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links the acquisition (@ref) to the persons who acquire title (the linked names).",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "compensation"
+        ],
+        "objects": [
+          "person"
+        ],
+        "order": 19
+      }
+    },
+    {
+      "id": "employer",
+      "annotation_type": "employer",
+      "label": "Employer (relation)",
+      "element": "rs",
+      "construction": "inline-span",
+      "attributes": {
+        "type": {
+          "fixed": "employer",
+          "label": "Kind of relation"
+        },
+        "ref": {
+          "label": "Subject (entity)",
+          "description": "IRI of the resource the relation starts from (TEI @ref)."
+        },
+        "corresp": {
+          "label": "Object (target entity)",
+          "description": "The annotations of the related resources (TEI @corresp). Choose them in the list; the RDF predicate comes from the mapping."
+        }
+      },
+      "description": "Links a person (@ref) to the person who employs them (the linked name).",
+      "semantics": {
+        "category": "relation",
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "person"
+        ],
+        "objects": [
+          "person"
+        ],
+        "order": 8
+      }
+    }
+  ]
+}

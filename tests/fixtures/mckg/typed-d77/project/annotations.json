@@ -1,0 +1,1180 @@
+{
+  "annotations": [
+    {
+      "id": "ann-d77-001",
+      "target": {
+        "block_id": "b1",
+        "start": 56,
+        "end": 71
+      },
+      "text": "Mayor Ferrándiz",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P224"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-002",
+      "target": {
+        "block_id": "b1",
+        "start": 56,
+        "end": 61
+      },
+      "text": "Mayor",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P224"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-003",
+      "target": {
+        "block_id": "b1",
+        "start": 62,
+        "end": 71
+      },
+      "text": "Ferrándiz",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P224"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-004",
+      "target": {
+        "block_id": "b1",
+        "start": 119,
+        "end": 130
+      },
+      "text": "Iohan Pérez",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P538"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-005",
+      "target": {
+        "block_id": "b1",
+        "start": 119,
+        "end": 124
+      },
+      "text": "Iohan",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P538"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-006",
+      "target": {
+        "block_id": "b1",
+        "start": 125,
+        "end": 130
+      },
+      "text": "Pérez",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P538"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-007",
+      "target": {
+        "block_id": "b1",
+        "start": 136,
+        "end": 151
+      },
+      "text": "Mayor Ferrándiz",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P223"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-008",
+      "target": {
+        "block_id": "b1",
+        "start": 136,
+        "end": 141
+      },
+      "text": "Mayor",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P223"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-009",
+      "target": {
+        "block_id": "b1",
+        "start": 142,
+        "end": 151
+      },
+      "text": "Ferrándiz",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P223"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-010",
+      "target": {
+        "block_id": "b1",
+        "start": 184,
+        "end": 201
+      },
+      "text": "Alfonso Ferrándiz",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P154"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-011",
+      "target": {
+        "block_id": "b1",
+        "start": 184,
+        "end": 191
+      },
+      "text": "Alfonso",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P154"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-012",
+      "target": {
+        "block_id": "b1",
+        "start": 192,
+        "end": 201
+      },
+      "text": "Ferrándiz",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P154"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-013",
+      "target": {
+        "block_id": "b1",
+        "start": 229,
+        "end": 242
+      },
+      "text": "María Álvariz",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P103"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-014",
+      "target": {
+        "block_id": "b1",
+        "start": 229,
+        "end": 234
+      },
+      "text": "María",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P103"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-015",
+      "target": {
+        "block_id": "b1",
+        "start": 235,
+        "end": 242
+      },
+      "text": "Álvariz",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P103"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-016",
+      "target": {
+        "block_id": "b1",
+        "start": 440,
+        "end": 470
+      },
+      "text": "Diego Álvariz de y de Borondes",
+      "type": "person",
+      "properties": {
+        "ref": "#D77PB1"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-017",
+      "target": {
+        "block_id": "b1",
+        "start": 440,
+        "end": 445
+      },
+      "text": "Diego",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77PB1"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-018",
+      "target": {
+        "block_id": "b1",
+        "start": 446,
+        "end": 470
+      },
+      "text": "Álvariz de y de Borondes",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77PB1"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-019",
+      "target": {
+        "block_id": "b1",
+        "start": 543,
+        "end": 565
+      },
+      "text": "Pero Nieto de la Pobla",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P437"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-020",
+      "target": {
+        "block_id": "b1",
+        "start": 543,
+        "end": 547
+      },
+      "text": "Pero",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P437"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-021",
+      "target": {
+        "block_id": "b1",
+        "start": 548,
+        "end": 565
+      },
+      "text": "Nieto de la Pobla",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P437"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-022",
+      "target": {
+        "block_id": "b1",
+        "start": 598,
+        "end": 618
+      },
+      "text": "Pero Álvariz de Vega",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P112"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-023",
+      "target": {
+        "block_id": "b1",
+        "start": 598,
+        "end": 602
+      },
+      "text": "Pero",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P112"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-024",
+      "target": {
+        "block_id": "b1",
+        "start": 603,
+        "end": 618
+      },
+      "text": "Álvariz de Vega",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P112"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-025",
+      "target": {
+        "block_id": "b1",
+        "start": 876,
+        "end": 904
+      },
+      "text": "Pero Suáriz de y de Borondes",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P728"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-026",
+      "target": {
+        "block_id": "b1",
+        "start": 876,
+        "end": 880
+      },
+      "text": "Pero",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P728"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-027",
+      "target": {
+        "block_id": "b1",
+        "start": 881,
+        "end": 904
+      },
+      "text": "Suáriz de y de Borondes",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P728"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-028",
+      "target": {
+        "block_id": "b1",
+        "start": 938,
+        "end": 967
+      },
+      "text": "Garçía Pérez de y de Borondes",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P522"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-029",
+      "target": {
+        "block_id": "b1",
+        "start": 938,
+        "end": 944
+      },
+      "text": "Garçía",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P522"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-030",
+      "target": {
+        "block_id": "b1",
+        "start": 945,
+        "end": 967
+      },
+      "text": "Pérez de y de Borondes",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P522"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-031",
+      "target": {
+        "block_id": "b1",
+        "start": 1070,
+        "end": 1101
+      },
+      "text": "Alfonso Peláiz de y de Borondes",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P445"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-032",
+      "target": {
+        "block_id": "b1",
+        "start": 1070,
+        "end": 1077
+      },
+      "text": "Alfonso",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P445"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-033",
+      "target": {
+        "block_id": "b1",
+        "start": 1078,
+        "end": 1101
+      },
+      "text": "Peláiz de y de Borondes",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P445"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-034",
+      "target": {
+        "block_id": "b1",
+        "start": 1638,
+        "end": 1665
+      },
+      "text": "Gonçalo Rodríguiz de Berzió",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P635"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-035",
+      "target": {
+        "block_id": "b1",
+        "start": 1638,
+        "end": 1645
+      },
+      "text": "Gonçalo",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P635"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-036",
+      "target": {
+        "block_id": "b1",
+        "start": 1646,
+        "end": 1665
+      },
+      "text": "Rodríguiz de Berzió",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P635"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-037",
+      "target": {
+        "block_id": "b1",
+        "start": 1839,
+        "end": 1850
+      },
+      "text": "don Alfonso",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P1"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-038",
+      "target": {
+        "block_id": "b1",
+        "start": 1843,
+        "end": 1850
+      },
+      "text": "Alfonso",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P1"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-039",
+      "target": {
+        "block_id": "b1",
+        "start": 2768,
+        "end": 2777
+      },
+      "text": "Roy Pérez",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P592"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-040",
+      "target": {
+        "block_id": "b1",
+        "start": 2768,
+        "end": 2771
+      },
+      "text": "Roy",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P592"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-041",
+      "target": {
+        "block_id": "b1",
+        "start": 2772,
+        "end": 2777
+      },
+      "text": "Pérez",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P592"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-042",
+      "target": {
+        "block_id": "b1",
+        "start": 2789,
+        "end": 2803
+      },
+      "text": "Pero Ferrándiz",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P243"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-043",
+      "target": {
+        "block_id": "b1",
+        "start": 2789,
+        "end": 2793
+      },
+      "text": "Pero",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P243"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-044",
+      "target": {
+        "block_id": "b1",
+        "start": 2794,
+        "end": 2803
+      },
+      "text": "Ferrándiz",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P243"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-045",
+      "target": {
+        "block_id": "b1",
+        "start": 2826,
+        "end": 2835
+      },
+      "text": "Roy Pérez",
+      "type": "person",
+      "properties": {
+        "ref": "#D77PB2"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-046",
+      "target": {
+        "block_id": "b1",
+        "start": 2826,
+        "end": 2829
+      },
+      "text": "Roy",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77PB2"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-047",
+      "target": {
+        "block_id": "b1",
+        "start": 2830,
+        "end": 2835
+      },
+      "text": "Pérez",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77PB2"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-048",
+      "target": {
+        "block_id": "b1",
+        "start": 2846,
+        "end": 2865
+      },
+      "text": "Roy Pérez del Rosal",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P595"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-049",
+      "target": {
+        "block_id": "b1",
+        "start": 2846,
+        "end": 2849
+      },
+      "text": "Roy",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P595"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-050",
+      "target": {
+        "block_id": "b1",
+        "start": 2850,
+        "end": 2865
+      },
+      "text": "Pérez del Rosal",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P595"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-051",
+      "target": {
+        "block_id": "b1",
+        "start": 2893,
+        "end": 2915
+      },
+      "text": "Gonçalo Prieto de Lena",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P609"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-052",
+      "target": {
+        "block_id": "b1",
+        "start": 2893,
+        "end": 2900
+      },
+      "text": "Gonçalo",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P609"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-053",
+      "target": {
+        "block_id": "b1",
+        "start": 2901,
+        "end": 2915
+      },
+      "text": "Prieto de Lena",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P609"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-054",
+      "target": {
+        "block_id": "b1",
+        "start": 2929,
+        "end": 2940
+      },
+      "text": "Iohan Pérez",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P544"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-055",
+      "target": {
+        "block_id": "b1",
+        "start": 2929,
+        "end": 2934
+      },
+      "text": "Iohan",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D77P544"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d77-056",
+      "target": {
+        "block_id": "b1",
+        "start": 2935,
+        "end": 2940
+      },
+      "text": "Pérez",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D77P544"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d77-057",
+      "target": {
+        "block_id": "b1",
+        "start": 1612,
+        "end": 1632
+      },
+      "text": "Pero Álvariz de Vega",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P112"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-058",
+      "target": {
+        "block_id": "b1",
+        "start": 1527,
+        "end": 1538
+      },
+      "text": "Pero Suáriz",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P728"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-059",
+      "target": {
+        "block_id": "b1",
+        "start": 1466,
+        "end": 1480
+      },
+      "text": "Alfonso Peláiz",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P445"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-060",
+      "target": {
+        "block_id": "b1",
+        "start": 2867,
+        "end": 2891
+      },
+      "text": "Garçía Pérez de Borondes",
+      "type": "person",
+      "properties": {
+        "ref": "#D77P522"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d77-061",
+      "target": {
+        "block_id": "b1",
+        "start": 84,
+        "end": 92
+      },
+      "text": "Borondes",
+      "type": "place",
+      "properties": {
+        "ref": "#Borondes"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "ann-d77-062",
+      "target": {
+        "block_id": "b1",
+        "start": 322,
+        "end": 330
+      },
+      "text": "Borondes",
+      "type": "place",
+      "properties": {
+        "ref": "#Borondes"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "ann-d77-063",
+      "target": {
+        "block_id": "b1",
+        "start": 744,
+        "end": 752
+      },
+      "text": "Borondes",
+      "type": "place",
+      "properties": {
+        "ref": "#Borondes"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "ann-d77-064",
+      "target": {
+        "block_id": "b1",
+        "start": 1364,
+        "end": 1372
+      },
+      "text": "Borondes",
+      "type": "place",
+      "properties": {
+        "ref": "#Borondes"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "ann-d77-065",
+      "target": {
+        "block_id": "b1",
+        "start": 257,
+        "end": 273
+      },
+      "text": "Oviedo al Portal",
+      "type": "place",
+      "properties": {
+        "ref": "#Oviedo_Portal"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "ann-d77-066",
+      "target": {
+        "block_id": "b1",
+        "start": 378,
+        "end": 388
+      },
+      "text": "el Cantero",
+      "type": "place",
+      "properties": {
+        "ref": "#El_Cantero"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "ann-d77-067",
+      "target": {
+        "block_id": "b1",
+        "start": 807,
+        "end": 814
+      },
+      "text": "el Cono",
+      "type": "place",
+      "properties": {
+        "ref": "#El_Cono"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "ann-d77-068",
+      "target": {
+        "block_id": "b1",
+        "start": 1207,
+        "end": 1213
+      },
+      "text": "Nozedo",
+      "type": "place",
+      "properties": {
+        "ref": "#El_Nozedo"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "ann-d77-070",
+      "target": {
+        "block_id": "b1",
+        "start": 2942,
+        "end": 2975
+      },
+      "text": "notario público del rey en Oviedo",
+      "type": "office",
+      "properties": {
+        "ref": "#D77Oc2"
+      },
+      "profile_rule_id": "office"
+    },
+    {
+      "id": "ann-d77-069",
+      "target": {
+        "block_id": "b1",
+        "start": 2969,
+        "end": 2975
+      },
+      "text": "Oviedo",
+      "type": "place",
+      "properties": {
+        "ref": "#Oviedo"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "ann-d77-071",
+      "target": {
+        "block_id": "b1",
+        "start": 203,
+        "end": 207
+      },
+      "text": "oriz",
+      "type": "occupation",
+      "properties": {
+        "ref": "#D77Oc1"
+      },
+      "profile_rule_id": "occupation"
+    },
+    {
+      "id": "ann-d77-072",
+      "target": {
+        "block_id": "b1",
+        "start": 2779,
+        "end": 2787
+      },
+      "text": "mercador",
+      "type": "occupation",
+      "properties": {
+        "ref": "#D77Oc3"
+      },
+      "profile_rule_id": "occupation"
+    },
+    {
+      "id": "ann-d77-073",
+      "target": {
+        "block_id": "b1",
+        "start": 1835,
+        "end": 1838
+      },
+      "text": "rey",
+      "type": "office",
+      "properties": {
+        "ref": "#D77Oc1b"
+      },
+      "profile_rule_id": "office"
+    },
+    {
+      "id": "ann-d77-074",
+      "target": {
+        "block_id": "b1",
+        "start": 2811,
+        "end": 2824
+      },
+      "text": "Pero de Vallo",
+      "type": "nickname",
+      "properties": {
+        "ref": "#D77P243"
+      },
+      "profile_rule_id": "nickname"
+    },
+    {
+      "id": "ann-d77-075",
+      "target": {
+        "block_id": "b1",
+        "start": 153,
+        "end": 169
+      },
+      "text": "que Dios perdone",
+      "type": "death",
+      "properties": {
+        "ref": "#D77Death_1"
+      },
+      "profile_rule_id": "death"
+    },
+    {
+      "id": "ann-d77-076",
+      "target": {
+        "block_id": "b1",
+        "start": 171,
+        "end": 177
+      },
+      "text": "viendo",
+      "type": "sale",
+      "properties": {
+        "ref": "#D77"
+      },
+      "profile_rule_id": "sale"
+    },
+    {
+      "id": "ann-d77-077",
+      "target": {
+        "block_id": "b1",
+        "start": 171,
+        "end": 177
+      },
+      "text": "viendo",
+      "type": "transaction-type",
+      "properties": {
+        "ref": "#Sale"
+      },
+      "profile_rule_id": "transaction-type"
+    },
+    {
+      "id": "ann-d77-078",
+      "target": {
+        "block_id": "b1",
+        "start": 689,
+        "end": 695
+      },
+      "text": "viendo",
+      "type": "sale",
+      "properties": {
+        "ref": "#D77"
+      },
+      "profile_rule_id": "sale"
+    },
+    {
+      "id": "ann-d77-079",
+      "target": {
+        "block_id": "b1",
+        "start": 1172,
+        "end": 1178
+      },
+      "text": "viendo",
+      "type": "sale",
+      "properties": {
+        "ref": "#D77"
+      },
+      "profile_rule_id": "sale"
+    },
+    {
+      "id": "ann-d77-080",
+      "target": {
+        "block_id": "b1",
+        "start": 1691,
+        "end": 1697
+      },
+      "text": "viendo",
+      "type": "sale",
+      "properties": {
+        "ref": "#D77"
+      },
+      "profile_rule_id": "sale"
+    },
+    {
+      "id": "ann-d77-082",
+      "target": {
+        "block_id": "b1",
+        "start": 1788,
+        "end": 1814
+      },
+      "text": "quaraenta e tres maravedís",
+      "type": "price",
+      "properties": {
+        "ref": "#D77payment"
+      },
+      "profile_rule_id": "price"
+    },
+    {
+      "id": "ann-d77-081",
+      "target": {
+        "block_id": "b1",
+        "start": 1805,
+        "end": 1814
+      },
+      "text": "maravedís",
+      "type": "currency",
+      "properties": {
+        "ref": "#Maravedi"
+      },
+      "profile_rule_id": "currency"
+    },
+    {
+      "id": "ann-d77-083",
+      "target": {
+        "block_id": "b1",
+        "start": 2758,
+        "end": 2766
+      },
+      "text": "Testigos",
+      "type": "participant-role",
+      "properties": {
+        "ref": "#Witness"
+      },
+      "profile_rule_id": "participant-role"
+    },
+    {
+      "id": "ann-d77-084",
+      "target": {
+        "block_id": "b1",
+        "start": 2681,
+        "end": 2756
+      },
+      "text": "cartorçe días de dezembre, era de mille e trezientos e ochaenta e hun annos",
+      "type": "date",
+      "properties": {
+        "when": "1343-12-14"
+      },
+      "profile_rule_id": "date"
+    }
+  ]
+}

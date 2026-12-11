@@ -1,0 +1,85 @@
+# Expected RDF of the synthetic prosopography example, written by hand from the text
+# and the RDF rules of the MCKG configuration (docs/mckg-resources.md), not produced by
+# the application. The generated RDF must be isomorphic to this graph.
+# SYNTHETIC EXAMPLE: the persons, places and relations are invented.
+
+@prefix : <http://example.org/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix wdt: <http://medievalcharterskg.wikibase.cloud/prop/direct/> .
+
+# "el rey don Fernando el quarto": title, given name and regnal ordinal as written.
+:SynP1 a crm:E21_Person ;
+    wdt:P67 "don" ;
+    :givenName "Fernando" ;
+    :regnalOrdinal "quarto" ;
+    :position_held :SynOf2 .
+
+:SynOf2 a :PublicOffice ;
+    crm:P1_is_identified_by "rey" .
+
+# "Martín Pérez, dicho el Royo, ferrero en Toro, morador en Villanueva,
+#  fijo de Pero Martínez e de María Gómez"; "Sancha Pérez, su hermana";
+#  "Gonçalo Pérez, nuestro sobrino".
+:SynP2 a crm:E21_Person ;
+    :givenName "Martín" ;
+    :familyName "Pérez" ;
+    :nickname "el Royo" ;
+    :occupation :SynOc1 ;
+    wdt:P53 :Toro ;
+    :residence :Villanueva ;
+    :father :SynP3 ;
+    :mother :SynP4 ;
+    wdt:P60 :SynP5 ;
+    wdt:P61 :SynP7 .
+
+:SynOc1 a :Occupation ;
+    crm:P1_is_identified_by "ferrero" .
+
+:SynP3 a crm:E21_Person ;
+    :givenName "Pero" ;
+    :familyName "Martínez" .
+
+:SynP4 a crm:E21_Person ;
+    :givenName "María" ;
+    :familyName "Gómez" .
+
+# "es fijo de Sancha Pérez": stated from the parent; no inverse is generated.
+:SynP5 a crm:E21_Person ;
+    :givenName "Sancha" ;
+    :familyName "Pérez" ;
+    :child :SynP7 .
+
+# "Elvira Fernández, muger del dicho Martín Pérez": one direction only.
+:SynP6 a crm:E21_Person ;
+    :givenName "Elvira" ;
+    :familyName "Fernández" ;
+    :spouse :SynP2 .
+
+:SynP7 a crm:E21_Person ;
+    :givenName "Gonçalo" ;
+    :familyName "Pérez" .
+
+# "Johan Alfonso, alcalde del rey en Toro"
+:SynP8 a crm:E21_Person ;
+    :givenName "Johan" ;
+    :familyName "Alfonso" ;
+    :position_held :SynOf1 .
+
+:SynOf1 a :PublicOffice ;
+    crm:P1_is_identified_by "alcalde del rey en Toro" ;
+    :applies_to_jurisdiction :Toro .
+
+# "Diego Martínez, escrivano"
+:SynP9 a crm:E21_Person ;
+    :givenName "Diego" ;
+    :familyName "Martínez" ;
+    :occupation :SynOc2 .
+
+:SynOc2 a :Occupation ;
+    crm:P1_is_identified_by "escrivano" .
+
+:Toro a crm:E53_Place ;
+    crm:P1_is_identified_by "Toro" .
+
+:Villanueva a crm:E53_Place ;
+    crm:P1_is_identified_by "Villanueva" .

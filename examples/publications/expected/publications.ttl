@@ -1,0 +1,21 @@
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://publications.example/publication-2> a schema:ScholarlyArticle ;
+    schema:author <https://publications.example/researcher-1> ;
+    schema:citation <https://publications.example/publication-1> ;
+    schema:datePublished "2023"^^xsd:gYear ;
+    schema:headline "Charters as data" .
+
+<https://publications.example/institution-1> a schema:Organization ;
+    schema:name "University of Valladolid" .
+
+<https://publications.example/publication-1> a schema:ScholarlyArticle ;
+    schema:author <https://publications.example/researcher-1> ;
+    schema:datePublished "2021"^^xsd:gYear ;
+    schema:headline "Linked charters" .
+
+<https://publications.example/researcher-1> a schema:Person ;
+    schema:affiliation <https://publications.example/institution-1> ;
+    schema:name "Ada Fernández" .
+

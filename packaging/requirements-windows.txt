@@ -1,0 +1,24 @@
+# Pinned build environment for the Windows distribution (Python 3.12, 64-bit).
+# Install with: python -m pip install -r packaging/requirements-windows.txt
+# then: python -m pip install --no-deps .
+altgraph==0.17.5
+html5rdf==1.2.1
+lxml==6.1.3
+owlrl==7.6.2
+packaging==26.3
+pefile==2024.8.26
+prettytable==3.18.0
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.9
+pyparsing==3.3.3
+pyshacl==0.40.2
+PySide6==6.12.0
+PySide6_Addons==6.12.0
+PySide6_Essentials==6.12.0
+PySide6_Pdf==6.12.0.140
+PySide6_WebEngine==6.12.0.140
+pywin32-ctypes==0.2.3
+rdflib==7.6.0
+setuptools==84.2.1
+shiboken6==6.12.0
+wcwidth==0.9.4

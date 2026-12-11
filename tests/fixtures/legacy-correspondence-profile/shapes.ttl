@@ -1,0 +1,31 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix schema: <https://schema.org/> .
+@prefix ex: <https://example.org/shapes#> .
+
+# Every person or place mentioned in the letter is identified by an IRI and
+# carries exactly one name taken from the text. No correspondence roles
+# (sender, addressee, author) are required or inferred.
+
+ex:MentionedPersonShape
+    a sh:NodeShape ;
+    sh:targetClass schema:Person ;
+    sh:nodeKind sh:IRI ;
+    sh:property [
+        sh:path schema:name ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:message "A mentioned person needs exactly one name from the text."
+    ] .
+
+ex:MentionedPlaceShape
+    a sh:NodeShape ;
+    sh:targetClass schema:Place ;
+    sh:nodeKind sh:IRI ;
+    sh:property [
+        sh:path schema:name ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:message "A mentioned place needs exactly one name from the text."
+    ] .

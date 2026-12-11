@@ -1,0 +1,659 @@
+# SHACL constraints for the MCKG source RDF (strict mode).
+#
+# The source RDF of a charter is the Turtle written before its ingestion into the MCKG
+# Wikibase: CIDOC CRM classes and properties, local terms under http://example.org/ and
+# a few MCKG Wikibase properties (wdt:). The shapes are adapted from the MCKG ShEx
+# schemas E1-E18; every property shape names the ShEx constraint it comes from. They are
+# not an official SHACL version of the MCKG schemas and do not validate Wikibase RDF.
+#
+# References to other shapes (@<S>) are written as sh:class of the class targeted by
+# <S>. The link to the archival document (crm:P70i_is_documented_in) is not required;
+# its value is checked when stated. Only CIDOC CRM class IRIs are accepted.
+
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix ex: <http://example.org/> .
+@prefix mckgsh: <http://example.org/mckg/shapes/> .
+
+mckgsh: a owl:Ontology ;
+    rdfs:label "MCKG source-RDF shapes (strict mode)" ;
+    rdfs:comment "SHACL constraints for the source RDF of MCKG charters, adapted from the MCKG ShEx schemas and data model. Not an official SHACL version of the MCKG schemas. Mode: strict." ;
+    dcterms:source <https://doi.org/10.1177/22104968261499445> .
+
+mckgsh:Person a sh:NodeShape ;
+    rdfs:label "<Person> (MCKG E1.shex)" ;
+    sh:targetClass crm:E21_Person ;
+    sh:property mckgsh:Person-P3,
+        mckgsh:Person-P49,
+        mckgsh:Person-P50,
+        mckgsh:Person-P52,
+        mckgsh:Person-P55,
+        mckgsh:Person-P56,
+        mckgsh:Person-P59,
+        mckgsh:Person-P57,
+        mckgsh:Person-P65,
+        mckgsh:Person-P35,
+        mckgsh:Person-P58,
+        mckgsh:Person-P51,
+        mckgsh:Person-P66,
+        mckgsh:Person-P28 .
+
+mckgsh:Person-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue crm:E21_Person ;
+    rdfs:comment "E1.shex:7 wdt:P3 [wd:Q16] ;" .
+
+mckgsh:Person-P49 a sh:PropertyShape ;
+    sh:path ex:givenName ;
+    sh:maxCount 1 ;
+    sh:name "Given name" ;
+    rdfs:comment "E1.shex:10 wdt:P49 @<GivenName> ?; -- value expression not translated" .
+
+mckgsh:Person-P50 a sh:PropertyShape ;
+    sh:path ex:familyName ;
+    sh:maxCount 1 ;
+    sh:name "Family name" ;
+    rdfs:comment "E1.shex:11 wdt:P50 @<FamilyName> ?; -- value expression not translated" .
+
+mckgsh:Person-P52 a sh:PropertyShape ;
+    sh:path ex:occupation ;
+    sh:class ex:Occupation ;
+    sh:name "Occupation" ;
+    rdfs:comment "E1.shex:12 wdt:P52 @<Occupation> *;" .
+
+mckgsh:Person-P55 a sh:PropertyShape ;
+    sh:path ex:residence ;
+    sh:maxCount 1 ;
+    sh:class crm:E53_Place ;
+    sh:name "Residence" ;
+    rdfs:comment "E1.shex:13 wdt:P55 @<Place> ?;" .
+
+mckgsh:Person-P56 a sh:PropertyShape ;
+    sh:path ex:spouse ;
+    sh:maxCount 1 ;
+    sh:class crm:E21_Person ;
+    sh:name "Spouse" ;
+    rdfs:comment "E1.shex:14 wdt:P56 @<Person> ?;" .
+
+mckgsh:Person-P59 a sh:PropertyShape ;
+    sh:path ex:child ;
+    sh:class crm:E21_Person ;
+    sh:name "Child" ;
+    rdfs:comment "E1.shex:15 wdt:P59 @<Person> *;" .
+
+mckgsh:Person-P57 a sh:PropertyShape ;
+    sh:path ex:father ;
+    sh:maxCount 1 ;
+    sh:class crm:E21_Person ;
+    sh:name "Father" ;
+    rdfs:comment "E1.shex:16 wdt:P57 @<Person> ?;" .
+
+mckgsh:Person-P65 a sh:PropertyShape ;
+    sh:path ex:position_held ;
+    sh:class ex:PublicOffice ;
+    sh:name "Position held" ;
+    rdfs:comment "E1.shex:17 wdt:P65 @<PublicOffice> *;" .
+
+mckgsh:Person-P35 a sh:PropertyShape ;
+    sh:path crm:P100_died_in ;
+    sh:maxCount 1 ;
+    sh:class crm:E69_Death ;
+    sh:name "Died in" ;
+    rdfs:comment "E1.shex:18 wdt:P35 @<Death> ?;" .
+
+mckgsh:Person-P58 a sh:PropertyShape ;
+    sh:path ex:mother ;
+    sh:maxCount 1 ;
+    sh:class crm:E21_Person ;
+    sh:name "Mother" ;
+    rdfs:comment "E1.shex:19 wdt:P58 @<Person> ?;" .
+
+mckgsh:Person-P51 a sh:PropertyShape ;
+    sh:path ex:nickname ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:string ;
+    sh:name "Nickname" ;
+    rdfs:comment "E1.shex:22 wdt:P51 xsd:string ?;" .
+
+mckgsh:Person-P66 a sh:PropertyShape ;
+    sh:path ex:regnalOrdinal ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:string ;
+    sh:name "Regnal ordinal" ;
+    rdfs:comment "E1.shex:26 wdt:P66 xsd:string ?;" .
+
+mckgsh:Person-P28 a sh:PropertyShape ;
+    sh:path crm:P70i_is_documented_in ;
+    sh:class crm:E31_Document ;
+    sh:name "Is documented in" ;
+    rdfs:comment "E1.shex:27 wdt:P28 @<Document> +; -- not required; the value is checked when stated" .
+
+mckgsh:Death a sh:NodeShape ;
+    rdfs:label "<Death> (MCKG E2.shex)" ;
+    sh:targetClass crm:E69_Death ;
+    sh:property mckgsh:Death-P3,
+        mckgsh:Death-P46 .
+
+mckgsh:Death-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue crm:E69_Death ;
+    rdfs:comment "E2.shex:7 wdt:P3 [wd:Q35] ;" .
+
+mckgsh:Death-P46 a sh:PropertyShape ;
+    sh:path crm:P183_ends_before_the_start_of ;
+    sh:maxCount 1 ;
+    sh:or ( [ sh:class crm:E7_Activity ] [ sh:class crm:E8_Acquisition ] [ sh:class crm:E96_Purchase ] [ sh:class crm:E12_Production ] ) ;
+    sh:name "Ends before the start of" ;
+    rdfs:comment "E2.shex:8 wdt:P46 @<Activity> OR @<Acquisition> OR @<Purchase> OR @<Production> ?;" .
+
+mckgsh:Occupation a sh:NodeShape ;
+    rdfs:label "<Occupation> (MCKG E3.shex)" ;
+    sh:targetClass ex:Occupation ;
+    sh:property mckgsh:Occupation-P3,
+        mckgsh:Occupation-P69 .
+
+mckgsh:Occupation-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue ex:Occupation ;
+    rdfs:comment "E3.shex:7 wdt:P3 [wd:Q39] ;" .
+
+mckgsh:Occupation-P69 a sh:PropertyShape ;
+    sh:path crm:P1_is_identified_by ;
+    sh:minCount 1 ;
+    sh:datatype xsd:string ;
+    sh:name "Native label" ;
+    rdfs:comment "E3.shex:9 wdt:P69 xsd:string +; -- partly translated" .
+
+mckgsh:Place a sh:NodeShape ;
+    rdfs:label "<Place> (MCKG E4.shex)" ;
+    sh:targetClass crm:E53_Place ;
+    sh:property mckgsh:Place-P3,
+        mckgsh:Place-P28 .
+
+mckgsh:Place-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue crm:E53_Place ;
+    rdfs:comment "E4.shex:7 wdt:P3 [wd:Q3] ;" .
+
+mckgsh:Place-P28 a sh:PropertyShape ;
+    sh:path crm:P70i_is_documented_in ;
+    sh:class crm:E31_Document ;
+    sh:name "Is documented in" ;
+    rdfs:comment "E4.shex:10 wdt:P28 @<Document> +; -- not required; the value is checked when stated" .
+
+mckgsh:Document a sh:NodeShape ;
+    rdfs:label "<Document> (MCKG E5.shex)" ;
+    sh:targetClass crm:E31_Document ;
+    sh:property mckgsh:Document-P3,
+        mckgsh:Document-P1 .
+
+mckgsh:Document-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue crm:E31_Document ;
+    rdfs:comment "E5.shex:7 wdt:P3 [wd:Q30] ;" .
+
+mckgsh:Document-P1 a sh:PropertyShape ;
+    sh:path crm:P1_is_identified_by ;
+    sh:minCount 1 ;
+    sh:datatype xsd:string ;
+    sh:name "ID" ;
+    rdfs:comment "E5.shex:8 wdt:P1 xsd:string + ;" .
+
+mckgsh:Site a sh:NodeShape ;
+    rdfs:label "<Site> (MCKG E6.shex)" ;
+    sh:targetClass crm:E27_Site ;
+    sh:property mckgsh:Site-P3,
+        mckgsh:Site-P27 .
+
+mckgsh:Site-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue crm:E27_Site ;
+    rdfs:comment "E6.shex:7 wdt:P3 [wd:Q27] ;" .
+
+mckgsh:Site-P27 a sh:PropertyShape ;
+    sh:path crm:P53_has_former_or_current_location ;
+    sh:minCount 1 ;
+    sh:class crm:E53_Place ;
+    sh:name "Former or current location" ;
+    rdfs:comment "E6.shex:8 wdt:P27 @<Place> + ;" .
+
+mckgsh:MonetaryAmount a sh:NodeShape ;
+    rdfs:label "<MonetaryAmount> (MCKG E7.shex)" ;
+    sh:targetClass crm:E97_Monetary_Amount ;
+    sh:property mckgsh:MonetaryAmount-P3,
+        mckgsh:MonetaryAmount-P44,
+        mckgsh:MonetaryAmount-P33 .
+
+mckgsh:MonetaryAmount-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue crm:E97_Monetary_Amount ;
+    rdfs:comment "E7.shex:7 wdt:P3 [wd:Q37] ;" .
+
+mckgsh:MonetaryAmount-P44 a sh:PropertyShape ;
+    sh:path crm:P180_has_currency ;
+    sh:maxCount 1 ;
+    sh:class crm:E98_Currency ;
+    sh:name "Has currency" ;
+    rdfs:comment "E7.shex:8 wdt:P44 @<Currency> ?;" .
+
+mckgsh:MonetaryAmount-P33 a sh:PropertyShape ;
+    sh:path crm:P90_has_value ;
+    sh:maxCount 1 ;
+    sh:name "Has value" ;
+    rdfs:comment "E7.shex:9 wdt:P33 . ?;" .
+
+mckgsh:TimeSpan a sh:NodeShape ;
+    rdfs:label "<TimeSpan> (MCKG E8.shex)" ;
+    sh:targetClass crm:E52_Time-Span ;
+    sh:property mckgsh:TimeSpan-P3,
+        mckgsh:TimeSpan-P32 .
+
+mckgsh:TimeSpan-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue crm:E52_Time-Span ;
+    rdfs:comment "E8.shex:7 wdt:P3 [wd:Q2] ;" .
+
+mckgsh:TimeSpan-P32 a sh:PropertyShape ;
+    sh:path crm:P82_at_some_time_within ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:date ;
+    sh:name "At some time within" ;
+    rdfs:comment "E8.shex:8 wdt:P32 xsd:date ;" .
+
+mckgsh:PublicOffice a sh:NodeShape ;
+    rdfs:label "<PublicOffice> (MCKG E9.shex)" ;
+    sh:targetClass ex:PublicOffice ;
+    sh:property mckgsh:PublicOffice-P3,
+        mckgsh:PublicOffice-P64,
+        mckgsh:PublicOffice-P69 .
+
+mckgsh:PublicOffice-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue ex:PublicOffice ;
+    rdfs:comment "E9.shex:7 wdt:P3 [wd:Q56] ;" .
+
+mckgsh:PublicOffice-P64 a sh:PropertyShape ;
+    sh:path ex:applies_to_jurisdiction ;
+    sh:class crm:E53_Place ;
+    sh:name "Applies to jurisdiction" ;
+    rdfs:comment "E9.shex:9 wdt:P64 @<Place> *;" .
+
+mckgsh:PublicOffice-P69 a sh:PropertyShape ;
+    sh:path crm:P1_is_identified_by ;
+    sh:minCount 1 ;
+    sh:datatype xsd:string ;
+    sh:name "Native label" ;
+    rdfs:comment "E9.shex:10 wdt:P69 xsd:string +; -- partly translated" .
+
+mckgsh:Currency a sh:NodeShape ;
+    rdfs:label "<Currency> (MCKG E10.shex)" ;
+    sh:targetClass crm:E98_Currency ;
+    sh:property mckgsh:Currency-P3,
+        mckgsh:Currency-P1 .
+
+mckgsh:Currency-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue crm:E98_Currency ;
+    rdfs:comment "E10.shex:7 wdt:P3 [wd:Q38] ;" .
+
+mckgsh:Currency-P1 a sh:PropertyShape ;
+    sh:path crm:P1_is_identified_by ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:string ;
+    sh:name "ID" ;
+    rdfs:comment "E10.shex:8 wdt:P1 xsd:string ;" .
+
+mckgsh:Type a sh:NodeShape ;
+    rdfs:label "<Type> (MCKG E11.shex)" ;
+    sh:targetClass crm:E55_Type ;
+    sh:property mckgsh:Type-P3,
+        mckgsh:Type-P1 .
+
+mckgsh:Type-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue crm:E55_Type ;
+    rdfs:comment "E11.shex:7 wdt:P3 [wd:Q31] ;" .
+
+mckgsh:Type-P1 a sh:PropertyShape ;
+    sh:path crm:P1_is_identified_by ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:string ;
+    sh:name "ID" ;
+    rdfs:comment "E11.shex:8 wdt:P1 xsd:string ;" .
+
+mckgsh:Group a sh:NodeShape ;
+    rdfs:label "<Group> (MCKG E12.shex)" ;
+    sh:targetClass crm:E74_Group ;
+    sh:property mckgsh:Group-P3,
+        mckgsh:Group-P28 .
+
+mckgsh:Group-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue crm:E74_Group ;
+    rdfs:comment "E12.shex:7 wdt:P3 [wd:Q17] ;" .
+
+mckgsh:Group-P28 a sh:PropertyShape ;
+    sh:path crm:P70i_is_documented_in ;
+    sh:class crm:E31_Document ;
+    sh:name "Is documented in" ;
+    rdfs:comment "E12.shex:9 wdt:P28 @<Document> +; -- not required; the value is checked when stated" .
+
+mckgsh:Activity a sh:NodeShape ;
+    rdfs:label "<Activity> (MCKG E15.shex)" ;
+    sh:targetClass crm:E7_Activity ;
+    sh:property mckgsh:Activity-P3,
+        mckgsh:Activity-P5,
+        mckgsh:Activity-P6,
+        mckgsh:Activity-P14,
+        mckgsh:Activity-P28 .
+
+mckgsh:Activity-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue crm:E7_Activity ;
+    rdfs:comment "E15.shex:7 wdt:P3 [wd:Q8] ;" .
+
+mckgsh:Activity-P5 a sh:PropertyShape ;
+    sh:path crm:P2_has_type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class crm:E55_Type ;
+    sh:name "Has type" ;
+    rdfs:comment "E15.shex:8 wdt:P5 @<Type> ;" .
+
+mckgsh:Activity-P6 a sh:PropertyShape ;
+    sh:path crm:P4_has_time-span ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class crm:E52_Time-Span ;
+    sh:name "Has time span" ;
+    rdfs:comment "E15.shex:9 wdt:P6 @<TimeSpan> ;" .
+
+mckgsh:Activity-P14 a sh:PropertyShape ;
+    sh:path crm:P14_carried_out_by ;
+    sh:minCount 1 ;
+    sh:class crm:E21_Person ;
+    sh:name "Carried out by" ;
+    rdfs:comment "E15.shex:10 wdt:P14 @<Person> +;" .
+
+mckgsh:Activity-P28 a sh:PropertyShape ;
+    sh:path crm:P70i_is_documented_in ;
+    sh:maxCount 1 ;
+    sh:class crm:E31_Document ;
+    sh:name "Is documented in" ;
+    rdfs:comment "E15.shex:12 wdt:P28 @<Document> ; -- not required; the value is checked when stated" .
+
+mckgsh:Acquisition a sh:NodeShape ;
+    rdfs:label "<Acquisition> (MCKG E16.shex)" ;
+    sh:targetClass crm:E8_Acquisition ;
+    sh:property mckgsh:Acquisition-P3,
+        mckgsh:Acquisition-P5,
+        mckgsh:Acquisition-P6,
+        mckgsh:Acquisition-P14,
+        mckgsh:Acquisition-P17,
+        mckgsh:Acquisition-P18,
+        mckgsh:Acquisition-P19,
+        mckgsh:Acquisition-P28 .
+
+mckgsh:Acquisition-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue crm:E8_Acquisition ;
+    rdfs:comment "E16.shex:7 wdt:P3 [wd:Q9] ;" .
+
+mckgsh:Acquisition-P5 a sh:PropertyShape ;
+    sh:path crm:P2_has_type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class crm:E55_Type ;
+    sh:name "Has type" ;
+    rdfs:comment "E16.shex:8 wdt:P5 @<Type> ;" .
+
+mckgsh:Acquisition-P6 a sh:PropertyShape ;
+    sh:path crm:P4_has_time-span ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class crm:E52_Time-Span ;
+    sh:name "Has time span" ;
+    rdfs:comment "E16.shex:9 wdt:P6 @<TimeSpan> ;" .
+
+mckgsh:Acquisition-P14 a sh:PropertyShape ;
+    sh:path crm:P14_carried_out_by ;
+    sh:minCount 1 ;
+    sh:class crm:E21_Person ;
+    sh:name "Carried out by" ;
+    rdfs:comment "E16.shex:10 wdt:P14 @<Person> +;" .
+
+mckgsh:Acquisition-P17 a sh:PropertyShape ;
+    sh:path crm:P22_transferred_title_to ;
+    sh:minCount 1 ;
+    sh:class crm:E21_Person ;
+    sh:name "Transferred title to" ;
+    rdfs:comment "E16.shex:11 wdt:P17 @<Person> +;" .
+
+mckgsh:Acquisition-P18 a sh:PropertyShape ;
+    sh:path crm:P23_transferred_title_from ;
+    sh:minCount 1 ;
+    sh:class crm:E21_Person ;
+    sh:name "Transferred title from" ;
+    rdfs:comment "E16.shex:12 wdt:P18 @<Person> +;" .
+
+mckgsh:Acquisition-P19 a sh:PropertyShape ;
+    sh:path crm:P24_transferred_title_of ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class crm:E27_Site ;
+    sh:name "Transferred title of" ;
+    rdfs:comment "E16.shex:13 wdt:P19 @<Site> ;" .
+
+mckgsh:Acquisition-P28 a sh:PropertyShape ;
+    sh:path crm:P70i_is_documented_in ;
+    sh:maxCount 1 ;
+    sh:class crm:E31_Document ;
+    sh:name "Is documented in" ;
+    rdfs:comment "E16.shex:14 wdt:P28 @<Document> ; -- not required; the value is checked when stated" .
+
+mckgsh:Purchase a sh:NodeShape ;
+    rdfs:label "<Purchase> (MCKG E17.shex)" ;
+    sh:targetClass crm:E96_Purchase ;
+    sh:property mckgsh:Purchase-P3,
+        mckgsh:Purchase-P5,
+        mckgsh:Purchase-P6,
+        mckgsh:Purchase-P14,
+        mckgsh:Purchase-P17,
+        mckgsh:Purchase-P18,
+        mckgsh:Purchase-P19,
+        mckgsh:Purchase-P28,
+        mckgsh:Purchase-P43 .
+
+mckgsh:Purchase-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue crm:E96_Purchase ;
+    rdfs:comment "E17.shex:7 wdt:P3 [wd:Q14] ;" .
+
+mckgsh:Purchase-P5 a sh:PropertyShape ;
+    sh:path crm:P2_has_type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class crm:E55_Type ;
+    sh:name "Has type" ;
+    rdfs:comment "E17.shex:8 wdt:P5 @<Type> ;" .
+
+mckgsh:Purchase-P6 a sh:PropertyShape ;
+    sh:path crm:P4_has_time-span ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class crm:E52_Time-Span ;
+    sh:name "Has time span" ;
+    rdfs:comment "E17.shex:9 wdt:P6 @<TimeSpan> ;" .
+
+mckgsh:Purchase-P14 a sh:PropertyShape ;
+    sh:path crm:P14_carried_out_by ;
+    sh:minCount 1 ;
+    sh:class crm:E21_Person ;
+    sh:name "Carried out by" ;
+    rdfs:comment "E17.shex:10 wdt:P14 @<Person> +;" .
+
+mckgsh:Purchase-P17 a sh:PropertyShape ;
+    sh:path crm:P22_transferred_title_to ;
+    sh:minCount 1 ;
+    sh:class crm:E21_Person ;
+    sh:name "Transferred title to" ;
+    rdfs:comment "E17.shex:11 wdt:P17 @<Person> +;" .
+
+mckgsh:Purchase-P18 a sh:PropertyShape ;
+    sh:path crm:P23_transferred_title_from ;
+    sh:minCount 1 ;
+    sh:class crm:E21_Person ;
+    sh:name "Transferred title from" ;
+    rdfs:comment "E17.shex:12 wdt:P18 @<Person> +;" .
+
+mckgsh:Purchase-P19 a sh:PropertyShape ;
+    sh:path crm:P24_transferred_title_of ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class crm:E27_Site ;
+    sh:name "Transferred title of" ;
+    rdfs:comment "E17.shex:13 wdt:P19 @<Site> ;" .
+
+mckgsh:Purchase-P28 a sh:PropertyShape ;
+    sh:path crm:P70i_is_documented_in ;
+    sh:maxCount 1 ;
+    sh:class crm:E31_Document ;
+    sh:name "Is documented in" ;
+    rdfs:comment "E17.shex:14 wdt:P28 @<Document> ; -- not required; the value is checked when stated" .
+
+mckgsh:Purchase-P43 a sh:PropertyShape ;
+    sh:path crm:P179_had_sales_price ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class crm:E97_Monetary_Amount ;
+    sh:name "Had sales price" ;
+    rdfs:comment "E17.shex:15 wdt:P43 @<MonetaryAmount> ;" .
+
+mckgsh:Production a sh:NodeShape ;
+    rdfs:label "<Production> (MCKG E18.shex)" ;
+    sh:targetClass crm:E12_Production ;
+    sh:property mckgsh:Production-P3,
+        mckgsh:Production-P5,
+        mckgsh:Production-P6,
+        mckgsh:Production-P14,
+        mckgsh:Production-P28 .
+
+mckgsh:Production-P3 a sh:PropertyShape ;
+    sh:path rdf:type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:hasValue crm:E12_Production ;
+    rdfs:comment "E18.shex:7 wdt:P3 [wd:Q13] ;" .
+
+mckgsh:Production-P5 a sh:PropertyShape ;
+    sh:path crm:P2_has_type ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class crm:E55_Type ;
+    sh:name "Has type" ;
+    rdfs:comment "E18.shex:8 wdt:P5 @<Type> ;" .
+
+mckgsh:Production-P6 a sh:PropertyShape ;
+    sh:path crm:P4_has_time-span ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class crm:E52_Time-Span ;
+    sh:name "Has time span" ;
+    rdfs:comment "E18.shex:9 wdt:P6 @<TimeSpan> ;" .
+
+mckgsh:Production-P14 a sh:PropertyShape ;
+    sh:path crm:P14_carried_out_by ;
+    sh:minCount 1 ;
+    sh:class crm:E21_Person ;
+    sh:name "Carried out by" ;
+    rdfs:comment "E18.shex:10 wdt:P14 @<Person> +;" .
+
+mckgsh:Production-P28 a sh:PropertyShape ;
+    sh:path crm:P70i_is_documented_in ;
+    sh:maxCount 1 ;
+    sh:class crm:E31_Document ;
+    sh:name "Is documented in" ;
+    rdfs:comment "E18.shex:11 wdt:P28 @<Document> ; -- not required; the value is checked when stated" .
+
+# Additional SHACL constraints for the MCKG annotation
+# profile and RDF mapping.
+#
+# Used together with the strict MCKG source-RDF shapes.
+# Cardinalities and value types are based on the
+# corresponding MCKG ShEx schemas.
+
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix wdt: <http://medievalcharterskg.wikibase.cloud/prop/direct/> .
+@prefix mckgx: <http://example.org/mckg/shapes/extension/> .
+
+mckgx:Person a sh:NodeShape ;
+    rdfs:label "<Person> (MCKG E1.shex): additional properties" ;
+    sh:targetClass crm:E21_Person ;
+    sh:property mckgx:Person-P53, mckgx:Person-P60, mckgx:Person-P61, mckgx:Person-P67 .
+
+mckgx:Person-P53 a sh:PropertyShape ;
+    sh:path wdt:P53 ;
+    sh:maxCount 1 ;
+    sh:class crm:E53_Place ;
+    sh:name "Work location" ;
+    rdfs:comment "E1.shex wdt:P53 @<Place> ? -- MCKG Wikibase property, not crm:P53" .
+
+mckgx:Person-P60 a sh:PropertyShape ;
+    sh:path wdt:P60 ;
+    sh:class crm:E21_Person ;
+    sh:name "Sibling" ;
+    rdfs:comment "E1.shex wdt:P60 @<Person> *" .
+
+mckgx:Person-P61 a sh:PropertyShape ;
+    sh:path wdt:P61 ;
+    sh:class crm:E21_Person ;
+    sh:name "Relative" ;
+    rdfs:comment "E1.shex wdt:P61 @<Person> *" .
+
+mckgx:Person-P67 a sh:PropertyShape ;
+    sh:path wdt:P67 ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:string ;
+    sh:name "Title" ;
+    rdfs:comment "E1.shex wdt:P67 xsd:string ?" .

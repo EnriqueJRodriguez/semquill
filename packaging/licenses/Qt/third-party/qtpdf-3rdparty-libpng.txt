@@ -1,0 +1,6 @@
+libpng (Qt PDF)
+Source: https://doc.qt.io/qt-6/qtpdf-3rdparty-libpng.html
+
+The Qt documentation page for this component was not available (404).
+Qt PDF contains libpng, under the libpng licence reproduced in
+qtgui-attribution-libpng.txt.

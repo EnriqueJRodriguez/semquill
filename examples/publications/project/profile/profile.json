@@ -1,0 +1,244 @@
+{
+  "annotation_contract": 1,
+  "id": "scholarly-publications",
+  "version": "1",
+  "label": "Scholarly publications (synthetic)",
+  "description": "Synthetic profile for scholarly publications: researchers, publications and institutions; titles and years of publications; authorship, affiliation and citation. Dates are text markup.",
+  "schema": "tei_linked.rng",
+  "rules": [
+    {
+      "id": "researcher",
+      "annotation_type": "researcher",
+      "label": "Researcher",
+      "element": "persName",
+      "attributes": {
+        "ref": {
+          "required": false,
+          "label": "Entity identifier"
+        }
+      },
+      "description": "A researcher named in the text.",
+      "semantics": {
+        "category": "entity",
+        "order": 1,
+        "identity": "ref"
+      }
+    },
+    {
+      "id": "publication",
+      "annotation_type": "publication",
+      "label": "Publication",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "fixed": "publication"
+        },
+        "ref": {
+          "required": false,
+          "label": "Entity identifier"
+        }
+      },
+      "description": "A publication mentioned in the text (for example its title and year).",
+      "semantics": {
+        "category": "entity",
+        "order": 2,
+        "identity": "ref"
+      }
+    },
+    {
+      "id": "institution",
+      "annotation_type": "institution",
+      "label": "Institution",
+      "element": "orgName",
+      "attributes": {
+        "ref": {
+          "required": false,
+          "label": "Entity identifier"
+        }
+      },
+      "description": "A university or research institution.",
+      "semantics": {
+        "category": "entity",
+        "order": 3,
+        "identity": "ref"
+      }
+    },
+    {
+      "id": "title",
+      "annotation_type": "title",
+      "label": "Title",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "fixed": "title"
+        },
+        "ref": {
+          "required": false,
+          "label": "Belongs to (publication)"
+        }
+      },
+      "description": "The title of a publication, as written.",
+      "semantics": {
+        "category": "property",
+        "order": 1,
+        "owner": "ref",
+        "owners": [
+          "publication"
+        ],
+        "value": {
+          "source": "text"
+        },
+        "max_per_owner": 1
+      }
+    },
+    {
+      "id": "year",
+      "annotation_type": "year",
+      "label": "Year",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "fixed": "year"
+        },
+        "ref": {
+          "required": false,
+          "label": "Belongs to (publication)"
+        }
+      },
+      "description": "The year of a publication, as written (an integer).",
+      "semantics": {
+        "category": "property",
+        "order": 2,
+        "owner": "ref",
+        "owners": [
+          "publication"
+        ],
+        "value": {
+          "source": "text"
+        },
+        "datatype": "integer",
+        "max_per_owner": 1
+      }
+    },
+    {
+      "id": "author-of",
+      "annotation_type": "author-of",
+      "label": "Author of",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "fixed": "author-of"
+        },
+        "ref": {
+          "required": false,
+          "label": "Subject (researcher)"
+        },
+        "corresp": {
+          "required": false,
+          "label": "Object (publication)"
+        }
+      },
+      "description": "States that a researcher is an author of a publication.",
+      "semantics": {
+        "category": "relation",
+        "order": 1,
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "researcher"
+        ],
+        "objects": [
+          "publication"
+        ]
+      }
+    },
+    {
+      "id": "affiliated-with",
+      "annotation_type": "affiliated-with",
+      "label": "Affiliated with",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "fixed": "affiliated-with"
+        },
+        "ref": {
+          "required": false,
+          "label": "Subject (researcher)"
+        },
+        "corresp": {
+          "required": false,
+          "label": "Object (institution)"
+        }
+      },
+      "description": "States that a researcher works at an institution.",
+      "semantics": {
+        "category": "relation",
+        "order": 2,
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "researcher"
+        ],
+        "objects": [
+          "institution"
+        ]
+      }
+    },
+    {
+      "id": "cites",
+      "annotation_type": "cites",
+      "label": "Cites",
+      "element": "rs",
+      "attributes": {
+        "type": {
+          "required": false,
+          "fixed": "cites"
+        },
+        "ref": {
+          "required": false,
+          "label": "Subject (citing publication)"
+        },
+        "corresp": {
+          "required": false,
+          "label": "Object (cited publication)"
+        }
+      },
+      "description": "States that a publication cites another one.",
+      "semantics": {
+        "category": "relation",
+        "order": 3,
+        "subject": "ref",
+        "object": "corresp",
+        "subjects": [
+          "publication"
+        ],
+        "objects": [
+          "publication"
+        ]
+      }
+    },
+    {
+      "id": "date-expression",
+      "annotation_type": "date-expression",
+      "label": "Date expression",
+      "element": "date",
+      "attributes": {
+        "when": {
+          "required": false,
+          "label": "Normalised date",
+          "datatype": "date"
+        }
+      },
+      "description": "A temporal expression, with its normalised date. Text markup: it states nothing about an entity.",
+      "semantics": {
+        "category": "markup",
+        "order": 1
+      }
+    }
+  ]
+}

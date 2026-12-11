@@ -1,0 +1,731 @@
+{
+  "annotations": [
+    {
+      "id": "syn-01",
+      "target": {
+        "block_id": "b2",
+        "start": 9,
+        "end": 38
+      },
+      "text": "el rey don Fernando el quarto",
+      "type": "holds-office",
+      "properties": {
+        "ref": "#SynP1",
+        "corresp": "#syn-03"
+      },
+      "profile_rule_id": "holds-office"
+    },
+    {
+      "id": "syn-02",
+      "target": {
+        "block_id": "b2",
+        "start": 16,
+        "end": 38
+      },
+      "text": "don Fernando el quarto",
+      "type": "person",
+      "properties": {
+        "ref": "#SynP1"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "syn-03",
+      "target": {
+        "block_id": "b2",
+        "start": 12,
+        "end": 15
+      },
+      "text": "rey",
+      "type": "office",
+      "properties": {
+        "ref": "#SynOf2"
+      },
+      "profile_rule_id": "office"
+    },
+    {
+      "id": "syn-04",
+      "target": {
+        "block_id": "b2",
+        "start": 16,
+        "end": 19
+      },
+      "text": "don",
+      "type": "title",
+      "properties": {
+        "ref": "#SynP1"
+      },
+      "profile_rule_id": "title"
+    },
+    {
+      "id": "syn-05",
+      "target": {
+        "block_id": "b2",
+        "start": 20,
+        "end": 28
+      },
+      "text": "Fernando",
+      "type": "given-name",
+      "properties": {
+        "ref": "#SynP1"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "syn-06",
+      "target": {
+        "block_id": "b2",
+        "start": 32,
+        "end": 38
+      },
+      "text": "quarto",
+      "type": "regnal-ordinal",
+      "properties": {
+        "ref": "#SynP1"
+      },
+      "profile_rule_id": "regnal-ordinal"
+    },
+    {
+      "id": "syn-07",
+      "target": {
+        "block_id": "b2",
+        "start": 43,
+        "end": 79
+      },
+      "text": "Martín Pérez, dicho el Royo, ferrero",
+      "type": "has-occupation",
+      "properties": {
+        "ref": "#SynP2",
+        "corresp": "#syn-12"
+      },
+      "profile_rule_id": "has-occupation"
+    },
+    {
+      "id": "syn-08",
+      "target": {
+        "block_id": "b2",
+        "start": 43,
+        "end": 55
+      },
+      "text": "Martín Pérez",
+      "type": "person",
+      "properties": {
+        "ref": "#SynP2"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "syn-09",
+      "target": {
+        "block_id": "b2",
+        "start": 43,
+        "end": 49
+      },
+      "text": "Martín",
+      "type": "given-name",
+      "properties": {
+        "ref": "#SynP2"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "syn-10",
+      "target": {
+        "block_id": "b2",
+        "start": 50,
+        "end": 55
+      },
+      "text": "Pérez",
+      "type": "family-name",
+      "properties": {
+        "ref": "#SynP2"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "syn-11",
+      "target": {
+        "block_id": "b2",
+        "start": 63,
+        "end": 70
+      },
+      "text": "el Royo",
+      "type": "nickname",
+      "properties": {
+        "ref": "#SynP2"
+      },
+      "profile_rule_id": "nickname"
+    },
+    {
+      "id": "syn-12",
+      "target": {
+        "block_id": "b2",
+        "start": 72,
+        "end": 79
+      },
+      "text": "ferrero",
+      "type": "occupation",
+      "properties": {
+        "ref": "#SynOc1"
+      },
+      "profile_rule_id": "occupation"
+    },
+    {
+      "id": "syn-13",
+      "target": {
+        "block_id": "b2",
+        "start": 80,
+        "end": 87
+      },
+      "text": "en Toro",
+      "type": "works-in",
+      "properties": {
+        "ref": "#SynP2",
+        "corresp": "#syn-14"
+      },
+      "profile_rule_id": "works-in"
+    },
+    {
+      "id": "syn-14",
+      "target": {
+        "block_id": "b2",
+        "start": 83,
+        "end": 87
+      },
+      "text": "Toro",
+      "type": "place",
+      "properties": {
+        "ref": "#Toro"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "syn-15",
+      "target": {
+        "block_id": "b2",
+        "start": 89,
+        "end": 110
+      },
+      "text": "morador en Villanueva",
+      "type": "residence",
+      "properties": {
+        "ref": "#SynP2",
+        "corresp": "#syn-16"
+      },
+      "profile_rule_id": "residence"
+    },
+    {
+      "id": "syn-16",
+      "target": {
+        "block_id": "b2",
+        "start": 100,
+        "end": 110
+      },
+      "text": "Villanueva",
+      "type": "place",
+      "properties": {
+        "ref": "#Villanueva"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "syn-17",
+      "target": {
+        "block_id": "b2",
+        "start": 112,
+        "end": 150
+      },
+      "text": "fijo de Pero Martínez e de María Gómez",
+      "type": "mother",
+      "properties": {
+        "ref": "#SynP2",
+        "corresp": "#syn-22"
+      },
+      "profile_rule_id": "mother"
+    },
+    {
+      "id": "syn-18",
+      "target": {
+        "block_id": "b2",
+        "start": 112,
+        "end": 133
+      },
+      "text": "fijo de Pero Martínez",
+      "type": "father",
+      "properties": {
+        "ref": "#SynP2",
+        "corresp": "#syn-19"
+      },
+      "profile_rule_id": "father"
+    },
+    {
+      "id": "syn-19",
+      "target": {
+        "block_id": "b2",
+        "start": 120,
+        "end": 133
+      },
+      "text": "Pero Martínez",
+      "type": "person",
+      "properties": {
+        "ref": "#SynP3"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "syn-20",
+      "target": {
+        "block_id": "b2",
+        "start": 120,
+        "end": 124
+      },
+      "text": "Pero",
+      "type": "given-name",
+      "properties": {
+        "ref": "#SynP3"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "syn-21",
+      "target": {
+        "block_id": "b2",
+        "start": 125,
+        "end": 133
+      },
+      "text": "Martínez",
+      "type": "family-name",
+      "properties": {
+        "ref": "#SynP3"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "syn-22",
+      "target": {
+        "block_id": "b2",
+        "start": 139,
+        "end": 150
+      },
+      "text": "María Gómez",
+      "type": "person",
+      "properties": {
+        "ref": "#SynP4"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "syn-23",
+      "target": {
+        "block_id": "b2",
+        "start": 139,
+        "end": 144
+      },
+      "text": "María",
+      "type": "given-name",
+      "properties": {
+        "ref": "#SynP4"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "syn-24",
+      "target": {
+        "block_id": "b2",
+        "start": 145,
+        "end": 150
+      },
+      "text": "Gómez",
+      "type": "family-name",
+      "properties": {
+        "ref": "#SynP4"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "syn-25",
+      "target": {
+        "block_id": "b2",
+        "start": 157,
+        "end": 169
+      },
+      "text": "Sancha Pérez",
+      "type": "person",
+      "properties": {
+        "ref": "#SynP5"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "syn-26",
+      "target": {
+        "block_id": "b2",
+        "start": 157,
+        "end": 163
+      },
+      "text": "Sancha",
+      "type": "given-name",
+      "properties": {
+        "ref": "#SynP5"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "syn-27",
+      "target": {
+        "block_id": "b2",
+        "start": 164,
+        "end": 169
+      },
+      "text": "Pérez",
+      "type": "family-name",
+      "properties": {
+        "ref": "#SynP5"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "syn-28",
+      "target": {
+        "block_id": "b2",
+        "start": 171,
+        "end": 181
+      },
+      "text": "su hermana",
+      "type": "sibling",
+      "properties": {
+        "ref": "#SynP2",
+        "corresp": "#syn-25"
+      },
+      "profile_rule_id": "sibling"
+    },
+    {
+      "id": "syn-29",
+      "target": {
+        "block_id": "b2",
+        "start": 188,
+        "end": 204
+      },
+      "text": "Elvira Fernández",
+      "type": "person",
+      "properties": {
+        "ref": "#SynP6"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "syn-30",
+      "target": {
+        "block_id": "b2",
+        "start": 188,
+        "end": 194
+      },
+      "text": "Elvira",
+      "type": "given-name",
+      "properties": {
+        "ref": "#SynP6"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "syn-31",
+      "target": {
+        "block_id": "b2",
+        "start": 195,
+        "end": 204
+      },
+      "text": "Fernández",
+      "type": "family-name",
+      "properties": {
+        "ref": "#SynP6"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "syn-32",
+      "target": {
+        "block_id": "b2",
+        "start": 206,
+        "end": 234
+      },
+      "text": "muger del dicho Martín Pérez",
+      "type": "spouse",
+      "properties": {
+        "ref": "#SynP6",
+        "corresp": "#syn-33"
+      },
+      "profile_rule_id": "spouse"
+    },
+    {
+      "id": "syn-33",
+      "target": {
+        "block_id": "b2",
+        "start": 222,
+        "end": 234
+      },
+      "text": "Martín Pérez",
+      "type": "person",
+      "properties": {
+        "ref": "#SynP2"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "syn-34",
+      "target": {
+        "block_id": "b2",
+        "start": 254,
+        "end": 267
+      },
+      "text": "Gonçalo Pérez",
+      "type": "person",
+      "properties": {
+        "ref": "#SynP7"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "syn-35",
+      "target": {
+        "block_id": "b2",
+        "start": 254,
+        "end": 261
+      },
+      "text": "Gonçalo",
+      "type": "given-name",
+      "properties": {
+        "ref": "#SynP7"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "syn-36",
+      "target": {
+        "block_id": "b2",
+        "start": 262,
+        "end": 267
+      },
+      "text": "Pérez",
+      "type": "family-name",
+      "properties": {
+        "ref": "#SynP7"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "syn-37",
+      "target": {
+        "block_id": "b2",
+        "start": 269,
+        "end": 284
+      },
+      "text": "nuestro sobrino",
+      "type": "relative",
+      "properties": {
+        "ref": "#SynP2",
+        "corresp": "#syn-34"
+      },
+      "profile_rule_id": "relative"
+    },
+    {
+      "id": "syn-38",
+      "target": {
+        "block_id": "b2",
+        "start": 286,
+        "end": 309
+      },
+      "text": "es fijo de Sancha Pérez",
+      "type": "child",
+      "properties": {
+        "ref": "#SynP5",
+        "corresp": "#syn-34"
+      },
+      "profile_rule_id": "child"
+    },
+    {
+      "id": "syn-39",
+      "target": {
+        "block_id": "b2",
+        "start": 297,
+        "end": 309
+      },
+      "text": "Sancha Pérez",
+      "type": "person",
+      "properties": {
+        "ref": "#SynP5"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "syn-40",
+      "target": {
+        "block_id": "b3",
+        "start": 11,
+        "end": 49
+      },
+      "text": "Johan Alfonso, alcalde del rey en Toro",
+      "type": "holds-office",
+      "properties": {
+        "ref": "#SynP8",
+        "corresp": "#syn-44"
+      },
+      "profile_rule_id": "holds-office"
+    },
+    {
+      "id": "syn-41",
+      "target": {
+        "block_id": "b3",
+        "start": 11,
+        "end": 24
+      },
+      "text": "Johan Alfonso",
+      "type": "person",
+      "properties": {
+        "ref": "#SynP8"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "syn-42",
+      "target": {
+        "block_id": "b3",
+        "start": 11,
+        "end": 16
+      },
+      "text": "Johan",
+      "type": "given-name",
+      "properties": {
+        "ref": "#SynP8"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "syn-43",
+      "target": {
+        "block_id": "b3",
+        "start": 17,
+        "end": 24
+      },
+      "text": "Alfonso",
+      "type": "family-name",
+      "properties": {
+        "ref": "#SynP8"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "syn-44",
+      "target": {
+        "block_id": "b3",
+        "start": 26,
+        "end": 49
+      },
+      "text": "alcalde del rey en Toro",
+      "type": "office",
+      "properties": {
+        "ref": "#SynOf1"
+      },
+      "profile_rule_id": "office"
+    },
+    {
+      "id": "syn-45",
+      "target": {
+        "block_id": "b3",
+        "start": 42,
+        "end": 49
+      },
+      "text": "en Toro",
+      "type": "jurisdiction",
+      "properties": {
+        "ref": "#SynOf1",
+        "corresp": "#syn-46"
+      },
+      "profile_rule_id": "jurisdiction"
+    },
+    {
+      "id": "syn-46",
+      "target": {
+        "block_id": "b3",
+        "start": 45,
+        "end": 49
+      },
+      "text": "Toro",
+      "type": "place",
+      "properties": {
+        "ref": "#Toro"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "syn-47",
+      "target": {
+        "block_id": "b3",
+        "start": 53,
+        "end": 78
+      },
+      "text": "Diego Martínez, escrivano",
+      "type": "has-occupation",
+      "properties": {
+        "ref": "#SynP9",
+        "corresp": "#syn-51"
+      },
+      "profile_rule_id": "has-occupation"
+    },
+    {
+      "id": "syn-48",
+      "target": {
+        "block_id": "b3",
+        "start": 53,
+        "end": 67
+      },
+      "text": "Diego Martínez",
+      "type": "person",
+      "properties": {
+        "ref": "#SynP9"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "syn-49",
+      "target": {
+        "block_id": "b3",
+        "start": 53,
+        "end": 58
+      },
+      "text": "Diego",
+      "type": "given-name",
+      "properties": {
+        "ref": "#SynP9"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "syn-50",
+      "target": {
+        "block_id": "b3",
+        "start": 59,
+        "end": 67
+      },
+      "text": "Martínez",
+      "type": "family-name",
+      "properties": {
+        "ref": "#SynP9"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "syn-51",
+      "target": {
+        "block_id": "b3",
+        "start": 69,
+        "end": 78
+      },
+      "text": "escrivano",
+      "type": "occupation",
+      "properties": {
+        "ref": "#SynOc2"
+      },
+      "profile_rule_id": "occupation"
+    }
+  ]
+}

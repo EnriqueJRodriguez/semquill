@@ -1,0 +1,107 @@
+{
+  "annotation_contract": 1,
+  "id": "scholarly-publications",
+  "version": "1",
+  "label": "Scholarly publications (synthetic)",
+  "description": "Synthetic profile for scholarly publications: researchers, publications and institutions; titles and years of publications; authorship, affiliation and citation. Dates are text markup.",
+  "schema": "tei_linked.rng",
+  "identifiers": {"template": "#{type}-{n}"},
+  "rules": [
+    {
+      "id": "researcher",
+      "annotation_type": "researcher",
+      "label": "Researcher",
+      "element": "persName",
+      "description": "A researcher named in the text.",
+      "attributes": {"ref": {"required": false, "label": "Entity identifier"}},
+      "semantics": {"category": "entity", "identity": "ref", "order": 1}
+    },
+    {
+      "id": "publication",
+      "annotation_type": "publication",
+      "label": "Publication",
+      "element": "rs",
+      "description": "A publication mentioned in the text (for example its title and year).",
+      "attributes": {"type": {"required": false, "fixed": "publication"},
+                     "ref": {"required": false, "label": "Entity identifier"}},
+      "semantics": {"category": "entity", "identity": "ref", "order": 2}
+    },
+    {
+      "id": "institution",
+      "annotation_type": "institution",
+      "label": "Institution",
+      "element": "orgName",
+      "description": "A university or research institution.",
+      "attributes": {"ref": {"required": false, "label": "Entity identifier"}},
+      "semantics": {"category": "entity", "identity": "ref", "order": 3}
+    },
+    {
+      "id": "title",
+      "annotation_type": "title",
+      "label": "Title",
+      "element": "rs",
+      "description": "The title of a publication, as written.",
+      "attributes": {"type": {"required": false, "fixed": "title"},
+                     "ref": {"required": false, "label": "Belongs to (publication)"}},
+      "semantics": {"category": "property", "owner": "ref", "owners": ["publication"],
+                    "value": {"source": "text"}, "max_per_owner": 1, "order": 1}
+    },
+    {
+      "id": "year",
+      "annotation_type": "year",
+      "label": "Year",
+      "element": "rs",
+      "description": "The year of a publication, as written (an integer).",
+      "attributes": {"type": {"required": false, "fixed": "year"},
+                     "ref": {"required": false, "label": "Belongs to (publication)"}},
+      "semantics": {"category": "property", "owner": "ref", "owners": ["publication"],
+                    "value": {"source": "text"}, "datatype": "integer", "max_per_owner": 1,
+                    "order": 2}
+    },
+    {
+      "id": "author-of",
+      "annotation_type": "author-of",
+      "label": "Author of",
+      "element": "rs",
+      "description": "States that a researcher is an author of a publication.",
+      "attributes": {"type": {"required": false, "fixed": "author-of"},
+                     "ref": {"required": false, "label": "Subject (researcher)"},
+                     "corresp": {"required": false, "label": "Object (publication)"}},
+      "semantics": {"category": "relation", "subject": "ref", "object": "corresp",
+                    "subjects": ["researcher"], "objects": ["publication"], "order": 1}
+    },
+    {
+      "id": "affiliated-with",
+      "annotation_type": "affiliated-with",
+      "label": "Affiliated with",
+      "element": "rs",
+      "description": "States that a researcher works at an institution.",
+      "attributes": {"type": {"required": false, "fixed": "affiliated-with"},
+                     "ref": {"required": false, "label": "Subject (researcher)"},
+                     "corresp": {"required": false, "label": "Object (institution)"}},
+      "semantics": {"category": "relation", "subject": "ref", "object": "corresp",
+                    "subjects": ["researcher"], "objects": ["institution"], "order": 2}
+    },
+    {
+      "id": "cites",
+      "annotation_type": "cites",
+      "label": "Cites",
+      "element": "rs",
+      "description": "States that a publication cites another one.",
+      "attributes": {"type": {"required": false, "fixed": "cites"},
+                     "ref": {"required": false, "label": "Subject (citing publication)"},
+                     "corresp": {"required": false, "label": "Object (cited publication)"}},
+      "semantics": {"category": "relation", "subject": "ref", "object": "corresp",
+                    "subjects": ["publication"], "objects": ["publication"], "order": 3}
+    },
+    {
+      "id": "date-expression",
+      "annotation_type": "date-expression",
+      "label": "Date expression",
+      "element": "date",
+      "description": "A temporal expression, with its normalised date. Text markup: it states nothing about an entity.",
+      "attributes": {"when": {"required": false, "label": "Normalised date", "datatype": "date"}},
+      "semantics": {"category": "markup", "order": 1}
+    }
+  ]
+}

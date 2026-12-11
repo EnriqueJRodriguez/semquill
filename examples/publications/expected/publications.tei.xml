@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>publications.txt</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Encoded from publications.txt (text/plain, sha256:63c8a61ce9ad6ba1243d6c8747279b51ce9288a247cf0c8e121d90ef64e70c12).</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <p xml:id="b1"><persName xml:id="pub-01" ref="#researcher-1">Ada Fernández</persName>, <rs xml:id="pub-02" type="affiliated-with" ref="#researcher-1" corresp="#pub-03">researcher at the <orgName xml:id="pub-03" ref="#institution-1">University of Valladolid</orgName></rs>, <rs xml:id="pub-04" type="author-of" ref="#researcher-1" corresp="#pub-05">is the author of the <rs xml:id="pub-05" type="publication" ref="#publication-1">article <rs xml:id="pub-06" type="title" ref="#publication-1">Linked charters</rs> (<rs xml:id="pub-07" type="year" ref="#publication-1">2021</rs>)</rs></rs>.</p>
+      <p xml:id="b2"><rs xml:id="pub-08" type="author-of" ref="#researcher-1" corresp="#pub-09">Her second article</rs>, <rs xml:id="pub-09" type="publication" ref="#publication-2"><rs xml:id="pub-10" type="title" ref="#publication-2">Charters as data</rs> (<rs xml:id="pub-11" type="year" ref="#publication-2">2023</rs>)</rs>, <rs xml:id="pub-12" type="cites" ref="#publication-2" corresp="#pub-13">cites the article <rs xml:id="pub-13" type="publication" ref="#publication-1">Linked charters (2021)</rs></rs>. It was presented on <date xml:id="pub-14" when="2023-05-12">12 May 2023</date>.</p>
+    </body>
+  </text>
+</TEI>

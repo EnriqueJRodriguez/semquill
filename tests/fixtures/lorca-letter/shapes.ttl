@@ -1,0 +1,15 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://example.org/shapes#> .
+
+ex:PersonShape
+    a sh:NodeShape ;
+    sh:targetClass schema:Person ;
+    sh:property ex:PersonBirthDateShape .
+
+ex:PersonBirthDateShape
+    sh:path schema:birthDate ;
+    sh:minCount 1 ;
+    sh:datatype xsd:gYear ;
+    sh:message "A person must have a birth date (xsd:gYear)." .

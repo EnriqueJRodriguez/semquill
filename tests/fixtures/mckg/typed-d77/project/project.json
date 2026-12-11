@@ -1,0 +1,28 @@
+{
+  "project_format_version": 1,
+  "application_version": "0.1.0",
+  "source": {
+    "path": "source/D77.txt",
+    "media_type": "text/plain",
+    "importer_id": "txt",
+    "importer_version": "1",
+    "sha256": "0d83f297c3031c00fff3d2af6d74699f45c54e161df8df08124225b6155f7ac4"
+  },
+  "profile": {
+    "path": "profile/profile.json",
+    "id": "mckg-d77-purchase",
+    "version": "1",
+    "schema_sha256": "1249ecd29989952c75c82087d3122246ffba0b85ea681afe6152156ad9c87f39"
+  },
+  "annotations": "annotations.json",
+  "mapping": {
+    "path": "mappings/mapping.json",
+    "id": "mckg-d77-extended",
+    "version": "1"
+  },
+  "shapes": {
+    "path": "shapes/shapes.ttl",
+    "sha256": "bf7974f399c28728d6943e01651a3e4c588b7382c36db1086d858082a7d14ccf",
+    "origin": "mckg-source.strict.shacl.ttl"
+  }
+}

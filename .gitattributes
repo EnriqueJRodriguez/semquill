@@ -1,0 +1,8 @@
+# Configurations, examples, evaluation material and test fixtures: stored and checked out
+# byte for byte.
+configurations/** -text
+examples/** -text
+evaluation/** -text
+tests/fixtures/** -text
+# Bundled schemas and profiles: identified by SHA-256 of their exact bytes.
+src/semquill/profiles/data/** -text

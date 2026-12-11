@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TEI P5 subset for semantic annotation with documentary values: tei_semantic.rng
+     (CS11) plus
+     * <choice><orig/><reg/></choice> (TEI core, "Regularization and Normalization") as
+       the whole content of persName, placeName, orgName and rs: <orig> holds the passage
+       as written (with any nested annotations), <reg> the regularised form entered by
+       the researcher. Lexical regularisation is kept apart from identification
+       (@ref); @key is not used;
+     * <num> (TEI core, "Numbers and Measures") with @value, the value of a number
+       written in words, entered by the researcher, inside inline content.
+     Everything else is as in tei_semantic.rng (anchors, <back> register and
+     overlapping passages). The body reproduces the source text exactly in its text
+     nodes outside <reg>; <reg> is the only text that is not a transcription. -->
+<grammar xmlns="http://relaxng.org/ns/structure/1.0"
+         datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes"
+         ns="http://www.tei-c.org/ns/1.0">
+  <start>
+    <element name="TEI">
+      <ref name="att.global"/>
+      <element name="teiHeader">
+        <element name="fileDesc">
+          <element name="titleStmt">
+            <oneOrMore><element name="title"><text/></element></oneOrMore>
+          </element>
+          <element name="publicationStmt"><oneOrMore><ref name="plainP"/></oneOrMore></element>
+          <element name="sourceDesc"><oneOrMore><ref name="plainP"/></oneOrMore></element>
+        </element>
+      </element>
+      <element name="text">
+        <element name="body">
+          <oneOrMore>
+            <choice>
+              <element name="head"><ref name="att.global"/><ref name="macro.inline"/></element>
+              <element name="p"><ref name="att.global"/><ref name="macro.inline"/></element>
+              <element name="list">
+                <ref name="att.global"/>
+                <oneOrMore>
+                  <element name="item"><ref name="att.global"/><ref name="macro.inline"/></element>
+                </oneOrMore>
+              </element>
+            </choice>
+          </oneOrMore>
+        </element>
+        <optional>
+          <element name="back">
+            <oneOrMore>
+              <element name="div">
+                <attribute name="type"><choice><value>entities</value><value>overlapping</value></choice></attribute>
+                <element name="list">
+                  <oneOrMore>
+                    <element name="item"><ref name="att.global"/><ref name="att.linking.corresp"/><ref name="macro.inline"/></element>
+                  </oneOrMore>
+                </element>
+              </element>
+            </oneOrMore>
+          </element>
+        </optional>
+      </element>
+    </element>
+  </start>
+
+  <define name="att.global">
+    <optional>
+      <attribute name="xml:id" ns="http://www.w3.org/XML/1998/namespace"><data type="ID"/></attribute>
+    </optional>
+  </define>
+
+  <define name="plainP">
+    <element name="p"><text/></element>
+  </define>
+
+  <define name="att.ref">
+    <optional><attribute name="ref"><data type="anyURI"/></attribute></optional>
+  </define>
+
+  <define name="att.datable.when">
+    <optional>
+      <attribute name="when">
+        <choice>
+          <data type="date"/>
+          <data type="gYear"/>
+          <data type="gYearMonth"/>
+          <data type="dateTime"/>
+        </choice>
+      </attribute>
+    </optional>
+  </define>
+
+  <!-- TEI att.typed/@type: teidata.enumerated, restricted here to a single token
+       of letters, digits, '.', '-' and '_'. -->
+  <define name="att.typed.type">
+    <optional>
+      <attribute name="type">
+        <data type="token"><param name="pattern">[\p{L}\p{N}._\-]+</param></data>
+      </attribute>
+    </optional>
+  </define>
+
+  <!-- TEI att.global.linking/@corresp: data.pointer list. The application reads it as
+       links to other annotations of the same document ("#xml:id"); the RDF meaning of a
+       link comes only from a mapping rule. -->
+  <define name="att.linking.corresp">
+    <optional>
+      <attribute name="corresp">
+        <list><oneOrMore><data type="anyURI"/></oneOrMore></list>
+      </attribute>
+    </optional>
+  </define>
+
+  <!-- TEI data.numeric, restricted here to xsd:decimal. -->
+  <define name="att.num.value">
+    <optional><attribute name="value"><data type="decimal"/></attribute></optional>
+  </define>
+
+  <!-- Content of an annotation element that may carry a regularised form: either inline
+       content, or one <choice> with the passage as written and its regularised form. -->
+  <define name="macro.regularisable">
+    <choice>
+      <element name="choice">
+        <element name="orig"><ref name="macro.inline"/></element>
+        <element name="reg"><text/></element>
+      </element>
+      <ref name="macro.inline"/>
+    </choice>
+  </define>
+
+  <define name="macro.inline">
+    <zeroOrMore>
+      <choice>
+        <text/>
+        <!-- persName is att.datable in TEI P5, so it may carry @when. -->
+        <element name="persName"><ref name="att.global"/><ref name="att.ref"/><ref name="att.datable.when"/><ref name="macro.regularisable"/></element>
+        <element name="placeName"><ref name="att.global"/><ref name="att.ref"/><ref name="macro.regularisable"/></element>
+        <element name="orgName"><ref name="att.global"/><ref name="att.ref"/><ref name="macro.regularisable"/></element>
+        <!-- date is att.canonical in TEI P5: @ref states whose date it is. -->
+        <element name="date"><ref name="att.global"/><ref name="att.ref"/><ref name="att.datable.when"/><ref name="macro.inline"/></element>
+        <element name="anchor"><ref name="att.global"/><empty/></element>
+        <!-- rs (referring string), here with @corresp: a general-purpose name or reference, typed by @type. -->
+        <element name="rs"><ref name="att.global"/><ref name="att.typed.type"/><ref name="att.ref"/><ref name="att.linking.corresp"/><ref name="macro.regularisable"/></element>
+        <!-- num: a number; @value is its value in standard form. -->
+        <element name="num"><ref name="att.global"/><ref name="att.num.value"/><ref name="macro.inline"/></element>
+      </choice>
+    </zeroOrMore>
+  </define>
+</grammar>

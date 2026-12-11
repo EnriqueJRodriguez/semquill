@@ -1,0 +1,1187 @@
+{
+  "annotations": [
+    {
+      "id": "ann-d93-001",
+      "target": {
+        "block_id": "b1",
+        "start": 41,
+        "end": 59
+      },
+      "text": "Alffonso Ferrándiz",
+      "type": "person",
+      "properties": {
+        "ref": "#D93P157"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-002",
+      "target": {
+        "block_id": "b1",
+        "start": 41,
+        "end": 49
+      },
+      "text": "Alffonso",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D93P157"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d93-003",
+      "target": {
+        "block_id": "b1",
+        "start": 50,
+        "end": 59
+      },
+      "text": "Ferrándiz",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D93P157"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d93-004",
+      "target": {
+        "block_id": "b1",
+        "start": 116,
+        "end": 129
+      },
+      "text": "Fernán Garçía",
+      "type": "person",
+      "properties": {
+        "ref": "#D93P268"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-005",
+      "target": {
+        "block_id": "b1",
+        "start": 116,
+        "end": 122
+      },
+      "text": "Fernán",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D93P268"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d93-006",
+      "target": {
+        "block_id": "b1",
+        "start": 123,
+        "end": 129
+      },
+      "text": "Garçía",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D93P268"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d93-007",
+      "target": {
+        "block_id": "b1",
+        "start": 154,
+        "end": 165
+      },
+      "text": "Taresa Díaz",
+      "type": "person",
+      "properties": {
+        "ref": "#D93P142"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-008",
+      "target": {
+        "block_id": "b1",
+        "start": 154,
+        "end": 160
+      },
+      "text": "Taresa",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D93P142"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d93-009",
+      "target": {
+        "block_id": "b1",
+        "start": 161,
+        "end": 165
+      },
+      "text": "Díaz",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D93P142"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d93-010",
+      "target": {
+        "block_id": "b1",
+        "start": 231,
+        "end": 249
+      },
+      "text": "Alffonso Ferrándiz",
+      "type": "person",
+      "properties": {
+        "ref": "#D93P154"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-011",
+      "target": {
+        "block_id": "b1",
+        "start": 231,
+        "end": 239
+      },
+      "text": "Alffonso",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D93P154"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d93-012",
+      "target": {
+        "block_id": "b1",
+        "start": 240,
+        "end": 249
+      },
+      "text": "Ferrándiz",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D93P154"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d93-013",
+      "target": {
+        "block_id": "b1",
+        "start": 456,
+        "end": 480
+      },
+      "text": "Iohan Ferrándiz de Grado",
+      "type": "person",
+      "properties": {
+        "ref": "#D93P200"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-014",
+      "target": {
+        "block_id": "b1",
+        "start": 456,
+        "end": 461
+      },
+      "text": "Iohan",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D93P200"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d93-015",
+      "target": {
+        "block_id": "b1",
+        "start": 462,
+        "end": 480
+      },
+      "text": "Ferrándiz de Grado",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D93P200"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d93-016",
+      "target": {
+        "block_id": "b1",
+        "start": 487,
+        "end": 495
+      },
+      "text": "Alffonso",
+      "type": "person",
+      "properties": {
+        "ref": "#D93PB2"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-017",
+      "target": {
+        "block_id": "b1",
+        "start": 487,
+        "end": 495
+      },
+      "text": "Alffonso",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D93PB2"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d93-018",
+      "target": {
+        "block_id": "b1",
+        "start": 961,
+        "end": 986
+      },
+      "text": "Diego Pérez de Perediello",
+      "type": "person",
+      "properties": {
+        "ref": "#D93P505"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-019",
+      "target": {
+        "block_id": "b1",
+        "start": 961,
+        "end": 966
+      },
+      "text": "Diego",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D93P505"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d93-020",
+      "target": {
+        "block_id": "b1",
+        "start": 967,
+        "end": 986
+      },
+      "text": "Pérez de Perediello",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D93P505"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d93-021",
+      "target": {
+        "block_id": "b1",
+        "start": 1041,
+        "end": 1065
+      },
+      "text": "Iohan Ferrándiz de Grado",
+      "type": "person",
+      "properties": {
+        "ref": "#D93P200"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-022",
+      "target": {
+        "block_id": "b1",
+        "start": 1148,
+        "end": 1159
+      },
+      "text": "[Pero D]íaz",
+      "type": "person",
+      "properties": {
+        "ref": "#D93PB3"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-061",
+      "target": {
+        "block_id": "b1",
+        "start": 1149,
+        "end": 1153
+      },
+      "text": "Pero",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D93PB3"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d93-023",
+      "target": {
+        "block_id": "b1",
+        "start": 1959,
+        "end": 1974
+      },
+      "text": "Fernán Alffonso",
+      "type": "person",
+      "properties": {
+        "ref": "#D93P20"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-024",
+      "target": {
+        "block_id": "b1",
+        "start": 1959,
+        "end": 1965
+      },
+      "text": "Fernán",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D93P20"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d93-025",
+      "target": {
+        "block_id": "b1",
+        "start": 1966,
+        "end": 1974
+      },
+      "text": "Alffonso",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D93P20"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d93-026",
+      "target": {
+        "block_id": "b1",
+        "start": 2000,
+        "end": 2011
+      },
+      "text": "Gutier Díaz",
+      "type": "person",
+      "properties": {
+        "ref": "#D93P133"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-027",
+      "target": {
+        "block_id": "b1",
+        "start": 2000,
+        "end": 2006
+      },
+      "text": "Gutier",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D93P133"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d93-028",
+      "target": {
+        "block_id": "b1",
+        "start": 2007,
+        "end": 2011
+      },
+      "text": "Díaz",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D93P133"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d93-029",
+      "target": {
+        "block_id": "b1",
+        "start": 2022,
+        "end": 2048
+      },
+      "text": "Diego Ferrándiz de Linares",
+      "type": "person",
+      "properties": {
+        "ref": "#D93PB1"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-030",
+      "target": {
+        "block_id": "b1",
+        "start": 2022,
+        "end": 2027
+      },
+      "text": "Diego",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D93PB1"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d93-031",
+      "target": {
+        "block_id": "b1",
+        "start": 2028,
+        "end": 2048
+      },
+      "text": "Ferrándiz de Linares",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D93PB1"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d93-032",
+      "target": {
+        "block_id": "b1",
+        "start": 2050,
+        "end": 2062
+      },
+      "text": "Pero Alfonso",
+      "type": "person",
+      "properties": {
+        "ref": "#D93P73"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-033",
+      "target": {
+        "block_id": "b1",
+        "start": 2050,
+        "end": 2054
+      },
+      "text": "Pero",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D93P73"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d93-034",
+      "target": {
+        "block_id": "b1",
+        "start": 2055,
+        "end": 2062
+      },
+      "text": "Alfonso",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D93P73"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d93-035",
+      "target": {
+        "block_id": "b1",
+        "start": 2065,
+        "end": 2077
+      },
+      "text": "Alvar Suáriz",
+      "type": "person",
+      "properties": {
+        "ref": "#D93P690"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-036",
+      "target": {
+        "block_id": "b1",
+        "start": 2065,
+        "end": 2070
+      },
+      "text": "Alvar",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D93P690"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d93-037",
+      "target": {
+        "block_id": "b1",
+        "start": 2071,
+        "end": 2077
+      },
+      "text": "Suáriz",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D93P690"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d93-038",
+      "target": {
+        "block_id": "b1",
+        "start": 2105,
+        "end": 2120
+      },
+      "text": "Bartolomé Pérez",
+      "type": "person",
+      "properties": {
+        "ref": "#D93P500"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-039",
+      "target": {
+        "block_id": "b1",
+        "start": 2105,
+        "end": 2114
+      },
+      "text": "Bartolomé",
+      "type": "given-name",
+      "properties": {
+        "ref": "#D93P500"
+      },
+      "profile_rule_id": "given-name"
+    },
+    {
+      "id": "ann-d93-040",
+      "target": {
+        "block_id": "b1",
+        "start": 2115,
+        "end": 2120
+      },
+      "text": "Pérez",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D93P500"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d93-041",
+      "target": {
+        "block_id": "b1",
+        "start": 806,
+        "end": 817
+      },
+      "text": "Taresa Díaz",
+      "type": "person",
+      "properties": {
+        "ref": "#D93P142"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-042",
+      "target": {
+        "block_id": "b1",
+        "start": 855,
+        "end": 868
+      },
+      "text": "Fernán Garçía",
+      "type": "person",
+      "properties": {
+        "ref": "#D93P268"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-043",
+      "target": {
+        "block_id": "b1",
+        "start": 72,
+        "end": 77
+      },
+      "text": "Fueio",
+      "type": "place",
+      "properties": {
+        "ref": "#Fuejo"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "ann-d93-044",
+      "target": {
+        "block_id": "b1",
+        "start": 267,
+        "end": 283
+      },
+      "text": "Oviedo al Portal",
+      "type": "place",
+      "properties": {
+        "ref": "#Oviedo_Portal"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "ann-d93-045",
+      "target": {
+        "block_id": "b1",
+        "start": 727,
+        "end": 745
+      },
+      "text": "Sienra de Perediel",
+      "type": "place",
+      "properties": {
+        "ref": "#Sienra_de_Perediella_ería"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "ann-d93-046",
+      "target": {
+        "block_id": "b1",
+        "start": 251,
+        "end": 255
+      },
+      "text": "oriz",
+      "type": "occupation",
+      "properties": {
+        "ref": "#D93Oc3"
+      },
+      "profile_rule_id": "occupation"
+    },
+    {
+      "id": "ann-d93-047",
+      "target": {
+        "block_id": "b1",
+        "start": 2079,
+        "end": 2089
+      },
+      "text": "escrivanos",
+      "type": "occupation",
+      "properties": {
+        "ref": "#D93Oc2"
+      },
+      "profile_rule_id": "occupation"
+    },
+    {
+      "id": "ann-d93-048",
+      "target": {
+        "block_id": "b1",
+        "start": 2122,
+        "end": 2155
+      },
+      "text": "notario público del rey en Oviedo",
+      "type": "office",
+      "properties": {
+        "ref": "#D93Oc4"
+      },
+      "profile_rule_id": "office"
+    },
+    {
+      "id": "ann-d93-049",
+      "target": {
+        "block_id": "b1",
+        "start": 2149,
+        "end": 2155
+      },
+      "text": "Oviedo",
+      "type": "place",
+      "properties": {
+        "ref": "#Oviedo"
+      },
+      "profile_rule_id": "place"
+    },
+    {
+      "id": "ann-d93-050",
+      "target": {
+        "block_id": "b1",
+        "start": 131,
+        "end": 147
+      },
+      "text": "que Dios perdone",
+      "type": "death",
+      "properties": {
+        "ref": "#D93Death_1"
+      },
+      "profile_rule_id": "death"
+    },
+    {
+      "id": "ann-d93-051",
+      "target": {
+        "block_id": "b1",
+        "start": 582,
+        "end": 587
+      },
+      "text": "dovos",
+      "type": "compensation",
+      "properties": {
+        "ref": "#D93"
+      },
+      "profile_rule_id": "compensation"
+    },
+    {
+      "id": "ann-d93-052",
+      "target": {
+        "block_id": "b1",
+        "start": 1271,
+        "end": 1277
+      },
+      "text": "vos do",
+      "type": "compensation",
+      "properties": {
+        "ref": "#D93"
+      },
+      "profile_rule_id": "compensation"
+    },
+    {
+      "id": "ann-d93-053",
+      "target": {
+        "block_id": "b1",
+        "start": 1410,
+        "end": 1416
+      },
+      "text": "vos do",
+      "type": "compensation",
+      "properties": {
+        "ref": "#D93"
+      },
+      "profile_rule_id": "compensation"
+    },
+    {
+      "id": "ann-d93-054",
+      "target": {
+        "block_id": "b1",
+        "start": 1278,
+        "end": 1354
+      },
+      "text": "por [cuenta] de la dicha tierra que vos avía vendida e que vos foe enbargada",
+      "type": "transaction-type",
+      "properties": {
+        "ref": "#Compensation"
+      },
+      "profile_rule_id": "transaction-type"
+    },
+    {
+      "id": "ann-d93-055",
+      "target": {
+        "block_id": "b1",
+        "start": 1949,
+        "end": 1957
+      },
+      "text": "Testigos",
+      "type": "participant-role",
+      "properties": {
+        "ref": "#Witness"
+      },
+      "profile_rule_id": "participant-role"
+    },
+    {
+      "id": "ann-d93-056",
+      "target": {
+        "block_id": "b1",
+        "start": 1869,
+        "end": 1947
+      },
+      "text": "veynte e nueve días de mayo, era de mille e trezientos e ochaenta e seys annos",
+      "type": "date",
+      "properties": {
+        "when": "1348-05-29"
+      },
+      "profile_rule_id": "date"
+    },
+    {
+      "id": "ann-d93-057",
+      "target": {
+        "block_id": "b1",
+        "start": 2079,
+        "end": 2089
+      },
+      "text": "escrivanos",
+      "type": "occupation",
+      "properties": {
+        "ref": "#D93Oc5"
+      },
+      "profile_rule_id": "occupation"
+    },
+    {
+      "id": "ann-d93-058",
+      "target": {
+        "block_id": "b1",
+        "start": 1976,
+        "end": 1982
+      },
+      "text": "criado",
+      "type": "occupation",
+      "properties": {
+        "ref": "#D93Oc1"
+      },
+      "profile_rule_id": "occupation"
+    },
+    {
+      "id": "ann-d93-059",
+      "target": {
+        "block_id": "b1",
+        "start": 1989,
+        "end": 1998
+      },
+      "text": "de la Rúa",
+      "type": "person",
+      "properties": {
+        "ref": "#D93PB4"
+      },
+      "profile_rule_id": "person"
+    },
+    {
+      "id": "ann-d93-060",
+      "target": {
+        "block_id": "b1",
+        "start": 1989,
+        "end": 1998
+      },
+      "text": "de la Rúa",
+      "type": "family-name",
+      "properties": {
+        "ref": "#D93PB4"
+      },
+      "profile_rule_id": "family-name"
+    },
+    {
+      "id": "ann-d93-062",
+      "target": {
+        "block_id": "b1",
+        "start": 372,
+        "end": 381
+      },
+      "text": "maravedís",
+      "type": "currency",
+      "properties": {
+        "ref": "#Maravedi"
+      },
+      "profile_rule_id": "currency"
+    },
+    {
+      "id": "ann-d93-r01",
+      "target": {
+        "block_id": "b1",
+        "start": 562,
+        "end": 587
+      },
+      "text": "E yo por esta razón dovos",
+      "type": "transferor",
+      "properties": {
+        "ref": "#D93",
+        "corresp": "#ann-d93-001"
+      },
+      "profile_rule_id": "transferor"
+    },
+    {
+      "id": "ann-d93-r02",
+      "target": {
+        "block_id": "b1",
+        "start": 1410,
+        "end": 1494
+      },
+      "text": "vos do el iur e la propriedat ende de que fagades toda vuestra veluntad para sienpre",
+      "type": "acquirer",
+      "properties": {
+        "ref": "#D93",
+        "corresp": "#ann-d93-010"
+      },
+      "profile_rule_id": "acquirer"
+    },
+    {
+      "id": "ann-d93-r03",
+      "target": {
+        "block_id": "b1",
+        "start": 1949,
+        "end": 2098
+      },
+      "text": "Testigos: Fernán Alffonso [criado de …] de la Rúa. Gutier Díaz, fillo de Diego Ferrándiz de Linares. Pero Alfonso e Alvar Suáriz, escrivanos, e otros",
+      "type": "witnesses",
+      "properties": {
+        "ref": "#D93",
+        "corresp": "#ann-d93-023 #ann-d93-026 #ann-d93-032 #ann-d93-035"
+      },
+      "profile_rule_id": "witnesses"
+    },
+    {
+      "id": "ann-d93-r04",
+      "target": {
+        "block_id": "b1",
+        "start": 1841,
+        "end": 1947
+      },
+      "text": "Fecha la [carta en Oviedo], veynte e nueve días de mayo, era de mille e trezientos e ochaenta e seys annos",
+      "type": "dated",
+      "properties": {
+        "ref": "#D93",
+        "corresp": "#ann-d93-056"
+      },
+      "profile_rule_id": "dated"
+    },
+    {
+      "id": "ann-d93-r05",
+      "target": {
+        "block_id": "b1",
+        "start": 617,
+        "end": 745
+      },
+      "text": "el sesmo que yo he en una tierra que iaz en la felegresía de San Martino de Gurullés, en la ería que dizen la Sienra de Perediel",
+      "type": "site",
+      "properties": {
+        "ref": "#D93_Properties",
+        "corresp": "#ann-d93-045"
+      },
+      "profile_rule_id": "site"
+    },
+    {
+      "id": "ann-d93-r06",
+      "target": {
+        "block_id": "b1",
+        "start": 1161,
+        "end": 1277
+      },
+      "text": "El sesmo desta tierra sobredicha assí determinada, con todos sos derechos e pertenençias, entradas e salidas, vos do",
+      "type": "transferred",
+      "properties": {
+        "ref": "#D93",
+        "corresp": "#ann-d93-r05"
+      },
+      "profile_rule_id": "transferred"
+    },
+    {
+      "id": "ann-d93-r07",
+      "target": {
+        "block_id": "b1",
+        "start": 61,
+        "end": 77
+      },
+      "text": "morador en Fueio",
+      "type": "residence",
+      "properties": {
+        "ref": "#D93P157",
+        "corresp": "#ann-d93-043"
+      },
+      "profile_rule_id": "residence"
+    },
+    {
+      "id": "ann-d93-r08",
+      "target": {
+        "block_id": "b1",
+        "start": 256,
+        "end": 283
+      },
+      "text": "morador en Oviedo al Portal",
+      "type": "residence",
+      "properties": {
+        "ref": "#D93P154",
+        "corresp": "#ann-d93-044"
+      },
+      "profile_rule_id": "residence"
+    },
+    {
+      "id": "ann-d93-r09",
+      "target": {
+        "block_id": "b1",
+        "start": 231,
+        "end": 255
+      },
+      "text": "Alffonso Ferrándiz, oriz",
+      "type": "has-occupation",
+      "properties": {
+        "ref": "#D93P154",
+        "corresp": "#ann-d93-046"
+      },
+      "profile_rule_id": "has-occupation"
+    },
+    {
+      "id": "ann-d93-r10",
+      "target": {
+        "block_id": "b1",
+        "start": 2050,
+        "end": 2089
+      },
+      "text": "Pero Alfonso e Alvar Suáriz, escrivanos",
+      "type": "has-occupation",
+      "properties": {
+        "ref": "#D93P73",
+        "corresp": "#ann-d93-047"
+      },
+      "profile_rule_id": "has-occupation"
+    },
+    {
+      "id": "ann-d93-r11",
+      "target": {
+        "block_id": "b1",
+        "start": 2050,
+        "end": 2089
+      },
+      "text": "Pero Alfonso e Alvar Suáriz, escrivanos",
+      "type": "has-occupation",
+      "properties": {
+        "ref": "#D93P690",
+        "corresp": "#ann-d93-057"
+      },
+      "profile_rule_id": "has-occupation"
+    },
+    {
+      "id": "ann-d93-r12",
+      "target": {
+        "block_id": "b1",
+        "start": 107,
+        "end": 129
+      },
+      "text": "fillo de Fernán Garçía",
+      "type": "father",
+      "properties": {
+        "ref": "#D93P157",
+        "corresp": "#ann-d93-004"
+      },
+      "profile_rule_id": "father"
+    },
+    {
+      "id": "ann-d93-r13",
+      "target": {
+        "block_id": "b1",
+        "start": 107,
+        "end": 177
+      },
+      "text": "fillo de Fernán Garçía, que Dios perdone, e de Taresa Díaz, sua muller",
+      "type": "mother",
+      "properties": {
+        "ref": "#D93P157",
+        "corresp": "#ann-d93-007"
+      },
+      "profile_rule_id": "mother"
+    },
+    {
+      "id": "ann-d93-r14",
+      "target": {
+        "block_id": "b1",
+        "start": 154,
+        "end": 177
+      },
+      "text": "Taresa Díaz, sua muller",
+      "type": "spouse",
+      "properties": {
+        "ref": "#D93P142",
+        "corresp": "#ann-d93-004"
+      },
+      "profile_rule_id": "spouse"
+    },
+    {
+      "id": "ann-d93-r15",
+      "target": {
+        "block_id": "b1",
+        "start": 131,
+        "end": 147
+      },
+      "text": "que Dios perdone",
+      "type": "died",
+      "properties": {
+        "ref": "#D93P268",
+        "corresp": "#ann-d93-050"
+      },
+      "profile_rule_id": "died"
+    },
+    {
+      "id": "ann-d93-r16",
+      "target": {
+        "block_id": "b1",
+        "start": 131,
+        "end": 147
+      },
+      "text": "que Dios perdone",
+      "type": "death-before",
+      "properties": {
+        "ref": "#D93Death_1",
+        "corresp": "#ann-d93-051"
+      },
+      "profile_rule_id": "death-before"
+    },
+    {
+      "id": "ann-d93-r17",
+      "target": {
+        "block_id": "b1",
+        "start": 2000,
+        "end": 2048
+      },
+      "text": "Gutier Díaz, fillo de Diego Ferrándiz de Linares",
+      "type": "father",
+      "properties": {
+        "ref": "#D93P133",
+        "corresp": "#ann-d93-029"
+      },
+      "profile_rule_id": "father"
+    },
+    {
+      "id": "ann-d93-r18",
+      "target": {
+        "block_id": "b1",
+        "start": 2105,
+        "end": 2155
+      },
+      "text": "Bartolomé Pérez, notario público del rey en Oviedo",
+      "type": "holds-office",
+      "properties": {
+        "ref": "#D93P500",
+        "corresp": "#ann-d93-048"
+      },
+      "profile_rule_id": "holds-office"
+    },
+    {
+      "id": "ann-d93-r19",
+      "target": {
+        "block_id": "b1",
+        "start": 2146,
+        "end": 2155
+      },
+      "text": "en Oviedo",
+      "type": "jurisdiction",
+      "properties": {
+        "ref": "#D93Oc4",
+        "corresp": "#ann-d93-049"
+      },
+      "profile_rule_id": "jurisdiction"
+    },
+    {
+      "id": "ann-d93-r20",
+      "target": {
+        "block_id": "b1",
+        "start": 1959,
+        "end": 1998
+      },
+      "text": "Fernán Alffonso [criado de …] de la Rúa",
+      "type": "has-occupation",
+      "properties": {
+        "ref": "#D93P20",
+        "corresp": "#ann-d93-058"
+      },
+      "profile_rule_id": "has-occupation"
+    },
+    {
+      "id": "ann-d93-r21",
+      "target": {
+        "block_id": "b1",
+        "start": 1975,
+        "end": 1998
+      },
+      "text": "[criado de …] de la Rúa",
+      "type": "employer",
+      "properties": {
+        "ref": "#D93P20",
+        "corresp": "#ann-d93-059"
+      },
+      "profile_rule_id": "employer"
+    }
+  ]
+}

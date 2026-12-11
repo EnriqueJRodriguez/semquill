@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Minimal TEI P5 subset for semantic annotation (CS11): tei_linked.rng plus
+     * @ref on <date> (TEI att.canonical), so a date can state whose date it is;
+     * <anchor/> (TEI model.global) inside inline content, marking where a passage
+       starts and ends when it crosses other annotations and cannot be nested;
+     * <back> with two kinds of <div>, each a <list> of <item>s:
+       - type="entities": the entity register, entries for entities that have no
+         mention in the source (or a visible name of their own); the text of the
+         element is the entity's visible name, not a transcription;
+       - type="overlapping": annotations whose passage crosses another one; each
+         <item> points (@corresp) to the two anchors of its passage in <body>.
+     The body reproduces the source text exactly; <back> never contains source text
+     other than copies of passages delimited by anchors. -->
+<grammar xmlns="http://relaxng.org/ns/structure/1.0"
+         datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes"
+         ns="http://www.tei-c.org/ns/1.0">
+  <start>
+    <element name="TEI">
+      <ref name="att.global"/>
+      <element name="teiHeader">
+        <element name="fileDesc">
+          <element name="titleStmt">
+            <oneOrMore><element name="title"><text/></element></oneOrMore>
+          </element>
+          <element name="publicationStmt"><oneOrMore><ref name="plainP"/></oneOrMore></element>
+          <element name="sourceDesc"><oneOrMore><ref name="plainP"/></oneOrMore></element>
+        </element>
+      </element>
+      <element name="text">
+        <element name="body">
+          <oneOrMore>
+            <choice>
+              <element name="head"><ref name="att.global"/><ref name="macro.inline"/></element>
+              <element name="p"><ref name="att.global"/><ref name="macro.inline"/></element>
+              <element name="list">
+                <ref name="att.global"/>
+                <oneOrMore>
+                  <element name="item"><ref name="att.global"/><ref name="macro.inline"/></element>
+                </oneOrMore>
+              </element>
+            </choice>
+          </oneOrMore>
+        </element>
+        <optional>
+          <element name="back">
+            <oneOrMore>
+              <element name="div">
+                <attribute name="type"><choice><value>entities</value><value>overlapping</value></choice></attribute>
+                <element name="list">
+                  <oneOrMore>
+                    <element name="item"><ref name="att.global"/><ref name="att.linking.corresp"/><ref name="macro.inline"/></element>
+                  </oneOrMore>
+                </element>
+              </element>
+            </oneOrMore>
+          </element>
+        </optional>
+      </element>
+    </element>
+  </start>
+
+  <define name="att.global">
+    <optional>
+      <attribute name="xml:id" ns="http://www.w3.org/XML/1998/namespace"><data type="ID"/></attribute>
+    </optional>
+  </define>
+
+  <define name="plainP">
+    <element name="p"><text/></element>
+  </define>
+
+  <define name="att.ref">
+    <optional><attribute name="ref"><data type="anyURI"/></attribute></optional>
+  </define>
+
+  <define name="att.datable.when">
+    <optional>
+      <attribute name="when">
+        <choice>
+          <data type="date"/>
+          <data type="gYear"/>
+          <data type="gYearMonth"/>
+          <data type="dateTime"/>
+        </choice>
+      </attribute>
+    </optional>
+  </define>
+
+  <!-- TEI att.typed/@type: teidata.enumerated, restricted here to a single token
+       of letters, digits, '.', '-' and '_'. -->
+  <define name="att.typed.type">
+    <optional>
+      <attribute name="type">
+        <data type="token"><param name="pattern">[\p{L}\p{N}._\-]+</param></data>
+      </attribute>
+    </optional>
+  </define>
+
+  <!-- TEI att.global.linking/@corresp: data.pointer list. The application reads it as
+       links to other annotations of the same document ("#xml:id"); the RDF meaning of a
+       link comes only from a mapping rule. -->
+  <define name="att.linking.corresp">
+    <optional>
+      <attribute name="corresp">
+        <list><oneOrMore><data type="anyURI"/></oneOrMore></list>
+      </attribute>
+    </optional>
+  </define>
+
+  <define name="macro.inline">
+    <zeroOrMore>
+      <choice>
+        <text/>
+        <!-- persName is att.datable in TEI P5, so it may carry @when. -->
+        <element name="persName"><ref name="att.global"/><ref name="att.ref"/><ref name="att.datable.when"/><ref name="macro.inline"/></element>
+        <element name="placeName"><ref name="att.global"/><ref name="att.ref"/><ref name="macro.inline"/></element>
+        <element name="orgName"><ref name="att.global"/><ref name="att.ref"/><ref name="macro.inline"/></element>
+        <!-- date is att.canonical in TEI P5: @ref states whose date it is. -->
+        <element name="date"><ref name="att.global"/><ref name="att.ref"/><ref name="att.datable.when"/><ref name="macro.inline"/></element>
+        <element name="anchor"><ref name="att.global"/><empty/></element>
+        <!-- rs (referring string), here with @corresp: a general-purpose name or reference, typed by @type. -->
+        <element name="rs"><ref name="att.global"/><ref name="att.typed.type"/><ref name="att.ref"/><ref name="att.linking.corresp"/><ref name="macro.inline"/></element>
+      </choice>
+    </zeroOrMore>
+  </define>
+</grammar>

@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "If you use SemQuill, please cite it using these metadata."
+type: software
+title: "SemQuill: Semantic Annotation Studio"
+abstract: >-
+  SemQuill is a local-first desktop application for the semantic annotation of texts.
+  Researchers record entities, properties and relations with the passages that are
+  their evidence; the annotations are exported as TEI, validated with Relax NG,
+  transformed into RDF by a declarative mapping, validated with SHACL, and every
+  generated statement remains traceable to its source passage.
+authors:
+  - family-names: "Rodriguez-Martin"
+    given-names: "Enrique"
+  - family-names: "Álvarez-Fidalgo"
+    given-names: "Jorge"
+  - family-names: "Lebredo"
+    given-names: "Hugo"
+  - family-names: "Labra-Gayo"
+    given-names: "Jose Emilio"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/EnriqueJRodriguez/semquill"
+keywords:
+  - semantic annotation
+  - TEI
+  - RDF
+  - SHACL
+  - provenance
+  - digital humanities
+  - linked data
+references:
+  - type: article
+    title: "MCKG: A Community-Driven Knowledge Graph on Medieval Charters"
+    authors:
+      - family-names: "Álvarez-Fidalgo"
+        given-names: "Jorge"
+      - family-names: "Rodriguez-Martin"
+        given-names: "Enrique"
+      - family-names: "Labra-Gayo"
+        given-names: "Jose Emilio"
+    journal: "Semantic Web"
+    volume: 17
+    issue: "6"
+    year: 2026
+    doi: "10.1177/22104968261499445"
+  - type: data
+    title: "Medieval Charters Knowledge Graph (MCKG)"
+    authors:
+      - family-names: "Álvarez-Fidalgo"
+        given-names: "Jorge"
+      - family-names: "Rodriguez-Martin"
+        given-names: "Enrique"
+      - family-names: "Labra-Gayo"
+        given-names: "Jose Emilio"
+    version: "1.2.0"
+    license: CC-BY-4.0
+    doi: "10.5281/zenodo.24079712"

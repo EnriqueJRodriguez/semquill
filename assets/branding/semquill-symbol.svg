@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="366 32 630 630" width="630" height="630">
+  <title>SemQuill</title>
+  <g>
+    <path d="M534.4 289.7Q566.8 208.0 641.2 167.4" fill="none" stroke="#318D90" stroke-width="14" stroke-linecap="round"/>
+    <path d="M702.6 138.1Q796.7 94.4 885.4 78.8" fill="none" stroke="#318D90" stroke-width="14" stroke-linecap="round"/>
+    <path d="M914.9 106.9Q906.2 173.6 877.3 226.9" fill="none" stroke="#318D90" stroke-width="14" stroke-linecap="round"/>
+    <path d="M842.1 282.7Q806.0 332.5 753.4 363.6" fill="none" stroke="#174C63" stroke-width="14" stroke-linecap="round"/>
+    <path d="M703.3 399.1Q637.9 454.4 536.1 482.5" fill="none" stroke="#174C63" stroke-width="14" stroke-linecap="round"/>
+    <path d="M505.9 348.6Q465.3 418.3 462.0 508.0" fill="none" stroke="#318D90" stroke-width="14" stroke-linecap="round"/>
+    <path d="M705.2 160.1L734.7 166.5" fill="none" stroke="#174C63" stroke-width="11" stroke-linecap="round"/>
+    <path d="M790.2 155.0Q837.2 122.2 889.6 90.8" fill="none" stroke="#174C63" stroke-width="11" stroke-linecap="round"/>
+    <path d="M665.6 186.4L650.0 267.6" fill="none" stroke="#174C63" stroke-width="11" stroke-linecap="round"/>
+    <path d="M743.5 195.4L666.2 275.9" fill="none" stroke="#174C63" stroke-width="11" stroke-linecap="round"/>
+    <path d="M612.5 304.8L556.5 315.0" fill="none" stroke="#174C63" stroke-width="11" stroke-linecap="round"/>
+    <path d="M672.8 285.2Q738.9 257.5 827.0 255.1" fill="none" stroke="#174C63" stroke-width="11" stroke-linecap="round"/>
+    <path d="M535.3 352.0L550.4 393.9" fill="none" stroke="#174C63" stroke-width="11" stroke-linecap="round"/>
+    <path d="M626.2 325.6L578.2 397.2" fill="none" stroke="#174C63" stroke-width="11" stroke-linecap="round"/>
+    <path d="M589.1 409.9Q641.5 387.7 695.1 380.7" fill="none" stroke="#174C63" stroke-width="11" stroke-linecap="round"/>
+    <path d="M541.3 447.0L525.7 466.0" fill="none" stroke="#174C63" stroke-width="11" stroke-linecap="round"/>
+    <path d="M432 623Q642 482 812 576Q630 524 432 623Z" fill="#174C63"/>
+    <path d="M483 504C458 550 424 602 400 652C446 604 488 554 520 508Z" fill="#BC924C"/>
+    <circle cx="918" cy="74" r="26" fill="#BC924C"/>
+    <circle cx="672" cy="153" r="27" fill="#BC924C"/>
+    <circle cx="860" cy="255" r="26" fill="#BC924C"/>
+    <circle cx="524" cy="321" r="26" fill="#BC924C"/>
+    <circle cx="506" cy="490" r="24" fill="#BC924C"/>
+    <circle cx="765" cy="173" r="24" fill="#318D90"/>
+    <circle cx="644" cy="299" r="25" fill="#318D90"/>
+    <circle cx="726" cy="378" r="24" fill="#318D90"/>
+    <circle cx="561" cy="423" r="24" fill="#318D90"/>
+  </g>
+</svg>

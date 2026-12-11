@@ -1,0 +1,34 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ps: <https://publications.example/shapes#> .
+
+# Synthetic shapes for the publications example: every article has one
+# headline, one publication year and at least one author, who is a Person.
+
+ps:ArticleShape a sh:NodeShape ;
+    sh:targetClass schema:ScholarlyArticle ;
+    sh:property [
+        sh:path schema:headline ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+    ] ;
+    sh:property [
+        sh:path schema:datePublished ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:gYear ;
+    ] ;
+    sh:property [
+        sh:path schema:author ;
+        sh:minCount 1 ;
+        sh:class schema:Person ;
+    ] .
+
+ps:PersonShape a sh:NodeShape ;
+    sh:targetClass schema:Person ;
+    sh:property [
+        sh:path schema:name ;
+        sh:minCount 1 ;
+    ] .

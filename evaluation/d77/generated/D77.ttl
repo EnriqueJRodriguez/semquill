@@ -1,0 +1,174 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix ex: <http://example.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:D77P1 a crm:E21_Person ;
+    ex:givenName "Alfonso" ;
+    ex:position_held ex:D77Oc1b .
+
+ex:D77P112 a crm:E21_Person ;
+    ex:familyName "Álvariz de Vega" ;
+    ex:givenName "Pero" .
+
+ex:D77P437 a crm:E21_Person ;
+    ex:familyName "Nieto de la Pobla" ;
+    ex:givenName "Pero" .
+
+ex:D77P445 a crm:E21_Person ;
+    ex:familyName "Peláiz de y de Borondes" ;
+    ex:givenName "Alfonso" .
+
+ex:D77P635 a crm:E21_Person ;
+    ex:familyName "Rodríguiz de Berzió" ;
+    ex:givenName "Gonçalo" .
+
+ex:D77P728 a crm:E21_Person ;
+    ex:familyName "Suáriz de y de Borondes" ;
+    ex:givenName "Pero" .
+
+ex:D77PB1 a crm:E21_Person ;
+    ex:familyName "Álvariz de y de Borondes" ;
+    ex:givenName "Diego" .
+
+ex:Borondes a crm:E53_Place ;
+    crm:P1_is_identified_by "Borondes" .
+
+ex:D77 a crm:E96_Purchase ;
+    crm:P14.1_in_the_role_of ex:Witness ;
+    crm:P14_carried_out_by ex:D77P243,
+        ex:D77P522,
+        ex:D77P592,
+        ex:D77P609,
+        ex:D77PB2 ;
+    crm:P14_carried_out_byPQ14.1-Notary ex:D77P544 ;
+    crm:P179_had_sales_price ex:D77payment ;
+    crm:P22_transferred_title_to ex:D77P103,
+        ex:D77P154 ;
+    crm:P23_transferred_title_from ex:D77P224 ;
+    crm:P24_transferred_title_of ex:D77_Properties ;
+    crm:P2_has_type ex:Sale ;
+    crm:P4_has_time-span ex:ann-d77-084 .
+
+ex:D77Death_1 a crm:E69_Death ;
+    crm:P183_ends_before_the_start_of ex:D77 .
+
+ex:D77Oc1 a ex:Occupation ;
+    crm:P1_is_identified_by "Oriz",
+        "oriz" .
+
+ex:D77Oc1b a ex:PublicOffice ;
+    crm:P1_is_identified_by "Rey",
+        "rey" .
+
+ex:D77Oc2 a ex:PublicOffice ;
+    ex:applies_to_jurisdiction ex:Oviedo ;
+    crm:P1_is_identified_by "Notario público del rey en Oviedo",
+        "notario público del rey en Oviedo" .
+
+ex:D77Oc3 a ex:Occupation ;
+    crm:P1_is_identified_by "Mercador",
+        "mercador" .
+
+ex:D77P223 a crm:E21_Person ;
+    ex:child ex:D77P224 ;
+    ex:familyName "Ferrándiz" ;
+    ex:givenName "Mayor" .
+
+ex:D77P243 a crm:E21_Person ;
+    ex:familyName "Ferrándiz" ;
+    ex:givenName "Pero" ;
+    ex:nickname "Pero de Vallo" .
+
+ex:D77P522 a crm:E21_Person ;
+    ex:familyName "Pérez de y de Borondes" ;
+    ex:givenName "Garçía" .
+
+ex:D77P538 a crm:E21_Person ;
+    ex:child ex:D77P224 ;
+    ex:familyName "Pérez" ;
+    ex:givenName "Iohan" ;
+    crm:P100_died_in ex:D77Death_1 .
+
+ex:D77P544 a crm:E21_Person ;
+    ex:familyName "Pérez" ;
+    ex:givenName "Iohan" ;
+    ex:position_held ex:D77Oc2 .
+
+ex:D77P592 a crm:E21_Person ;
+    ex:familyName "Pérez" ;
+    ex:givenName "Roy" ;
+    ex:occupation ex:D77Oc3 .
+
+ex:D77P595 a crm:E21_Person ;
+    ex:child ex:D77PB2 ;
+    ex:familyName "Pérez del Rosal" ;
+    ex:givenName "Roy" .
+
+ex:D77P609 a crm:E21_Person ;
+    ex:familyName "Prieto de Lena" ;
+    ex:givenName "Gonçalo" .
+
+ex:D77_Properties a crm:E27_Site ;
+    crm:P53_has_former_or_current_location ex:El_Cantero,
+        ex:El_Cono,
+        ex:El_Nozedo .
+
+ex:D77payment a crm:E97_Monetary_Amount ;
+    crm:P180_has_currency ex:Maravedi ;
+    crm:P90_has_value 43 .
+
+ex:El_Cantero a crm:E53_Place ;
+    crm:P1_is_identified_by "El Cantero",
+        "el Cantero" .
+
+ex:El_Cono a crm:E53_Place ;
+    crm:P1_is_identified_by "El Cono",
+        "el Cono" .
+
+ex:El_Nozedo a crm:E53_Place ;
+    crm:P1_is_identified_by "El Nozedo",
+        "Nozedo" .
+
+ex:Maravedi a crm:E98_Currency ;
+    crm:P1_is_identified_by "Maravedí" .
+
+ex:Oviedo a crm:E53_Place ;
+    crm:P1_is_identified_by "Oviedo" .
+
+ex:Sale a crm:E55_Type ;
+    crm:P1_is_identified_by "Sale" .
+
+ex:Witness a crm:E55_Type ;
+    crm:P1_is_identified_by "Witness" .
+
+ex:ann-d77-084 a crm:E52_Time-Span ;
+    crm:P82_at_some_time_within "1343-12-14"^^xsd:date .
+
+ex:D77P103 a crm:E21_Person ;
+    ex:familyName "Álvariz" ;
+    ex:givenName "María" ;
+    ex:residence ex:Oviedo_Portal ;
+    ex:spouse ex:D77P154 .
+
+ex:D77P154 a crm:E21_Person ;
+    ex:familyName "Ferrándiz" ;
+    ex:givenName "Alfonso" ;
+    ex:occupation ex:D77Oc1 ;
+    ex:residence ex:Oviedo_Portal ;
+    ex:spouse ex:D77P103 .
+
+ex:D77PB2 a crm:E21_Person ;
+    ex:familyName "Pérez" ;
+    ex:father ex:D77P595 ;
+    ex:givenName "Roy" .
+
+ex:Oviedo_Portal a crm:E53_Place ;
+    crm:P1_is_identified_by "Oviedo al Portal" .
+
+ex:D77P224 a crm:E21_Person ;
+    ex:familyName "Ferrándiz" ;
+    ex:father ex:D77P538 ;
+    ex:givenName "Mayor" ;
+    ex:mother ex:D77P223 ;
+    ex:residence ex:Borondes .
+

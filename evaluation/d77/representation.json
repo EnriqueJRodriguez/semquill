@@ -1,0 +1,684 @@
+{
+ "case": "D77",
+ "_comment": "How the evaluated project represents each target unit of inventory.json (the in-scope units the reference graph states): the triples a correct representation generates with the canonical MCKG profile and mapping. Other in-scope units are listed only when the configuration also states them. 'additions' and 'changes' are the annotations added to, or completed in, the distributed ready project (examples/<case>/project) for target units it left out; nothing else differs. Resource IRIs reuse the reference IRIs. The time-span node keeps the generated IRI (criteria.md, equivalences).",
+ "aligned": {
+  "ex:ann-d77-084": "ex:Within_1343-12-14"
+ },
+ "additions": [
+  {
+   "id": "ann-d77-x04",
+   "type": "number",
+   "context": "quaraenta e tres maravedís",
+   "passage": "quaraenta e tres",
+   "properties": {
+    "value": "43"
+   }
+  },
+  {
+   "id": "ann-d77-x06",
+   "type": "notary",
+   "context": "Iohan Pérez, notario público del rey en Oviedo",
+   "passage": "Iohan Pérez, notario público del rey en Oviedo",
+   "properties": {
+    "ref": "#D77",
+    "corresp": "#ann-d77-054"
+   }
+  }
+ ],
+ "changes": [
+  {
+   "id": "ann-d77-071",
+   "regularised": "Oriz",
+   "reason": "Regularised form of the passage, as stated by the reference graph (L1, regularised forms)."
+  },
+  {
+   "id": "ann-d77-073",
+   "regularised": "Rey",
+   "reason": "Regularised form of the passage, as stated by the reference graph (L1, regularised forms)."
+  },
+  {
+   "id": "ann-d77-066",
+   "regularised": "El Cantero",
+   "reason": "Regularised form of the passage, as stated by the reference graph (L1, regularised forms)."
+  },
+  {
+   "id": "ann-d77-067",
+   "regularised": "El Cono",
+   "reason": "Regularised form of the passage, as stated by the reference graph (L1, regularised forms)."
+  },
+  {
+   "id": "ann-d77-068",
+   "regularised": "El Nozedo",
+   "reason": "Regularised form of the passage, as stated by the reference graph (L1, regularised forms)."
+  },
+  {
+   "id": "ann-d77-072",
+   "regularised": "Mercador",
+   "reason": "Regularised form of the passage, as stated by the reference graph (L1, regularised forms)."
+  },
+  {
+   "id": "ann-d77-070",
+   "regularised": "Notario público del rey en Oviedo",
+   "reason": "Regularised form of the passage, as stated by the reference graph (L1, regularised forms)."
+  }
+ ],
+ "units": {
+  "D77-001": {
+   "expected": [
+    "ex:D77P224 a crm:E21_Person"
+   ]
+  },
+  "D77-002": {
+   "expected": [
+    "ex:D77P224 ex:givenName \"Mayor\""
+   ]
+  },
+  "D77-003": {
+   "expected": [
+    "ex:D77P224 ex:familyName \"Ferrándiz\""
+   ]
+  },
+  "D77-004": {
+   "expected": [
+    "ex:D77P224 ex:residence ex:Borondes"
+   ]
+  },
+  "D77-005": {
+   "expected": [
+    "ex:D77P538 a crm:E21_Person"
+   ]
+  },
+  "D77-006": {
+   "expected": [
+    "ex:D77P538 ex:givenName \"Iohan\""
+   ]
+  },
+  "D77-007": {
+   "expected": [
+    "ex:D77P538 ex:familyName \"Pérez\""
+   ]
+  },
+  "D77-008": {
+   "expected": [
+    "ex:D77P223 a crm:E21_Person"
+   ]
+  },
+  "D77-009": {
+   "expected": [
+    "ex:D77P223 ex:givenName \"Mayor\""
+   ]
+  },
+  "D77-010": {
+   "expected": [
+    "ex:D77P223 ex:familyName \"Ferrándiz\""
+   ]
+  },
+  "D77-011": {
+   "expected": [
+    "ex:D77P224 ex:father ex:D77P538",
+    "ex:D77P538 ex:child ex:D77P224"
+   ]
+  },
+  "D77-012": {
+   "expected": [
+    "ex:D77P224 ex:mother ex:D77P223",
+    "ex:D77P223 ex:child ex:D77P224"
+   ]
+  },
+  "D77-013": {
+   "expected": [
+    "ex:D77P538 crm:P100_died_in ex:D77Death_1",
+    "ex:D77Death_1 a crm:E69_Death"
+   ]
+  },
+  "D77-014": {
+   "expected": [
+    "ex:D77Death_1 crm:P183_ends_before_the_start_of ex:D77"
+   ]
+  },
+  "D77-016": {
+   "expected": [
+    "ex:D77P154 a crm:E21_Person"
+   ]
+  },
+  "D77-017": {
+   "expected": [
+    "ex:D77P154 ex:givenName \"Alfonso\""
+   ]
+  },
+  "D77-018": {
+   "expected": [
+    "ex:D77P154 ex:familyName \"Ferrándiz\""
+   ]
+  },
+  "D77-019": {
+   "expected": [
+    "ex:D77Oc1 a ex:Occupation"
+   ]
+  },
+  "D77-020": {
+   "expected": [
+    "ex:D77Oc1 crm:P1_is_identified_by \"oriz\""
+   ]
+  },
+  "D77-021": {
+   "expected": [
+    "ex:D77Oc1 crm:P1_is_identified_by \"Oriz\""
+   ]
+  },
+  "D77-022": {
+   "expected": [
+    "ex:D77P154 ex:occupation ex:D77Oc1"
+   ]
+  },
+  "D77-023": {
+   "expected": [
+    "ex:D77P103 a crm:E21_Person"
+   ]
+  },
+  "D77-024": {
+   "expected": [
+    "ex:D77P103 ex:givenName \"María\""
+   ]
+  },
+  "D77-025": {
+   "expected": [
+    "ex:D77P103 ex:familyName \"Álvariz\""
+   ]
+  },
+  "D77-026": {
+   "expected": [
+    "ex:D77P103 ex:spouse ex:D77P154",
+    "ex:D77P154 ex:spouse ex:D77P103"
+   ]
+  },
+  "D77-027": {
+   "expected": [
+    "ex:D77P154 ex:residence ex:Oviedo_Portal"
+   ]
+  },
+  "D77-028": {
+   "expected": [
+    "ex:D77P103 ex:residence ex:Oviedo_Portal"
+   ]
+  },
+  "D77-029": {
+   "expected": [
+    "ex:D77PB1 a crm:E21_Person"
+   ]
+  },
+  "D77-030": {
+   "expected": [
+    "ex:D77PB1 ex:givenName \"Diego\""
+   ]
+  },
+  "D77-031": {
+   "expected": [
+    "ex:D77PB1 ex:familyName \"Álvariz de y de Borondes\""
+   ]
+  },
+  "D77-032": {
+   "expected": [
+    "ex:D77P437 a crm:E21_Person"
+   ]
+  },
+  "D77-033": {
+   "expected": [
+    "ex:D77P437 ex:givenName \"Pero\""
+   ]
+  },
+  "D77-034": {
+   "expected": [
+    "ex:D77P437 ex:familyName \"Nieto de la Pobla\""
+   ]
+  },
+  "D77-035": {
+   "expected": [
+    "ex:D77P112 a crm:E21_Person"
+   ]
+  },
+  "D77-036": {
+   "expected": [
+    "ex:D77P112 ex:givenName \"Pero\""
+   ]
+  },
+  "D77-037": {
+   "expected": [
+    "ex:D77P112 ex:familyName \"Álvariz de Vega\""
+   ]
+  },
+  "D77-038": {
+   "expected": [
+    "ex:D77P728 a crm:E21_Person"
+   ]
+  },
+  "D77-039": {
+   "expected": [
+    "ex:D77P728 ex:givenName \"Pero\""
+   ]
+  },
+  "D77-040": {
+   "expected": [
+    "ex:D77P728 ex:familyName \"Suáriz de y de Borondes\""
+   ]
+  },
+  "D77-041": {
+   "expected": [
+    "ex:D77P522 a crm:E21_Person"
+   ]
+  },
+  "D77-042": {
+   "expected": [
+    "ex:D77P522 ex:givenName \"Garçía\""
+   ]
+  },
+  "D77-043": {
+   "expected": [
+    "ex:D77P522 ex:familyName \"Pérez de y de Borondes\""
+   ]
+  },
+  "D77-044": {
+   "expected": [
+    "ex:D77P445 a crm:E21_Person"
+   ]
+  },
+  "D77-045": {
+   "expected": [
+    "ex:D77P445 ex:givenName \"Alfonso\""
+   ]
+  },
+  "D77-046": {
+   "expected": [
+    "ex:D77P445 ex:familyName \"Peláiz de y de Borondes\""
+   ]
+  },
+  "D77-047": {
+   "expected": [
+    "ex:D77P635 a crm:E21_Person"
+   ]
+  },
+  "D77-048": {
+   "expected": [
+    "ex:D77P635 ex:givenName \"Gonçalo\""
+   ]
+  },
+  "D77-049": {
+   "expected": [
+    "ex:D77P635 ex:familyName \"Rodríguiz de Berzió\""
+   ]
+  },
+  "D77-052": {
+   "expected": [
+    "ex:D77P1 a crm:E21_Person"
+   ]
+  },
+  "D77-053": {
+   "expected": [
+    "ex:D77P1 ex:givenName \"Alfonso\""
+   ]
+  },
+  "D77-056": {
+   "expected": [
+    "ex:D77Oc1b a ex:PublicOffice"
+   ]
+  },
+  "D77-057": {
+   "expected": [
+    "ex:D77Oc1b crm:P1_is_identified_by \"rey\""
+   ]
+  },
+  "D77-058": {
+   "expected": [
+    "ex:D77Oc1b crm:P1_is_identified_by \"Rey\""
+   ]
+  },
+  "D77-059": {
+   "expected": [
+    "ex:D77P1 ex:position_held ex:D77Oc1b"
+   ]
+  },
+  "D77-060": {
+   "expected": [
+    "ex:Borondes a crm:E53_Place"
+   ]
+  },
+  "D77-061": {
+   "expected": [
+    "ex:Borondes crm:P1_is_identified_by \"Borondes\""
+   ]
+  },
+  "D77-065": {
+   "expected": [
+    "ex:Oviedo_Portal a crm:E53_Place"
+   ]
+  },
+  "D77-066": {
+   "expected": [
+    "ex:Oviedo_Portal crm:P1_is_identified_by \"Oviedo al Portal\""
+   ]
+  },
+  "D77-069": {
+   "expected": [
+    "ex:El_Cantero a crm:E53_Place"
+   ]
+  },
+  "D77-070": {
+   "expected": [
+    "ex:El_Cantero crm:P1_is_identified_by \"el Cantero\""
+   ]
+  },
+  "D77-071": {
+   "expected": [
+    "ex:El_Cantero crm:P1_is_identified_by \"El Cantero\""
+   ]
+  },
+  "D77-072": {
+   "expected": [
+    "ex:El_Cono a crm:E53_Place"
+   ]
+  },
+  "D77-073": {
+   "expected": [
+    "ex:El_Cono crm:P1_is_identified_by \"el Cono\""
+   ]
+  },
+  "D77-074": {
+   "expected": [
+    "ex:El_Cono crm:P1_is_identified_by \"El Cono\""
+   ]
+  },
+  "D77-075": {
+   "expected": [
+    "ex:El_Nozedo a crm:E53_Place"
+   ]
+  },
+  "D77-076": {
+   "expected": [
+    "ex:El_Nozedo crm:P1_is_identified_by \"Nozedo\""
+   ]
+  },
+  "D77-077": {
+   "expected": [
+    "ex:El_Nozedo crm:P1_is_identified_by \"El Nozedo\""
+   ]
+  },
+  "D77-078": {
+   "expected": [
+    "ex:Oviedo a crm:E53_Place"
+   ]
+  },
+  "D77-079": {
+   "expected": [
+    "ex:Oviedo crm:P1_is_identified_by \"Oviedo\""
+   ]
+  },
+  "D77-080": {
+   "expected": [
+    "ex:D77 a crm:E96_Purchase"
+   ]
+  },
+  "D77-081": {
+   "expected": [
+    "ex:D77 crm:P2_has_type ex:Sale",
+    "ex:Sale a crm:E55_Type",
+    "ex:Sale crm:P1_is_identified_by \"Sale\""
+   ]
+  },
+  "D77-082": {
+   "expected": [
+    "ex:D77 crm:P23_transferred_title_from ex:D77P224"
+   ]
+  },
+  "D77-083": {
+   "expected": [
+    "ex:D77 crm:P22_transferred_title_to ex:D77P154"
+   ]
+  },
+  "D77-084": {
+   "expected": [
+    "ex:D77 crm:P22_transferred_title_to ex:D77P103"
+   ]
+  },
+  "D77-085": {
+   "expected": [
+    "ex:D77_Properties a crm:E27_Site"
+   ]
+  },
+  "D77-086": {
+   "expected": [
+    "ex:D77 crm:P24_transferred_title_of ex:D77_Properties"
+   ]
+  },
+  "D77-087": {
+   "expected": [
+    "ex:D77_Properties crm:P53_has_former_or_current_location ex:El_Cantero"
+   ]
+  },
+  "D77-088": {
+   "expected": [
+    "ex:D77_Properties crm:P53_has_former_or_current_location ex:El_Cono"
+   ]
+  },
+  "D77-089": {
+   "expected": [
+    "ex:D77_Properties crm:P53_has_former_or_current_location ex:El_Nozedo"
+   ]
+  },
+  "D77-095": {
+   "expected": [
+    "ex:D77payment a crm:E97_Monetary_Amount"
+   ]
+  },
+  "D77-096": {
+   "expected": [
+    "ex:D77 crm:P179_had_sales_price ex:D77payment"
+   ]
+  },
+  "D77-097": {
+   "expected": [
+    "ex:D77payment crm:P90_has_value 43"
+   ]
+  },
+  "D77-098": {
+   "expected": [
+    "ex:Maravedi a crm:E98_Currency",
+    "ex:Maravedi crm:P1_is_identified_by \"Maravedí\""
+   ]
+  },
+  "D77-099": {
+   "expected": [
+    "ex:D77payment crm:P180_has_currency ex:Maravedi"
+   ]
+  },
+  "D77-104": {
+   "expected": [
+    "ex:D77 crm:P4_has_time-span ex:ann-d77-084",
+    "ex:ann-d77-084 a crm:E52_Time-Span",
+    "ex:ann-d77-084 crm:P82_at_some_time_within \"1343-12-14\"^^xsd:date"
+   ]
+  },
+  "D77-106": {
+   "expected": [
+    "ex:D77P592 a crm:E21_Person"
+   ]
+  },
+  "D77-107": {
+   "expected": [
+    "ex:D77P592 ex:givenName \"Roy\""
+   ]
+  },
+  "D77-108": {
+   "expected": [
+    "ex:D77P592 ex:familyName \"Pérez\""
+   ]
+  },
+  "D77-109": {
+   "expected": [
+    "ex:D77Oc3 a ex:Occupation"
+   ]
+  },
+  "D77-110": {
+   "expected": [
+    "ex:D77Oc3 crm:P1_is_identified_by \"mercador\""
+   ]
+  },
+  "D77-111": {
+   "expected": [
+    "ex:D77Oc3 crm:P1_is_identified_by \"Mercador\""
+   ]
+  },
+  "D77-112": {
+   "expected": [
+    "ex:D77P592 ex:occupation ex:D77Oc3"
+   ]
+  },
+  "D77-113": {
+   "expected": [
+    "ex:D77P243 a crm:E21_Person"
+   ]
+  },
+  "D77-114": {
+   "expected": [
+    "ex:D77P243 ex:givenName \"Pero\""
+   ]
+  },
+  "D77-115": {
+   "expected": [
+    "ex:D77P243 ex:familyName \"Ferrándiz\""
+   ]
+  },
+  "D77-116": {
+   "expected": [
+    "ex:D77P243 ex:nickname \"Pero de Vallo\""
+   ]
+  },
+  "D77-117": {
+   "expected": [
+    "ex:D77PB2 a crm:E21_Person"
+   ]
+  },
+  "D77-118": {
+   "expected": [
+    "ex:D77PB2 ex:givenName \"Roy\""
+   ]
+  },
+  "D77-119": {
+   "expected": [
+    "ex:D77PB2 ex:familyName \"Pérez\""
+   ]
+  },
+  "D77-120": {
+   "expected": [
+    "ex:D77P595 a crm:E21_Person"
+   ]
+  },
+  "D77-121": {
+   "expected": [
+    "ex:D77P595 ex:givenName \"Roy\""
+   ]
+  },
+  "D77-122": {
+   "expected": [
+    "ex:D77P595 ex:familyName \"Pérez del Rosal\""
+   ]
+  },
+  "D77-123": {
+   "expected": [
+    "ex:D77PB2 ex:father ex:D77P595",
+    "ex:D77P595 ex:child ex:D77PB2"
+   ]
+  },
+  "D77-124": {
+   "expected": [
+    "ex:D77P609 a crm:E21_Person"
+   ]
+  },
+  "D77-125": {
+   "expected": [
+    "ex:D77P609 ex:givenName \"Gonçalo\""
+   ]
+  },
+  "D77-126": {
+   "expected": [
+    "ex:D77P609 ex:familyName \"Prieto de Lena\""
+   ]
+  },
+  "D77-127": {
+   "expected": [
+    "ex:D77 crm:P14_carried_out_by ex:D77P592"
+   ]
+  },
+  "D77-128": {
+   "expected": [
+    "ex:D77 crm:P14_carried_out_by ex:D77P243"
+   ]
+  },
+  "D77-129": {
+   "expected": [
+    "ex:D77 crm:P14_carried_out_by ex:D77PB2"
+   ]
+  },
+  "D77-130": {
+   "expected": [
+    "ex:D77 crm:P14_carried_out_by ex:D77P522"
+   ]
+  },
+  "D77-131": {
+   "expected": [
+    "ex:D77 crm:P14_carried_out_by ex:D77P609"
+   ]
+  },
+  "D77-132": {
+   "expected": [
+    "ex:D77 crm:P14.1_in_the_role_of ex:Witness",
+    "ex:Witness a crm:E55_Type",
+    "ex:Witness crm:P1_is_identified_by \"Witness\""
+   ]
+  },
+  "D77-133": {
+   "expected": [
+    "ex:D77P544 a crm:E21_Person"
+   ]
+  },
+  "D77-134": {
+   "expected": [
+    "ex:D77P544 ex:givenName \"Iohan\""
+   ]
+  },
+  "D77-135": {
+   "expected": [
+    "ex:D77P544 ex:familyName \"Pérez\""
+   ]
+  },
+  "D77-136": {
+   "expected": [
+    "ex:D77Oc2 a ex:PublicOffice"
+   ]
+  },
+  "D77-137": {
+   "expected": [
+    "ex:D77Oc2 crm:P1_is_identified_by \"notario público del rey en Oviedo\""
+   ]
+  },
+  "D77-138": {
+   "expected": [
+    "ex:D77Oc2 crm:P1_is_identified_by \"Notario público del rey en Oviedo\""
+   ]
+  },
+  "D77-139": {
+   "expected": [
+    "ex:D77Oc2 ex:applies_to_jurisdiction ex:Oviedo"
+   ]
+  },
+  "D77-140": {
+   "expected": [
+    "ex:D77P544 ex:position_held ex:D77Oc2"
+   ]
+  },
+  "D77-141": {
+   "expected": [
+    "ex:D77 crm:P14_carried_out_byPQ14.1-Notary ex:D77P544"
+   ]
+  }
+ }
+}

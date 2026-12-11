@@ -1,0 +1,143 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix ex: <http://example.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:D93P200 a crm:E21_Person ;
+    ex:familyName "Ferrándiz de Grado" ;
+    ex:givenName "Iohan" .
+
+ex:D93P505 a crm:E21_Person ;
+    ex:familyName "Pérez de Perediello" ;
+    ex:givenName "Diego" .
+
+ex:D93PB2 a crm:E21_Person ;
+    ex:givenName "Alffonso" .
+
+ex:D93PB3 a crm:E21_Person ;
+    ex:familyName "Díaz" ;
+    ex:givenName "Pero" .
+
+ex:Maravedi a crm:E98_Currency ;
+    crm:P1_is_identified_by "Maravedí" .
+
+ex:Compensation a crm:E55_Type ;
+    crm:P1_is_identified_by "Compensation" .
+
+ex:D93 a crm:E8_Acquisition ;
+    crm:P14.1_in_the_role_of ex:Witness ;
+    crm:P14_carried_out_by ex:D93P133,
+        ex:D93P20,
+        ex:D93P690,
+        ex:D93P73 ;
+    crm:P14_carried_out_byPQ14.1-Notary ex:D93P500 ;
+    crm:P22_transferred_title_to ex:D93P154 ;
+    crm:P23_transferred_title_from ex:D93P157 ;
+    crm:P24_transferred_title_of ex:D93_Properties ;
+    crm:P2_has_type ex:Compensation ;
+    crm:P4_has_time-span ex:ann-d93-056 .
+
+ex:D93Death_1 a crm:E69_Death ;
+    crm:P183_ends_before_the_start_of ex:D93 .
+
+ex:D93Oc1 a ex:Occupation ;
+    crm:P1_is_identified_by "Criado",
+        "criado" .
+
+ex:D93Oc2 a ex:Occupation ;
+    crm:P1_is_identified_by "Escrivano",
+        "escrivanos" .
+
+ex:D93Oc3 a ex:Occupation ;
+    crm:P1_is_identified_by "Oriz",
+        "oriz" .
+
+ex:D93Oc4 a ex:PublicOffice ;
+    ex:applies_to_jurisdiction ex:Oviedo ;
+    crm:P1_is_identified_by "Notario público del rey en Oviedo",
+        "notario público del rey en Oviedo" .
+
+ex:D93Oc5 a ex:Occupation ;
+    crm:P1_is_identified_by "Escrivano",
+        "escrivanos" .
+
+ex:D93P154 a crm:E21_Person ;
+    ex:familyName "Ferrándiz" ;
+    ex:givenName "Alffonso" ;
+    ex:occupation ex:D93Oc3 ;
+    ex:residence ex:Oviedo_Portal .
+
+ex:D93P20 a crm:E21_Person ;
+    ex:employer ex:D93PB4 ;
+    ex:familyName "Alffonso" ;
+    ex:givenName "Fernán" ;
+    ex:occupation ex:D93Oc1 .
+
+ex:D93P500 a crm:E21_Person ;
+    ex:familyName "Pérez" ;
+    ex:givenName "Bartolomé" ;
+    ex:position_held ex:D93Oc4 .
+
+ex:D93P690 a crm:E21_Person ;
+    ex:familyName "Suáriz" ;
+    ex:givenName "Alvar" ;
+    ex:occupation ex:D93Oc5 .
+
+ex:D93P73 a crm:E21_Person ;
+    ex:familyName "Alfonso" ;
+    ex:givenName "Pero" ;
+    ex:occupation ex:D93Oc2 .
+
+ex:D93PB1 a crm:E21_Person ;
+    ex:child ex:D93P133 ;
+    ex:familyName "Ferrándiz de Linares" ;
+    ex:givenName "Diego" .
+
+ex:D93PB4 a crm:E21_Person ;
+    ex:familyName "de la Rúa" .
+
+ex:D93_Properties a crm:E27_Site ;
+    crm:P53_has_former_or_current_location ex:Sienra_de_Perediella_ería .
+
+ex:Fuejo a crm:E53_Place ;
+    crm:P1_is_identified_by "Fueio" .
+
+ex:Oviedo a crm:E53_Place ;
+    crm:P1_is_identified_by "Oviedo" .
+
+ex:Oviedo_Portal a crm:E53_Place ;
+    crm:P1_is_identified_by "Oviedo al Portal" .
+
+ex:Sienra_de_Perediella_ería a crm:E53_Place ;
+    crm:P1_is_identified_by "Sienra de Perediel" .
+
+ex:Witness a crm:E55_Type ;
+    crm:P1_is_identified_by "Witness" .
+
+ex:ann-d93-056 a crm:E52_Time-Span ;
+    crm:P82_at_some_time_within "1348-05-29"^^xsd:date .
+
+ex:D93P133 a crm:E21_Person ;
+    ex:familyName "Díaz" ;
+    ex:father ex:D93PB1 ;
+    ex:givenName "Gutier" .
+
+ex:D93P142 a crm:E21_Person ;
+    ex:child ex:D93P157 ;
+    ex:familyName "Díaz" ;
+    ex:givenName "Taresa" ;
+    ex:spouse ex:D93P268 .
+
+ex:D93P268 a crm:E21_Person ;
+    ex:child ex:D93P157 ;
+    ex:familyName "Garçía" ;
+    ex:givenName "Fernán" ;
+    ex:spouse ex:D93P142 ;
+    crm:P100_died_in ex:D93Death_1 .
+
+ex:D93P157 a crm:E21_Person ;
+    ex:familyName "Ferrándiz" ;
+    ex:father ex:D93P268 ;
+    ex:givenName "Alffonso" ;
+    ex:mother ex:D93P142 ;
+    ex:residence ex:Fuejo .
+

@@ -1,0 +1,30 @@
+Microsoft Visual C++ Runtime
+============================
+
+The SemQuill Windows distribution contains, unmodified, the following files of the
+Microsoft Visual C++ Redistributable, copyright Microsoft Corporation, as bundled with
+CPython and PySide6:
+
+  VCRUNTIME140.dll, VCRUNTIME140_1.dll, MSVCP140.dll, MSVCP140_1.dll, MSVCP140_2.dll
+
+They are Microsoft Distributable Code, redistributed under Microsoft's terms for the
+Visual C++ Redistributable (see Microsoft's documentation, included in its developer
+tools and on its website at microsoft.com). Microsoft owns all rights in them; they
+are not covered by the licence of SemQuill.
+
+As a condition of using or redistributing these files with the SemQuill distribution,
+you may not:
+
+- alter any copyright, trademark or patent notice in Microsoft's Distributable Code;
+- use Microsoft's trademarks in your programs' names or in a way that suggests your
+  programs come from or are endorsed by Microsoft;
+- distribute Microsoft's Distributable Code to run on a platform other than Microsoft
+  operating systems, run-time technologies or application platforms;
+- include Microsoft's Distributable Code in malicious, deceptive or unlawful programs;
+- modify, reverse engineer, decompile or disassemble Microsoft's Distributable Code,
+  except to the extent that applicable law expressly permits it.
+
+These conditions are those set out for the Microsoft Distributable Code in the licence
+of the CPython Windows build (licenses/Python/LICENSE.txt, "Additional Conditions for
+this Windows binary build"), plus the prohibition of reverse engineering of Microsoft's
+software licence terms.

@@ -1,0 +1,73 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix ex: <http://example.org/> .
+@prefix wdt: <http://medievalcharterskg.wikibase.cloud/prop/direct/> .
+
+ex:SynP1 a crm:E21_Person ;
+    ex:givenName "Fernando" ;
+    ex:position_held ex:SynOf2 ;
+    ex:regnalOrdinal "quarto" ;
+    wdt:P67 "don" .
+
+ex:SynP6 a crm:E21_Person ;
+    ex:familyName "Fernández" ;
+    ex:givenName "Elvira" ;
+    ex:spouse ex:SynP2 .
+
+ex:SynP8 a crm:E21_Person ;
+    ex:familyName "Alfonso" ;
+    ex:givenName "Johan" ;
+    ex:position_held ex:SynOf1 .
+
+ex:SynP9 a crm:E21_Person ;
+    ex:familyName "Martínez" ;
+    ex:givenName "Diego" ;
+    ex:occupation ex:SynOc2 .
+
+ex:SynOc1 a ex:Occupation ;
+    crm:P1_is_identified_by "ferrero" .
+
+ex:SynOc2 a ex:Occupation ;
+    crm:P1_is_identified_by "escrivano" .
+
+ex:SynOf1 a ex:PublicOffice ;
+    ex:applies_to_jurisdiction ex:Toro ;
+    crm:P1_is_identified_by "alcalde del rey en Toro" .
+
+ex:SynOf2 a ex:PublicOffice ;
+    crm:P1_is_identified_by "rey" .
+
+ex:SynP2 a crm:E21_Person ;
+    ex:familyName "Pérez" ;
+    ex:father ex:SynP3 ;
+    ex:givenName "Martín" ;
+    ex:mother ex:SynP4 ;
+    ex:nickname "el Royo" ;
+    ex:occupation ex:SynOc1 ;
+    ex:residence ex:Villanueva ;
+    wdt:P53 ex:Toro ;
+    wdt:P60 ex:SynP5 ;
+    wdt:P61 ex:SynP7 .
+
+ex:SynP3 a crm:E21_Person ;
+    ex:familyName "Martínez" ;
+    ex:givenName "Pero" .
+
+ex:SynP4 a crm:E21_Person ;
+    ex:familyName "Gómez" ;
+    ex:givenName "María" .
+
+ex:SynP5 a crm:E21_Person ;
+    ex:child ex:SynP7 ;
+    ex:familyName "Pérez" ;
+    ex:givenName "Sancha" .
+
+ex:Villanueva a crm:E53_Place ;
+    crm:P1_is_identified_by "Villanueva" .
+
+ex:SynP7 a crm:E21_Person ;
+    ex:familyName "Pérez" ;
+    ex:givenName "Gonçalo" .
+
+ex:Toro a crm:E53_Place ;
+    crm:P1_is_identified_by "Toro" .
+

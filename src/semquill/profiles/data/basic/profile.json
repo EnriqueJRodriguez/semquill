@@ -1,0 +1,104 @@
+{
+  "annotation_contract": 2,
+  "id": "basic-semantic",
+  "version": "1",
+  "label": "Basic semantic annotation (example profile)",
+  "description": "A small, generic starting profile: people, places, organisations and events; their names, dates and occupations; and a few relations between them. It is an example to try the workflow and can be replaced by a profile prepared for a project. Events may be recorded without a mention in the text.",
+  "schema": "tei_semantic.rng",
+  "rules": [
+    {
+      "id": "person", "annotation_type": "person", "label": "Person", "element": "persName",
+      "description": "A person mentioned in the text.",
+      "attributes": {"ref": {"required": false, "label": "Identifier"}},
+      "semantics": {"category": "entity", "identity": "ref", "order": 1}
+    },
+    {
+      "id": "place", "annotation_type": "place", "label": "Place", "element": "placeName",
+      "description": "A place mentioned in the text.",
+      "attributes": {"ref": {"required": false, "label": "Identifier"}},
+      "semantics": {"category": "entity", "identity": "ref", "order": 2}
+    },
+    {
+      "id": "organisation", "annotation_type": "organisation", "label": "Organisation",
+      "element": "orgName", "description": "An organisation, institution or group.",
+      "attributes": {"ref": {"required": false, "label": "Identifier"}},
+      "semantics": {"category": "entity", "identity": "ref", "order": 3}
+    },
+    {
+      "id": "event", "annotation_type": "event", "label": "Event", "element": "rs",
+      "description": "Something that happened (a meeting, a sale, a compensation…). It can be recorded without a mention when the text only implies it.",
+      "attributes": {"type": {"required": false, "fixed": "event"},
+                     "ref": {"required": false, "label": "Identifier"}},
+      "semantics": {"category": "entity", "identity": "ref", "without_mention": true, "order": 4}
+    },
+    {
+      "id": "name", "annotation_type": "name", "label": "Name", "element": "rs",
+      "description": "A name or name part of an entity, as written in the text.",
+      "attributes": {"type": {"required": false, "fixed": "name"},
+                     "ref": {"required": false, "label": "Belongs to"}},
+      "semantics": {"category": "property", "owner": "ref", "value": {"source": "text"},
+                    "order": 1}
+    },
+    {
+      "id": "occupation", "annotation_type": "occupation", "label": "Occupation",
+      "element": "rs", "description": "What a person does or the office they hold.",
+      "attributes": {"type": {"required": false, "fixed": "occupation"},
+                     "ref": {"required": false, "label": "Belongs to"}},
+      "semantics": {"category": "property", "owner": "ref", "owners": ["person"],
+                    "value": {"source": "text"}, "order": 2}
+    },
+    {
+      "id": "date", "annotation_type": "date", "label": "Date", "element": "date",
+      "description": "A date of an event or a person, with its normalised value (ISO date, e.g. 1250-03-12 or 1250).",
+      "attributes": {"ref": {"required": false, "label": "Belongs to"},
+                     "when": {"required": false, "label": "Normalised date", "datatype": "date"}},
+      "semantics": {"category": "property", "owner": "ref", "owners": ["event", "person"],
+                    "value": {"source": "attribute", "attribute": "when"}, "datatype": "date",
+                    "order": 3}
+    },
+    {
+      "id": "lives-in", "annotation_type": "lives-in", "label": "Lives in", "element": "rs",
+      "description": "A person lives in a place.",
+      "attributes": {"type": {"required": false, "fixed": "lives-in"},
+                     "ref": {"required": false, "label": "Subject"},
+                     "corresp": {"required": false, "label": "Object"}},
+      "semantics": {"category": "relation", "subject": "ref", "object": "corresp",
+                    "subjects": ["person"], "objects": ["place"], "order": 1}
+    },
+    {
+      "id": "participates-in", "annotation_type": "participates-in", "label": "Participates in",
+      "element": "rs", "description": "A person or organisation takes part in an event.",
+      "attributes": {"type": {"required": false, "fixed": "participates-in"},
+                     "ref": {"required": false, "label": "Subject"},
+                     "corresp": {"required": false, "label": "Object"}},
+      "semantics": {"category": "relation", "subject": "ref", "object": "corresp",
+                    "subjects": ["person", "organisation"], "objects": ["event"], "order": 2}
+    },
+    {
+      "id": "takes-place-at", "annotation_type": "takes-place-at", "label": "Takes place at",
+      "element": "rs", "description": "An event happens at a place.",
+      "attributes": {"type": {"required": false, "fixed": "takes-place-at"},
+                     "ref": {"required": false, "label": "Subject"},
+                     "corresp": {"required": false, "label": "Object"}},
+      "semantics": {"category": "relation", "subject": "ref", "object": "corresp",
+                    "subjects": ["event"], "objects": ["place"], "max_objects": 1, "order": 3}
+    },
+    {
+      "id": "member-of", "annotation_type": "member-of", "label": "Member of", "element": "rs",
+      "description": "A person belongs to an organisation.",
+      "attributes": {"type": {"required": false, "fixed": "member-of"},
+                     "ref": {"required": false, "label": "Subject"},
+                     "corresp": {"required": false, "label": "Object"}},
+      "semantics": {"category": "relation", "subject": "ref", "object": "corresp",
+                    "subjects": ["person"], "objects": ["organisation"], "order": 4}
+    },
+    {
+      "id": "related-to", "annotation_type": "related-to", "label": "Related to", "element": "rs",
+      "description": "Any other relation between two entities stated by the text.",
+      "attributes": {"type": {"required": false, "fixed": "related-to"},
+                     "ref": {"required": false, "label": "Subject"},
+                     "corresp": {"required": false, "label": "Object"}},
+      "semantics": {"category": "relation", "subject": "ref", "object": "corresp", "order": 5}
+    }
+  ]
+}

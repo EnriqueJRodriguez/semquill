@@ -1,0 +1,6 @@
+Letter from Ada Lovelace to Charles Babbage
+
+Dear Babbage, I am writing to you from London on 1843-07-10
+about the translation of the paper by Luigi Menabrea.
+
+The Analytical Engine weaves algebraic patterns.

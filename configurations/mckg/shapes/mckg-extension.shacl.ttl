@@ -1,0 +1,44 @@
+# Additional SHACL constraints for the MCKG annotation
+# profile and RDF mapping.
+#
+# Used together with the strict MCKG source-RDF shapes.
+# Cardinalities and value types are based on the
+# corresponding MCKG ShEx schemas.
+
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix wdt: <http://medievalcharterskg.wikibase.cloud/prop/direct/> .
+@prefix mckgx: <http://example.org/mckg/shapes/extension/> .
+
+mckgx:Person a sh:NodeShape ;
+    rdfs:label "<Person> (MCKG E1.shex): additional properties" ;
+    sh:targetClass crm:E21_Person ;
+    sh:property mckgx:Person-P53, mckgx:Person-P60, mckgx:Person-P61, mckgx:Person-P67 .
+
+mckgx:Person-P53 a sh:PropertyShape ;
+    sh:path wdt:P53 ;
+    sh:maxCount 1 ;
+    sh:class crm:E53_Place ;
+    sh:name "Work location" ;
+    rdfs:comment "E1.shex wdt:P53 @<Place> ? -- MCKG Wikibase property, not crm:P53" .
+
+mckgx:Person-P60 a sh:PropertyShape ;
+    sh:path wdt:P60 ;
+    sh:class crm:E21_Person ;
+    sh:name "Sibling" ;
+    rdfs:comment "E1.shex wdt:P60 @<Person> *" .
+
+mckgx:Person-P61 a sh:PropertyShape ;
+    sh:path wdt:P61 ;
+    sh:class crm:E21_Person ;
+    sh:name "Relative" ;
+    rdfs:comment "E1.shex wdt:P61 @<Person> *" .
+
+mckgx:Person-P67 a sh:PropertyShape ;
+    sh:path wdt:P67 ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:string ;
+    sh:name "Title" ;
+    rdfs:comment "E1.shex wdt:P67 xsd:string ?" .
