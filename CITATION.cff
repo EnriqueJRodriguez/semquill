@@ -18,6 +18,15 @@ authors:
   - family-names: "Labra-Gayo"
     given-names: "Jose Emilio"
 version: "0.1.0"
+doi: "10.5281/zenodo.25102133"
+date-released: "2026-12-11"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25102133"
+    description: "All versions of SemQuill"
+  - type: doi
+    value: "10.5281/zenodo.25102134"
+    description: "SemQuill 0.1.0"
 license: MIT
 repository-code: "https://github.com/EnriqueJRodriguez/semquill"
 keywords:

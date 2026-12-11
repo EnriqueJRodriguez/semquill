@@ -159,7 +159,10 @@ reproduce the problem.
 
 ## Citation
 
-If you use SemQuill, please cite it using the metadata in [CITATION.cff](CITATION.cff).
+If you use SemQuill, please cite it using the metadata in [CITATION.cff](CITATION.cff). The
+software is archived in Zenodo: [10.5281/zenodo.25102133](https://doi.org/10.5281/zenodo.25102133)
+(all versions) and [10.5281/zenodo.25102134](https://doi.org/10.5281/zenodo.25102134)
+(version 0.1.0).
 
 ## Licence
 
